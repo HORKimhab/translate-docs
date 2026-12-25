@@ -134,3 +134,11 @@ def test_khmer_paragraphs_fill_both_margins(doc):
     assert len(paragraph) == 5
     assert min(paragraph) > 530
     assert (doc / "km.md").read_text() == before
+
+
+def test_list_keeps_its_first_number(doc):
+    finish(doc, "guide", "# ក\n\n4. ខ្យល់\n5. ទឹក")
+    assert run("pdf", doc, "km").returncode == 0
+    text = pdf_text(doc / "km.pdf")
+    assert "៤." in text and "៥." in text
+    assert "១." not in text

@@ -239,3 +239,59 @@ One Khmer term per concept, used in every document. Rows marked `(new)` were add
 | currency sale | ការលក់រូបិយវត្ថុ (new) |
 | social contract | កិច្ចសន្យាសង្គម (new) |
 | proof of invalidity | ភស្តុតាងនៃភាពមិនត្រឹមត្រូវ (new) |
+| consensus protocol / agreement protocol | ពិធីការឯកភាពគ្នា / ពិធីការព្រមព្រៀង (new) |
+| unique node list (UNL) | បញ្ជីថ្នាំងតែមួយគត់ (UNL) (new) |
+| overlap (of UNLs) | ភាពត្រួតគ្នា (new) |
+| Byzantine / Byzantine fault tolerant | ប៊ីហ្សង់ទីន / ធន់នឹងកំហុសប៊ីហ្សង់ទីន (new) |
+| Byzantine accountability | គណនេយ្យភាពប៊ីហ្សង់ទីន (new) |
+| faulty (node) | មានកំហុស (new) |
+| safety / fork-safe | សុវត្ថិភាព / មានសុវត្ថិភាពពីការបំបែក (new) |
+| liveness / forward progress | ភាពដំណើរការបន្ត / ការឈានទៅមុខ (new) |
+| stuck (network) | ជាប់គាំង (new) |
+| civil (execution) | រលូន (new) |
+| quorum | កូរ៉ុម (new) |
+| collude | ឃុបឃិតគ្នា (new) |
+| deliberation | ការពិភាក្សាសម្រេច (new) |
+| proposal | សំណើ (new) |
+| validation / validator | ការផ្ទៀងផ្ទាត់ / អ្នកផ្ទៀងផ្ទាត់ (new) |
+| fully validate | ផ្ទៀងផ្ទាត់ពេញលេញ (new) |
+| preferred branch | សាខាអាទិភាព (new) |
+| tip support / branch support / uncommitted support | ការគាំទ្រចុង / ការគាំទ្រសាខា / ការគាំទ្រមិនទាន់ប្តេជ្ញា (new) |
+| sequence number | លេខលំដាប់ (new) |
+| genesis ledger / parent ledger | បញ្ជីកត់ត្រាដើមកំណើត / បញ្ជីកត់ត្រាមេ (new) |
+| ancestor / descendant | បុព្វបុរស / កូនចៅ (new) |
+| threshold | កម្រិតកំណត់ (new) |
+| latency / throughput | ភាពយឺតយ៉ាវ / បរិមាណដំណើរការ (new) |
+| asynchrony / synchronous | អសមកាល / សមកាល (new) |
+| atomic broadcast | ការផ្សាយអាតូមិក (new) |
+| peer (node) | ថ្នាំងដៃគូ (new) |
+| replicated state machine | ម៉ាស៊ីនស្ថានភាពចម្លង (new) |
+| deterministic | កំណត់ជាក់លាក់ (new) |
+| heuristic | វិធីប្រហាក់ប្រហែល (new) |
+| invariant | លក្ខខណ្ឌថេរ (new) |
+| network partition | ការកាត់ផ្តាច់បណ្តាញ (new) |
+| proposition / theorem | សំណើគណិត / ទ្រឹស្តីបទ (new) |
+| lemma / corollary / proof | ទ្រឹស្តីបទជំនួយ / វិបាក / សម្រាយបញ្ជាក់ (new) |
+| if and only if (iff) | ប្រសិនបើ និងតែប្រសិនបើ (new) |
+| Byzantine Generals Problem | បញ្ហាមេទ័ពប៊ីហ្សង់ទីន (new) |
+| Byzantine failure | ការបរាជ័យប៊ីហ្សង់ទីន (new) |
+| correctness (strong / weak) | ភាពត្រឹមត្រូវ (ខ្លាំង / ខ្សោយ) (new) |
+| agreement | ការព្រមព្រៀង (new) |
+| utility | អត្ថប្រយោជន៍ (new) |
+| fraudulent transaction | ប្រតិបត្តិការក្លែងបន្លំ (new) |
+| server | ម៉ាស៊ីនមេ (new) |
+| last-closed ledger / open ledger | បញ្ជីកត់ត្រាបិទចុងក្រោយ / បញ្ជីកត់ត្រាបើក (new) |
+| proposer | អ្នកស្នើ (new) |
+| candidate set | សំណុំបេក្ខជន (new) |
+| nonfaulty | គ្មានកំហុស (new) |
+| axiom | ស្វ័យសត្យ (new) |
+| trivial (solution, consensus) | ឥតខ្លឹមសារ (new) |
+| convergence | ការរួមចូលគ្នា (new) |
+| connectivity | ការតភ្ជាប់ (new) |
+| clique | ក្រុមតភ្ជាប់ពេញលេញ (new) |
+| cartel | ក្រុមឃុបឃិត (new) |
+| binomial distribution | របាយទ្វេធា (new) |
+| upper bound / lower bound | ព្រំដែនខាងលើ / ព្រំដែនក្រោម (new) |
+| network split | ការបែកបណ្តាញ (new) |
+| partial validation | ការផ្ទៀងផ្ទាត់ដោយផ្នែក (new) |
+| simulation / simulator | ការក្លែងធ្វើ / កម្មវិធីក្លែងធ្វើ (new) |
