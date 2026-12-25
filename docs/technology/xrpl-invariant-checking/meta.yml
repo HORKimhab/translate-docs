@@ -1,0 +1,36 @@
+title: Invariant Checking
+url: https://xrpl.org/docs/concepts/consensus-protocol/invariant-checking
+publisher: XRP Ledger Foundation and contributors (XRPL.org)
+license: MIT, Copyright (c) 2023 XRP Ledger Foundation and contributors
+version: XRPLF/xrpl-dev-portal commit 3e22f0003335ebc3f5acade81c3ab3b9fef11959
+accessed: 2026-12-25
+translations:
+  km:
+    status: draft
+    translated: 2026-12-25
+    finished: 7
+    total: 7
+    parts:
+      text:
+        source: 546a8d41f6bf6340
+        text: 842562b7846c8279
+      invariant-checking:
+        source: 361886abb28c95ec
+        text: e0c17003b25b0b8e
+      why-it-exists:
+        source: ea01cb22ed1d7832
+        text: 3b2136ba69787d21
+      how-it-works:
+        source: c35bf93b4ed20ae6
+        text: 721407eddbc065b0
+      active-invariants:
+        source: 56064f0971cc3ce3
+        text: a5080d339148ccc6
+      active-invariants-2:
+        source: ac9316058b729f28
+        text: eeec0165124d097c
+      see-also:
+        source: 05fd23b8506cebe4
+        text: 7a2609ab365031ca
+    note: 81579db2206ae31b
+    reference: cefb179ab684a9b2

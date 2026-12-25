@@ -1,0 +1,33 @@
+title: Fee Voting
+url: https://xrpl.org/docs/concepts/consensus-protocol/fee-voting
+publisher: XRP Ledger Foundation and contributors (XRPL.org)
+license: MIT, Copyright (c) 2023 XRP Ledger Foundation and contributors
+version: XRPLF/xrpl-dev-portal commit 3e22f0003335ebc3f5acade81c3ab3b9fef11959
+accessed: 2026-12-25
+translations:
+  km:
+    status: draft
+    translated: 2026-12-25
+    finished: 6
+    total: 6
+    parts:
+      text:
+        source: a7f024be9a434e12
+        text: 8c591510b943652d
+      fee-voting:
+        source: ef057b8d022df789
+        text: 76d866b8534283a2
+      precautions:
+        source: ba4d78f8738fe972
+        text: 91abd43b008d779f
+      voting-process:
+        source: 67a3af48932505f5
+        text: 5c785ff1ae49ace9
+      maximum-fee-values:
+        source: 2cca6795e9390408
+        text: 37dd3fb1f2174cfd
+      see-also:
+        source: 89c495844114d0c1
+        text: 29934618e7e676eb
+    note: e88784f79cf539a7
+    reference: a4a3cc21ed129918
