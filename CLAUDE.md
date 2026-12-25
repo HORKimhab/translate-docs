@@ -12,7 +12,7 @@ Faithful Khmer translations of public documents, shared openly. This repo is **p
   - `<lang>.md`: the translation, and the only place to edit its text. The PDF is built from it.
 - `docs/README.md`: the document list, generated from every `meta.yml`. Never edit it by hand.
 
-Built PDFs are ignored by git and shared through GitHub Releases.
+Built PDFs (`<lang>.pdf`) are committed beside their translation and also shared through GitHub Releases. Rebuild them with `docs.py pdf` after every edit to `<lang>.md`.
 
 ## Allowed documents
 

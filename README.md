@@ -32,7 +32,7 @@ See the [document list](docs/README.md). Each document has its own folder, `docs
 | `km.md` | Khmer translation |
 | `meta.yml` | Source link, publisher, license, and review status |
 
-PDF versions are shared on the [Releases](https://github.com/HORKimhab/translate-docs/releases) page.
+PDF versions are beside each translation in `docs/`, and on the [Releases](https://github.com/HORKimhab/translate-docs/releases) page.
 
 A `draft` translation has not been checked yet. A `reviewed` one has been checked by a fluent Khmer reader.
 

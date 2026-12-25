@@ -2,8 +2,6 @@
 .env
 .env.*
 __pycache__/
-docs/**/*.pdf
-!docs/**/source.pdf
 .venv/
 .pytest_cache/
 docs/technology/bitcoin-paper/source.pdf
