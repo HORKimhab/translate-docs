@@ -20,8 +20,8 @@ Public domain, an open license that permits translations, or written permission 
 ## Licenses
 
 - The skill, scripts, tests, templates, glossary, and project docs are MIT (`LICENSE`). MIT never covers `source.*` files, their images, or translations.
-- A translation takes the same license as its original; for a public domain original it is CC0 1.0; with written permission, the terms of that permission apply.
-- `license` in `meta.yml` always records the original's license.
+- A translation takes the same license as its original; for a public domain original it is CC0 1.0; for a choice of licenses it offers the same choice; with written permission, the terms of that permission apply.
+- `license` in `meta.yml` records the original's license, plus the translation's when it differs, because the note shows this value: `Public domain (translation: CC0 1.0)`, `Written permission from <owner>: <terms>`.
 
 ## Translations
 
