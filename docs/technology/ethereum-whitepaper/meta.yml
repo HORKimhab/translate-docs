@@ -15,7 +15,7 @@ translations:
     parts:
       text:
         source: a9e23a24de0cd68b
-        text: f744798add2ef5a0
+        text: a17595b3d906cc01
       a-next-generation-smart-contract-and-decentralized-application-platform:
         source: 1b9645eb5d3ddf28
         text: b82b0a29afa4b4b0
@@ -81,6 +81,6 @@ translations:
         text: 091696c0fcad6867
       notes-and-further-reading:
         source: 393ca59fb4a2cad1
-        text: 2759e050f0375719
+        text: 889f3320dc7e731f
     note: 7d046059451b20ac
     reference: 2e0bd15a2e483f1c

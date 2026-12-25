@@ -4,7 +4,7 @@
 
 <a id="part-text"></a>
 
-# ឯកសារស Ethereum (Ethereum Whitepaper)
+# ឯកសារ Ethereum (Ethereum Whitepaper)
 
 ឯកសារណែនាំអំពី Ethereum ដែលបានផ្សព្វផ្សាយក្នុងឆ្នាំ ២០១៣ មុនពេលវាចាប់ផ្តើមដំណើរការ។
 
@@ -540,7 +540,7 @@ C50: (run one step of a program and record the change in storage)
 20. [Ethereum Merkle Patricia trees](https://ethereum.org/developers/docs/data-structures-and-encoding/patricia-merkle-trie/)
 21. [Peter Todd on Merkle sum trees](https://web.archive.org/web/20140623061815/http://sourceforge.net/p/bitcoin/mailman/message/31709140/)
 
-*សម្រាប់ប្រវត្តិនៃឯកសារស សូមមើល [វិគីនេះ](https://web.archive.org/web/20250427212319/https://ethereum.org/whitepaper/)។*
+*សម្រាប់ប្រវត្តិនៃឯកសារ សូមមើល [វិគីនេះ](https://web.archive.org/web/20250427212319/https://ethereum.org/whitepaper/)។*
 
 *ដូចគម្រោងកម្មវិធីកូដបើកចំហ (open-source) ដែលជំរុញដោយសហគមន៍ជាច្រើន Ethereum បានវិវត្តចាប់តាំងពីការចាប់ផ្តើមដំបូងរបស់វា។ ដើម្បីស្វែងយល់អំពីការវិវត្តចុងក្រោយរបស់ Ethereum និងរបៀបធ្វើការផ្លាស់ប្តូរចំពោះពិធីការ យើងសូមណែនាំ [មគ្គុទ្ទេសក៍នេះ](https://ethereum.org/learn/)។*
 

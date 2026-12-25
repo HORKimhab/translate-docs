@@ -156,7 +156,7 @@ One Khmer term per concept, used in every document. Rows marked `(new)` were add
 | enumeration / sampling | ការរាប់អស់ / ការជ្រើសគំរូ (new) |
 | GPU | អង្គដំណើរការក្រាហ្វិក (GPU) (new) |
 | UTXO | ធាតុចេញដែលមិនទាន់ចំណាយ (UTXO) (new) |
-| whitepaper | ឯកសារស (new) |
+| whitepaper | ឯកសារ |
 | blockchain | ខ្សែសង្វាក់ប្លុក (new) |
 | decentralized / centralization | វិមជ្ឈការ / មជ្ឈការ (new) |
 | cryptocurrency / digital asset | រូបិយវត្ថុគ្រីបតូ / ទ្រព្យសកម្មឌីជីថល (new) |
