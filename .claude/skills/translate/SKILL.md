@@ -63,7 +63,7 @@ Done when `plan` shows every requested part as `done`. After a stop, running the
 
 ## 3. Finish
 
-1. `docs.py pdf <folder> <lang>`, then look at the page 1 image it names. For a document with nested lists, tables, code, or images, look at those pages too.
+1. `docs.py pdf <folder> <lang>`, then look at the page 1 image it names. Text is justified, and Khmer lines break only between words; write no word breaks yourself. For a document with nested lists, tables, code, or images, look at those pages too.
 2. `docs.py index`.
 3. Report the files, the parts still open, new glossary terms, and any phrase whose meaning was uncertain.
 

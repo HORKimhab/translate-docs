@@ -15,6 +15,7 @@ from urllib.parse import unquote
 import pypdf
 import resvg_py
 import yaml
+from khmercut import tokenize
 from markdown_it import MarkdownIt
 from mdit_py_plugins.footnote import footnote_plugin
 from mdit_py_plugins.front_matter import front_matter_plugin
@@ -25,6 +26,9 @@ PART_LIMIT = 8000
 PART_MINIMUM = 2000
 CUT_ODDS = 6
 PICTURE_ZOOM = 3
+WORD_BREAK = "\u200b"
+KHMER_RUN = re.compile(r"[\u1780-\u17ff]+")
+KHMER_LETTER = re.compile(r"[\u1780-\u17b3]")
 MARKDOWN = (
     MarkdownIt("commonmark", {"html": False})
     .enable(["table", "strikethrough"])
@@ -517,6 +521,20 @@ def diagram_fonts(svg, family):
     return sorted(files)
 
 
+def separate_words(text):
+    words = tokenize(text)
+    return words[0] + "".join(
+        WORD_BREAK + word if KHMER_LETTER.match(word) else word for word in words[1:]
+    )
+
+
+def allow_line_breaks(body):
+    pieces = re.split(r"(<pre\b.*?</pre>|<code\b.*?</code>|<[^>]+>)", body, flags=re.DOTALL)
+    for number in range(0, len(pieces), 2):
+        pieces[number] = KHMER_RUN.sub(lambda run: separate_words(run[0]), pieces[number])
+    return "".join(pieces)
+
+
 def draw_diagrams(body, folder, temp, family):
     def draw(match):
         path = folder / unquote(html.unescape(match[1]))
@@ -586,7 +604,7 @@ def pdf(args):
             title=html.escape(str(meta["title"])),
             heading_font=fonts.heading,
             body_font=fonts.body,
-            body=draw_diagrams(body, args.folder, Path(temp), fonts.body),
+            body=draw_diagrams(allow_line_breaks(body), args.folder, Path(temp), fonts.body),
         )
         draft.write_text(page, encoding="utf-8")
         base = f"{args.folder.resolve()}/"

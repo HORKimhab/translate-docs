@@ -117,3 +117,20 @@ def test_diagram_with_letters_the_font_lacks_stops(doc):
     result = run("pdf", doc, "km")
     assert result.returncode == 1
     assert "font" in result.stderr
+
+
+def test_khmer_paragraphs_fill_both_margins(doc):
+    sentence = "ទោះបីប្រព័ន្ធនេះដំណើរការបានល្អគ្រប់គ្រាន់សម្រាប់ប្រតិបត្តិការភាគច្រើនក៏ដោយ វានៅតែមានចំណុចខ្សោយ។ "
+    finish(doc, "guide", "# ក\n\n" + sentence * 8)
+    before = (doc / "km.md").read_text()
+    assert run("pdf", doc, "km").returncode == 0
+    layout = subprocess.run(
+        ["pdftotext", "-bbox-layout", doc / "km.pdf", "-"], capture_output=True, text=True
+    ).stdout
+    lines = {}
+    for top, right in re.findall(r'<line xMin="[\d.]+" yMin="([\d.]+)" xMax="([\d.]+)"', layout):
+        lines[float(top)] = max(lines.get(float(top), 0), float(right))
+    paragraph = [right for top, right in sorted(lines.items()) if 200 < top < 800][:-1]
+    assert len(paragraph) > 4
+    assert min(paragraph) > 530
+    assert (doc / "km.md").read_text() == before
