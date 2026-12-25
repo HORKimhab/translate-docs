@@ -1,0 +1,48 @@
+title: Consensus Structure
+url: https://xrpl.org/docs/concepts/consensus-protocol/consensus-structure
+publisher: XRP Ledger Foundation and contributors (XRPL.org)
+license: MIT, Copyright (c) 2023 XRP Ledger Foundation and contributors
+version: XRPLF/xrpl-dev-portal commit 3e22f0003335ebc3f5acade81c3ab3b9fef11959
+accessed: 2026-12-25
+translations:
+  km:
+    status: draft
+    translated: 2026-12-25
+    finished: 11
+    total: 11
+    parts:
+      text:
+        source: 05dadc02889e388d
+        text: a17937c984a3f656
+      consensus-structure:
+        source: 1d03d7bc00fb8ae1
+        text: 5d44a1534f0e8c98
+      introduction:
+        source: c71829479c4e45d2
+        text: 92f83bdd08db1b98
+      introduction-2:
+        source: 4768f9f2227460b8
+        text: c45cc9ca3558f362
+      the-xrp-ledger-protocol-consensus-and-validation:
+        source: 8a9846a84701618f
+        text: 2f11a4090f7d403f
+      the-xrp-ledger-protocol-consensus-and-validation-2:
+        source: 54429221d81c1d08
+        text: 1d94f07bf0713dc7
+      the-xrp-ledger-protocol-consensus-and-validation-3:
+        source: 85a55fb9222a32bc
+        text: a7b311ee085aa5c9
+      key-takeaways:
+        source: 4005dc292c94c9ed
+        text: 52257904e1bd1c54
+      see-also:
+        source: 6ad8f8042895bd19
+        text: 9b07125c293c0a73
+      footnotes:
+        source: 87f2176bbf3c7911
+        text: 656134796c0cb55b
+      footnotes-2:
+        source: 54a31a2120d1b732
+        text: c02f57ed56293e46
+    note: b3239fdf36152367
+    reference: 65e3c0176381ad10

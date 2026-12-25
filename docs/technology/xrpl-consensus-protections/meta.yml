@@ -1,0 +1,39 @@
+title: Consensus Protections Against Attacks and Failure Modes
+url: https://xrpl.org/docs/concepts/consensus-protocol/consensus-protections
+publisher: XRP Ledger Foundation and contributors (XRPL.org)
+license: MIT, Copyright (c) 2023 XRP Ledger Foundation and contributors
+version: XRPLF/xrpl-dev-portal commit 3e22f0003335ebc3f5acade81c3ab3b9fef11959
+accessed: 2026-12-25
+translations:
+  km:
+    status: draft
+    translated: 2026-12-25
+    finished: 8
+    total: 8
+    parts:
+      text:
+        source: 78c5ee9c6ef274e5
+        text: 110ed8205531041f
+      consensus-protections-against-attacks-and-failure-modes:
+        source: 4b075deb37229f58
+        text: 61b01c15e4a1d119
+      individual-validators-misbehaving:
+        source: c982b6233ada6f38
+        text: c9960b4771f43d3d
+      software-vulnerabilities:
+        source: 20e78ace1515e08f
+        text: 10422833199b4a1e
+      sybil-attacks:
+        source: 91d6b94d5c33de75
+        text: a09fe3137a75180b
+      51-attack:
+        source: 686915e556e76702
+        text: 182cde4c17146dd4
+      validator-overlap-requirements:
+        source: df00475063263e11
+        text: da8d959864c66157
+      see-also:
+        source: 6c1dd717faf5bff3
+        text: 166505d0313edc1e
+    note: 6aa6d3729ef7aa2e
+    reference: 871a548b996df8e9

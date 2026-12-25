@@ -1,0 +1,42 @@
+title: Negative UNL
+url: https://xrpl.org/docs/concepts/consensus-protocol/negative-unl
+publisher: XRP Ledger Foundation and contributors (XRPL.org)
+license: MIT, Copyright (c) 2023 XRP Ledger Foundation and contributors
+version: XRPLF/xrpl-dev-portal commit 3e22f0003335ebc3f5acade81c3ab3b9fef11959
+accessed: 2026-12-25
+translations:
+  km:
+    status: draft
+    translated: 2026-12-25
+    finished: 9
+    total: 9
+    parts:
+      text:
+        source: 117cd26d7d32a006
+        text: 001b73cbbc9cf76d
+      negative-unl:
+        source: e5092234d8104cda
+        text: beaa7a941280da32
+      background:
+        source: 006dbc9691a31c79
+        text: f454af3290e9834d
+      summary:
+        source: 57b9fd1b3d5af6b2
+        text: 813899c52c24d7e3
+      how-it-works:
+        source: e3a8f7b1de3fb4c0
+        text: 90b0121490381183
+      how-it-works-2:
+        source: 414d5bbd28236274
+        text: e21424d323bde96e
+      how-it-works-3:
+        source: 9069ed4bfa854156
+        text: 7be0bc2cab42d931
+      how-it-works-4:
+        source: 19151ea7e1777528
+        text: 905b55c191ea9dd2
+      see-also:
+        source: f6096837a15b23ff
+        text: de74c2eace4ea594
+    note: 4d8c4fb4bc054722
+    reference: 2a46f1c3f3c29b35

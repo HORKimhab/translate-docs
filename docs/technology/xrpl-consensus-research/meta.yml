@@ -1,0 +1,21 @@
+title: Consensus Research
+url: https://xrpl.org/docs/concepts/consensus-protocol/consensus-research
+publisher: XRP Ledger Foundation and contributors (XRPL.org)
+license: MIT, Copyright (c) 2023 XRP Ledger Foundation and contributors
+version: XRPLF/xrpl-dev-portal commit 3e22f0003335ebc3f5acade81c3ab3b9fef11959
+accessed: 2026-12-25
+translations:
+  km:
+    status: draft
+    translated: 2026-12-25
+    finished: 2
+    total: 2
+    parts:
+      text:
+        source: 7eca9d2e8de5d3e3
+        text: 258b80c5c6e83c4c
+      consensus-research:
+        source: dad60aa46b2b6595
+        text: 5ac362f1942faee1
+    note: 56c79f71c015acd3
+    reference: 63f690e37dd087c5

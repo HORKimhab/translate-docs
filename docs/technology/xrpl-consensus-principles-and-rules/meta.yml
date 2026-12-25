@@ -1,0 +1,39 @@
+title: Consensus Principles and Rules
+url: https://xrpl.org/docs/concepts/consensus-protocol/consensus-principles-and-rules
+publisher: XRP Ledger Foundation and contributors (XRPL.org)
+license: MIT, Copyright (c) 2023 XRP Ledger Foundation and contributors
+version: XRPLF/xrpl-dev-portal commit 3e22f0003335ebc3f5acade81c3ab3b9fef11959
+accessed: 2026-12-25
+translations:
+  km:
+    status: draft
+    translated: 2026-12-25
+    finished: 8
+    total: 8
+    parts:
+      text:
+        source: 2fe694621c7c191c
+        text: 2384d646df205d2c
+      consensus-principles-and-rules:
+        source: 3a4cd2e7ef6a7e44
+        text: 518a3d5c64571d3a
+      background:
+        source: 135f4ef853820be9
+        text: 82cfb7e5b832d484
+      how-consensus-works:
+        source: a521c2d3854f2a99
+        text: df884556a8bcab75
+      how-consensus-works-2:
+        source: 6097e81dc1995d36
+        text: 51ea19ba76b49596
+      how-consensus-works-3:
+        source: 4991751f85625132
+        text: b60e0daaa2bed2a0
+      philosophy:
+        source: ce1890be1a86dd97
+        text: 58edc220137693e1
+      see-also:
+        source: 77a74369ddb9ecd0
+        text: 2ca213563603d372
+    note: 80288c0a2e385b9e
+    reference: 0a926321e26f4a51
