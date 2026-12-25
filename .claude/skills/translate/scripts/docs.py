@@ -37,6 +37,8 @@ MARKDOWN = (
 )
 LINK = re.compile(r"(\]\(|^ {0,3}\[[^\]\n]+\]:[ \t]*)#([^)\s]+)", re.MULTILINE)
 ANCHOR = re.compile(r'^<a id="part-([^"\n]+)"></a>$', re.MULTILINE)
+REFERENCE_ANCHOR = '<a id="source-reference"></a>'
+ANY_ANCHOR = re.compile(r'^<a id="(part-[^"\n]+|source-reference)"></a>$', re.MULTILINE)
 
 
 class Problem(Exception):
@@ -291,15 +293,30 @@ def select_pages(parts, pages):
     return [f"p{number}" for number in range(first, last + 1)]
 
 
-def language_note(lang, meta, translated):
-    section = read_language(lang).partition("## Unofficial translation note")[2]
-    note = "\n".join(line for line in section.splitlines() if line.startswith(">"))
-    if not all(field in note for field in ("{url}", "{license}", "{translated}")):
+def fill_template(lang, heading, fields, values):
+    section = read_language(lang).partition(f"## {heading}\n")[2].partition("\n## ")[0]
+    lines = [line for line in section.splitlines() if line.startswith(">")]
+    template = "\n".join(lines)
+    missing = [field for field in fields if f"{{{field}}}" not in template]
+    if missing:
         raise Problem(
-            f"languages/{lang}.md needs a quoted note under '## Unofficial translation note'"
-            " with {url}, {license}, and {translated}"
+            f"languages/{lang}.md needs quoted text under '## {heading}'"
+            f" with: {', '.join(missing)}"
         )
-    return note.format_map({**meta, "translated": translated})
+    return template.format_map(values)
+
+
+def language_note(lang, meta, translated):
+    values = {**meta, "translated": translated}
+    return fill_template(
+        lang, "Unofficial translation note", ("url", "license", "translated"), values
+    )
+
+
+def source_reference(lang, meta):
+    fields = ("publisher", "title", "url", "accessed")
+    quoted = fill_template(lang, "Source reference", fields, meta)
+    return "\n".join(line.removeprefix(">").removeprefix(" ") for line in quoted.splitlines())
 
 
 def get_translation(meta, lang):
@@ -310,7 +327,15 @@ def read_translation(folder, lang, translation):
     path = folder / f"{lang}.md"
     if not path.is_file():
         return {}
-    pieces = [piece.strip() for piece in ANCHOR.split(path.read_text(encoding="utf-8"))]
+    text, anchor, reference = path.read_text(encoding="utf-8").partition(REFERENCE_ANCHOR)
+    if "reference" in translation and text.strip() and not anchor:
+        raise Problem(f"{path} has lost its {REFERENCE_ANCHOR} line; put it back")
+    if reference.strip() and digest(reference) != translation.get("reference"):
+        raise Problem(
+            f"{path}: the source reference at the end was changed by hand;"
+            " move your text into a part so nothing is lost"
+        )
+    pieces = [piece.strip() for piece in ANCHOR.split(text)]
     if pieces[0] and digest(pieces[0]) != translation.get("note"):
         raise Problem(
             f"{path}: the note above the first part was changed by hand, or a part anchor is"
@@ -328,7 +353,10 @@ def write_translation(folder, lang, meta, texts):
     note = language_note(lang, meta, translation["translated"])
     translation["note"] = digest(note)
     body = [f'<a id="part-{name}"></a>\n\n{text}' for name, text in texts.items()]
-    (folder / f"{lang}.md").write_text("\n\n".join([note, *body]) + "\n", encoding="utf-8")
+    reference = source_reference(lang, meta)
+    translation["reference"] = digest(reference)
+    pieces = [note, *body, REFERENCE_ANCHOR, reference]
+    (folder / f"{lang}.md").write_text("\n\n".join(pieces) + "\n", encoding="utf-8")
     save_meta(folder, meta)
 
 
@@ -410,7 +438,7 @@ def done(args):
     if args.part in parts:
         if not text:
             raise Problem("the translation is empty")
-        if ANCHOR.search(text):
+        if ANY_ANCHOR.search(text):
             raise Problem("the translation contains a part anchor")
         if any(args.folder.glob("source.md")):
             text, missing = point_links(text, parts)
@@ -501,12 +529,12 @@ def language_fonts(lang):
 
 
 def render(text):
-    names = ANCHOR.findall(text)
+    names = ANY_ANCHOR.findall(text)
     key = digest(text)
     numbers = iter(range(len(names)))
-    body = MARKDOWN.render(ANCHOR.sub(lambda _: f"anchor{key}n{next(numbers)}n", text))
+    body = MARKDOWN.render(ANY_ANCHOR.sub(lambda _: f"anchor{key}n{next(numbers)}n", text))
     for number, name in enumerate(names):
-        anchor = f'<a id="part-{html.escape(name)}"></a>'
+        anchor = f'<a id="{html.escape(name)}"></a>'
         body = body.replace(f"<p>anchor{key}n{number}n</p>", anchor)
     return body.replace("<pre>", '<pre lang="en">')
 

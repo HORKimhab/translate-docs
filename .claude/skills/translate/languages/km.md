@@ -46,3 +46,9 @@ Khmer script everywhere except:
 > ការបកប្រែនេះមិនមែនជាការបកប្រែផ្លូវការទេ។ បើមានចំណុចខុសគ្នា សូមយកឯកសារដើមជាគោល។
 >
 > ឯកសារដើម៖ [{title}]({url}) ដោយ {publisher}។ អាជ្ញាប័ណ្ណ៖ {license}។ កាលបរិច្ឆេទបកប្រែ៖ {translated}។
+
+## Source reference
+
+> ## ឯកសារយោងដើម (Original Reference)
+>
+> {publisher}, "{title}," [{url}]({url})។ ចូលមើលនៅថ្ងៃទី {accessed}។

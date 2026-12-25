@@ -64,12 +64,13 @@ Done when `plan` shows every requested part as `done`. After a stop, running the
 
 ## 3. Finish
 
-1. `docs.py pdf <folder> <lang>`, then look at the page 1 image it names. Text is justified, and Khmer lines break only between words; write no word breaks yourself. For a document with nested lists, tables, code, or images, look at those pages too.
-2. `docs.py index`.
-3. Report the files, the parts still open, new glossary terms, and any phrase whose meaning was uncertain.
+1. Check the references. `done` ends every translation with a reference to the original: publisher, title, URL, and access date from `meta.yml`. Confirm it is there and correct. The document's own reference list and citation numbers such as `[1]` must also be complete and unchanged.
+2. `docs.py pdf <folder> <lang>`, then look at the page 1 image it names. Text is justified, and Khmer lines break only between words; write no word breaks yourself. For a document with nested lists, tables, code, or images, look at those pages too.
+3. `docs.py index`.
+4. Report the files, the parts still open, new glossary terms, and any phrase whose meaning was uncertain.
 
 The translation stays `draft`. Only after the user says a fluent reader has checked it, set `status: reviewed` in `meta.yml` and run `docs.py index`. Commit, push, or create a Release only when asked.
 
 ## Add a language
 
-Copy `languages/km.md` to `languages/<lang>.md` and `glossary/km.md` to `glossary/<lang>.md`, then rewrite both. The script reads two parts of the language file, so keep them: `- Headings: <font>` and `- Body: <font>`, and the quoted note under `## Unofficial translation note` with `{title}`, `{url}`, `{publisher}`, `{license}`, and `{translated}`.
+Copy `languages/km.md` to `languages/<lang>.md` and `glossary/km.md` to `glossary/<lang>.md`, then rewrite both. The script reads three parts of the language file, so keep them: `- Headings: <font>` and `- Body: <font>`; the quoted note under `## Unofficial translation note` with `{title}`, `{url}`, `{publisher}`, `{license}`, and `{translated}`; and the quoted reference under `## Source reference` with `{publisher}`, `{title}`, `{url}`, and `{accessed}`.

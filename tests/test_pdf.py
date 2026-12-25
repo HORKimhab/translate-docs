@@ -130,7 +130,7 @@ def test_khmer_paragraphs_fill_both_margins(doc):
     lines = {}
     for top, right in re.findall(r'<line xMin="[\d.]+" yMin="([\d.]+)" xMax="([\d.]+)"', layout):
         lines[float(top)] = max(lines.get(float(top), 0), float(right))
-    paragraph = [right for top, right in sorted(lines.items()) if 200 < top < 800][:-1]
-    assert len(paragraph) > 4
+    paragraph = [right for top, right in sorted(lines.items()) if top > 200][:5]
+    assert len(paragraph) == 5
     assert min(paragraph) > 530
     assert (doc / "km.md").read_text() == before
