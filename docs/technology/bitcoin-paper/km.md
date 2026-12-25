@@ -255,4 +255,4 @@ q=0.45    z=340
 
 ## ឯកសារយោងដើម (Original Reference)
 
-Satoshi Nakamoto, "Bitcoin: A Peer-to-Peer Electronic Cash System," [https://bitcoin.org/bitcoin.pdf](https://bitcoin.org/bitcoin.pdf)។ ចូលមើលនៅថ្ងៃទី 2026-12-25។
+Satoshi Nakamoto, "Bitcoin: A Peer-to-Peer Electronic Cash System," [https://bitcoin.org/bitcoin.pdf](https://bitcoin.org/bitcoin.pdf), accessed 2026-12-25.
