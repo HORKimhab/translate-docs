@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 610" width="1000" height="610" font-family="Battambang, 'Khmer OS Battambang', 'Noto Sans Khmer', sans-serif">
+<title>មែកធាង Merkle</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 1L10 5L0 9z" fill="#333"/></marker><marker id="r" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 1L10 5L0 9z" fill="#a3352b"/></marker></defs>
+<rect width="1000" height="610" fill="#fff"/>
+<rect x="93" y="34" width="340" height="98" rx="3" fill="none" stroke="#999"/>
+<polyline points="264,108 184,162" fill="none" stroke="#999" stroke-width="1.2"/>
+<polyline points="264,108 366,162" fill="none" stroke="#999" stroke-width="1.2"/>
+<polyline points="184,206 90,250" fill="none" stroke="#999" stroke-width="1.2"/>
+<polyline points="184,206 250,250" fill="none" stroke="#999" stroke-width="1.2"/>
+<polyline points="250,294 204,338" fill="none" stroke="#999" stroke-width="1.2"/>
+<polyline points="250,294 360,338" fill="none" stroke="#999" stroke-width="1.2"/>
+<polyline points="204,382 116,426" fill="none" stroke="#999" stroke-width="1.2"/>
+<polyline points="204,382 250,426" fill="none" stroke="#999" stroke-width="1.2"/>
+<polyline points="356,206 334,246" fill="none" stroke="#999" stroke-width="1.2"/>
+<polyline points="376,206 398,246" fill="none" stroke="#999" stroke-width="1.2"/>
+<text x="360.2" y="250.0" font-size="16" fill="#888" xml:space="preserve">...</text>
+<polyline points="80,294 58,334" fill="none" stroke="#999" stroke-width="1.2"/>
+<polyline points="100,294 122,334" fill="none" stroke="#999" stroke-width="1.2"/>
+<text x="84.2" y="338.0" font-size="16" fill="#888" xml:space="preserve">...</text>
+<polyline points="350,382 328,422" fill="none" stroke="#999" stroke-width="1.2"/>
+<polyline points="370,382 392,422" fill="none" stroke="#999" stroke-width="1.2"/>
+<text x="354.2" y="426.0" font-size="16" fill="#888" xml:space="preserve">...</text>
+<polyline points="250,470 250,520" fill="none" stroke="#999" stroke-width="1.2"/>
+<rect x="205" y="64" width="118" height="44" rx="3" fill="#c9f0c9" stroke="#009a00"/>
+<text x="247.1" y="92.0" font-size="17" fill="#111" xml:space="preserve">2f9c</text>
+<rect x="125" y="162" width="118" height="44" rx="3" fill="#c9f0c9" stroke="#009a00"/>
+<text x="165.2" y="190.0" font-size="17" fill="#111" xml:space="preserve">48a5</text>
+<rect x="307" y="162" width="118" height="44" rx="3" fill="#cbcaf3" stroke="#1010e0"/>
+<text x="346.8" y="190.0" font-size="17" fill="#111" xml:space="preserve">d063</text>
+<rect x="31" y="250" width="118" height="44" rx="3" fill="#cbcaf3" stroke="#1010e0"/>
+<text x="72.5" y="278.0" font-size="17" fill="#111" xml:space="preserve">1328</text>
+<rect x="191" y="250" width="118" height="44" rx="3" fill="#c9f0c9" stroke="#009a00"/>
+<text x="231.1" y="278.0" font-size="17" fill="#111" xml:space="preserve">d8ca</text>
+<rect x="145" y="338" width="118" height="44" rx="3" fill="#c9f0c9" stroke="#009a00"/>
+<text x="185.2" y="366.0" font-size="17" fill="#111" xml:space="preserve">e74b</text>
+<rect x="301" y="338" width="118" height="44" rx="3" fill="#cbcaf3" stroke="#1010e0"/>
+<text x="341.4" y="366.0" font-size="17" fill="#111" xml:space="preserve">a8b5</text>
+<rect x="57" y="426" width="118" height="44" rx="3" fill="#cbcaf3" stroke="#1010e0"/>
+<text x="98.1" y="454.0" font-size="17" fill="#111" xml:space="preserve">d187</text>
+<rect x="191" y="426" width="118" height="44" rx="3" fill="#c9f0c9" stroke="#009a00"/>
+<text x="232.9" y="454.0" font-size="17" fill="#111" xml:space="preserve">12c5</text>
+<rect x="191" y="520" width="118" height="72" rx="3" fill="#cbcaf3" stroke="#1010e0"/>
+<text x="214.0" y="545.0" font-size="12.5" fill="#111" xml:space="preserve">Alice -&gt; Bob</text>
+<text x="221.2" y="575.0" font-size="17" fill="#111" xml:space="preserve">20 BTC</text>
+<rect x="547" y="34" width="340" height="98" rx="3" fill="none" stroke="#999"/>
+<polyline points="718,108 638,162" fill="none" stroke="#999" stroke-width="1.2"/>
+<polyline points="718,108 820,162" fill="none" stroke="#999" stroke-width="1.2"/>
+<polyline points="638,206 544,250" fill="none" stroke="#999" stroke-width="1.2"/>
+<polyline points="638,206 704,250" fill="none" stroke="#999" stroke-width="1.2"/>
+<polyline points="704,294 658,338" fill="none" stroke="#999" stroke-width="1.2"/>
+<polyline points="704,294 814,338" fill="none" stroke="#999" stroke-width="1.2"/>
+<polyline points="658,382 570,426" fill="none" stroke="#999" stroke-width="1.2"/>
+<polyline points="658,382 704,426" fill="none" stroke="#999" stroke-width="1.2"/>
+<polyline points="810,206 788,246" fill="none" stroke="#999" stroke-width="1.2"/>
+<polyline points="830,206 852,246" fill="none" stroke="#999" stroke-width="1.2"/>
+<text x="814.2" y="250.0" font-size="16" fill="#888" xml:space="preserve">...</text>
+<polyline points="534,294 512,334" fill="none" stroke="#999" stroke-width="1.2"/>
+<polyline points="554,294 576,334" fill="none" stroke="#999" stroke-width="1.2"/>
+<text x="538.2" y="338.0" font-size="16" fill="#888" xml:space="preserve">...</text>
+<polyline points="804,382 782,422" fill="none" stroke="#999" stroke-width="1.2"/>
+<polyline points="824,382 846,422" fill="none" stroke="#999" stroke-width="1.2"/>
+<text x="808.2" y="426.0" font-size="16" fill="#888" xml:space="preserve">...</text>
+<polyline points="704,470 704,520" fill="none" stroke="#999" stroke-width="1.2"/>
+<rect x="659" y="64" width="118" height="44" rx="3" fill="#e0dada" stroke="#888"/>
+<text x="701.1" y="92.0" font-size="17" fill="#111" xml:space="preserve">2f9c</text>
+<rect x="579" y="162" width="118" height="44" rx="3" fill="#e0dada" stroke="#888"/>
+<text x="619.2" y="190.0" font-size="17" fill="#111" xml:space="preserve">48a5</text>
+<rect x="761" y="162" width="118" height="44" rx="3" fill="#fff" stroke="#999"/>
+<text x="800.8" y="190.0" font-size="17" fill="#8a8a8a" xml:space="preserve">d063</text>
+<rect x="485" y="250" width="118" height="44" rx="3" fill="#fff" stroke="#999"/>
+<text x="526.5" y="278.0" font-size="17" fill="#8a8a8a" xml:space="preserve">1328</text>
+<rect x="645" y="250" width="118" height="44" rx="3" fill="#e0dada" stroke="#888"/>
+<text x="685.1" y="278.0" font-size="17" fill="#111" xml:space="preserve">d8ca</text>
+<rect x="599" y="338" width="118" height="44" rx="3" fill="#f3c9c9" stroke="#e01010"/>
+<text x="639.1" y="366.0" font-size="17" fill="#c00000" xml:space="preserve">94bc</text>
+<rect x="755" y="338" width="118" height="44" rx="3" fill="#fff" stroke="#999"/>
+<text x="795.4" y="366.0" font-size="17" fill="#8a8a8a" xml:space="preserve">a8b5</text>
+<rect x="511" y="426" width="118" height="44" rx="3" fill="#fff" stroke="#999"/>
+<text x="552.1" y="454.0" font-size="17" fill="#8a8a8a" xml:space="preserve">d187</text>
+<rect x="645" y="426" width="118" height="44" rx="3" fill="#f3c9c9" stroke="#e01010"/>
+<text x="686.7" y="454.0" font-size="17" fill="#c00000" xml:space="preserve">4a2f</text>
+<rect x="645" y="520" width="118" height="72" rx="3" fill="#f3c9c9" stroke="#e01010"/>
+<text x="668.0" y="545.0" font-size="12.5" fill="#c00000" xml:space="preserve">Alice -&gt; Eve</text>
+<text x="675.2" y="575.0" font-size="17" fill="#c00000" xml:space="preserve">20 BTC</text>
+<path d="M838 478 C835 430 770 420 740 412 C700 400 680 350 672 312" fill="none" stroke="#a3352b" stroke-width="1.2" marker-end="url(#r)"/>
+<text x="864.9" y="500.0" font-size="14" fill="#c00000" xml:space="preserve">កំហុស៖</text>
+<text x="829.3" y="522.0" font-size="14" fill="#c00000" xml:space="preserve">hash(94bc+a8b5)</text>
+<text x="861.6" y="544.0" font-size="14" fill="#c00000" xml:space="preserve">!= d8ca</text>
+</svg>

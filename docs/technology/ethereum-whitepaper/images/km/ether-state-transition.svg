@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 470" width="980" height="470" font-family="Battambang, 'Khmer OS Battambang', 'Noto Sans Khmer', sans-serif">
+<title>ការប្តូរស្ថានភាពក្នុង Ethereum</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 1L10 5L0 9z" fill="#333"/></marker><marker id="r" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 1L10 5L0 9z" fill="#a3352b"/></marker></defs>
+<rect width="980" height="470" fill="#fff"/>
+<rect x="10" y="10" width="350" height="450" rx="3" fill="#f7d9c8" stroke="#999"/>
+<text x="24.0" y="42.0" font-size="19" font-weight="700" fill="#c4551a" xml:space="preserve">ស្ថានភាព</text>
+<rect x="22" y="56" width="326" height="46" rx="3" fill="#fbf3ee" stroke="#333"/>
+<text x="34.0" y="76.0" font-size="13" fill="#111" xml:space="preserve">14c5f8ba:</text>
+<text x="34.0" y="94.0" font-size="13" fill="#111" xml:space="preserve">- 1024 eth</text>
+<rect x="22" y="110" width="326" height="124" rx="3" fill="#fbf3ee" stroke="#333"/>
+<text x="34.0" y="130.0" font-size="13" fill="#111" xml:space="preserve">bb75a980:</text>
+<text x="34.0" y="148.0" font-size="13" fill="#111" xml:space="preserve">- 5202 eth</text>
+<text x="34.0" y="172.0" font-size="11" fill="#111" xml:space="preserve">if !contract.storage[tx.data[0]]:</text>
+<text x="34.0" y="188.0" font-size="11" fill="#111" xml:space="preserve">    contract.storage[tx.data[0]] = tx.data[1]</text>
+<text x="34.0" y="216.0" font-size="13" fill="#111" xml:space="preserve">[0, 235235, 0, ALICE ...</text>
+<rect x="22" y="242" width="326" height="142" rx="3" fill="#fbf3ee" stroke="#333"/>
+<text x="34.0" y="262.0" font-size="13" fill="#111" xml:space="preserve">892bf92f:</text>
+<text x="34.0" y="280.0" font-size="13" fill="#111" xml:space="preserve">- 0 eth</text>
+<text x="34.0" y="304.0" font-size="11" fill="#111" xml:space="preserve">send(tx.value / 3, contract.storage[0])</text>
+<text x="34.0" y="320.0" font-size="11" fill="#111" xml:space="preserve">send(tx.value / 3, contract.storage[1])</text>
+<text x="34.0" y="336.0" font-size="11" fill="#111" xml:space="preserve">send(tx.value / 3, contract.storage[2])</text>
+<text x="34.0" y="362.0" font-size="13" fill="#111" xml:space="preserve">[ALICE, BOB, CHARLIE]</text>
+<rect x="22" y="392" width="326" height="56" rx="3" fill="#fbf3ee" stroke="#333"/>
+<text x="34.0" y="412.0" font-size="13" fill="#111" xml:space="preserve">4096ad65</text>
+<text x="34.0" y="430.0" font-size="13" fill="#111" xml:space="preserve">- 77 eth</text>
+<rect x="620" y="10" width="350" height="450" rx="3" fill="#f7d9c8" stroke="#999"/>
+<text x="634.0" y="42.0" font-size="19" font-weight="700" fill="#c4551a" xml:space="preserve">ស្ថានភាព</text>
+<text x="698.3" y="42.0" font-size="19" font-weight="700" fill="#c4551a" xml:space="preserve">&#x27;</text>
+<rect x="632" y="56" width="326" height="46" rx="3" fill="#fbf3ee" stroke="#333"/>
+<text x="644.0" y="76.0" font-size="13" fill="#111" xml:space="preserve">14c5f8ba:</text>
+<text x="644.0" y="94.0" font-size="13" fill="#111" xml:space="preserve">- 1014 eth</text>
+<rect x="632" y="110" width="326" height="124" rx="3" fill="#fbf3ee" stroke="#333"/>
+<text x="644.0" y="130.0" font-size="13" fill="#111" xml:space="preserve">bb75a980:</text>
+<text x="644.0" y="148.0" font-size="13" fill="#111" xml:space="preserve">- 5212 eth</text>
+<text x="644.0" y="172.0" font-size="11" fill="#111" xml:space="preserve">if !contract.storage[tx.data[0]]:</text>
+<text x="644.0" y="188.0" font-size="11" fill="#111" xml:space="preserve">    contract.storage[tx.data[0]] = tx.data[1]</text>
+<text x="644.0" y="216.0" font-size="13" fill="#111" xml:space="preserve">[0, 235235, CHARLIE, ALICE ...</text>
+<rect x="632" y="242" width="326" height="142" rx="3" fill="#fbf3ee" stroke="#333"/>
+<text x="644.0" y="262.0" font-size="13" fill="#111" xml:space="preserve">892bf92f:</text>
+<text x="644.0" y="280.0" font-size="13" fill="#111" xml:space="preserve">- 0 eth</text>
+<text x="644.0" y="304.0" font-size="11" fill="#111" xml:space="preserve">send(tx.value / 3, contract.storage[0])</text>
+<text x="644.0" y="320.0" font-size="11" fill="#111" xml:space="preserve">send(tx.value / 3, contract.storage[1])</text>
+<text x="644.0" y="336.0" font-size="11" fill="#111" xml:space="preserve">send(tx.value / 3, contract.storage[2])</text>
+<text x="644.0" y="362.0" font-size="13" fill="#111" xml:space="preserve">[ALICE, BOB, CHARLIE]</text>
+<rect x="632" y="392" width="326" height="56" rx="3" fill="#fbf3ee" stroke="#333"/>
+<text x="644.0" y="412.0" font-size="13" fill="#111" xml:space="preserve">4096ad65</text>
+<text x="644.0" y="430.0" font-size="13" fill="#111" xml:space="preserve">- 77 eth</text>
+<rect x="400" y="75" width="180" height="320" rx="3" fill="#f7d9c8" stroke="#999"/>
+<text x="412.0" y="102.0" font-size="15" font-weight="700" fill="#c4551a" xml:space="preserve">ប្រតិបត្តិការ</text>
+<text x="418.0" y="126.0" font-size="13" fill="#111" xml:space="preserve">ពី៖</text>
+<text x="436.0" y="147.0" font-size="13" fill="#111" xml:space="preserve">14c5f8ba</text>
+<text x="418.0" y="167.0" font-size="13" fill="#111" xml:space="preserve">ទៅ៖</text>
+<text x="436.0" y="188.0" font-size="13" fill="#111" xml:space="preserve">bb75a980</text>
+<text x="418.0" y="208.0" font-size="13" fill="#111" xml:space="preserve">តម្លៃ៖</text>
+<text x="436.0" y="229.0" font-size="13" fill="#111" xml:space="preserve">10</text>
+<text x="418.0" y="249.0" font-size="13" fill="#111" xml:space="preserve">ទិន្នន័យ៖</text>
+<text x="436.0" y="270.0" font-size="13" fill="#111" xml:space="preserve">2,</text>
+<text x="436.0" y="290.0" font-size="13" fill="#111" xml:space="preserve">CHARLIE</text>
+<text x="418.0" y="310.0" font-size="13" fill="#111" xml:space="preserve">ហត្ថលេខា៖</text>
+<text x="436.0" y="331.0" font-size="13" fill="#111" xml:space="preserve">30452fdedb3d</text>
+<text x="436.0" y="351.0" font-size="13" fill="#111" xml:space="preserve">f7959f2ceb8a1</text>
+<polyline points="360,235 400,235" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#a)"/>
+<polyline points="580,235 620,235" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#a)"/>
+</svg>

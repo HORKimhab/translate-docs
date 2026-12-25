@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" font-family="Battambang, 'Khmer OS Battambang', 'Noto Sans Khmer', sans-serif">
+<title>ខ្សែសង្វាក់ប្លុក</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 1L10 5L0 9z" fill="#333"/></marker><marker id="r" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 1L10 5L0 9z" fill="#a3352b"/></marker></defs>
+<rect width="900" height="260" fill="#fff"/>
+<rect x="40" y="10" width="215" height="235" rx="3" fill="#f7d9c8" stroke="#999"/>
+<text x="50.0" y="40.0" font-size="17" font-weight="700" fill="#c4551a" xml:space="preserve">ប្លុក</text>
+<text x="70.3" y="40.0" font-size="17" font-weight="700" fill="#c4551a" xml:space="preserve"> 5624</text>
+<rect x="48" y="58" width="199" height="34" rx="3" fill="#fbf3ee" stroke="#333"/>
+<text x="57.0" y="79.0" font-size="12" fill="#111" xml:space="preserve">ពេលវេលា៖</text>
+<text x="105.8" y="79.0" font-size="12" fill="#111" xml:space="preserve"> 135762214</text>
+<rect x="48" y="102" width="199" height="34" rx="3" fill="#fbf3ee" stroke="#333"/>
+<text x="57.0" y="123.0" font-size="12" fill="#111" xml:space="preserve">លេខប្រើម្តង៖</text>
+<text x="112.9" y="123.0" font-size="12" fill="#111" xml:space="preserve"> 581512551</text>
+<rect x="48" y="146" width="199" height="34" rx="3" fill="#fbf3ee" stroke="#333"/>
+<text x="57.0" y="167.0" font-size="12" fill="#111" xml:space="preserve">ហាសមុន៖</text>
+<text x="102.2" y="167.0" font-size="12" fill="#111" xml:space="preserve"> 0fc8125b6ed4</text>
+<rect x="48" y="198" width="199" height="34" rx="3" fill="#fbf3ee" stroke="#333"/>
+<text x="112.7" y="219.1" font-size="12.5" fill="#111" xml:space="preserve">&lt; </text>
+<text x="123.2" y="219.1" font-size="12.5" fill="#111" xml:space="preserve">ប្រតិបត្តិការ</text>
+<text x="171.6" y="219.1" font-size="12.5" fill="#111" xml:space="preserve"> &gt;</text>
+<polyline points="5,145 40,145" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#a)"/>
+<path d="M255 10 C280 10 265 145 290 145 C265 145 280 245 255 245" fill="none" stroke="#888" stroke-width="1.2"/>
+<polyline points="290,145 325,145" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#a)"/>
+<rect x="325" y="10" width="215" height="235" rx="3" fill="#f7d9c8" stroke="#999"/>
+<text x="335.0" y="40.0" font-size="17" font-weight="700" fill="#c4551a" xml:space="preserve">ប្លុក</text>
+<text x="355.3" y="40.0" font-size="17" font-weight="700" fill="#c4551a" xml:space="preserve"> 5625</text>
+<rect x="333" y="58" width="199" height="34" rx="3" fill="#fbf3ee" stroke="#333"/>
+<text x="342.0" y="79.0" font-size="12" fill="#111" xml:space="preserve">ពេលវេលា៖</text>
+<text x="390.8" y="79.0" font-size="12" fill="#111" xml:space="preserve"> 135762858</text>
+<rect x="333" y="102" width="199" height="34" rx="3" fill="#fbf3ee" stroke="#333"/>
+<text x="342.0" y="123.0" font-size="12" fill="#111" xml:space="preserve">លេខប្រើម្តង៖</text>
+<text x="397.9" y="123.0" font-size="12" fill="#111" xml:space="preserve"> 653312362</text>
+<rect x="333" y="146" width="199" height="34" rx="3" fill="#fbf3ee" stroke="#333"/>
+<text x="342.0" y="167.0" font-size="12" fill="#111" xml:space="preserve">ហាសមុន៖</text>
+<text x="387.2" y="167.0" font-size="12" fill="#111" xml:space="preserve"> 85cb1976c171</text>
+<rect x="333" y="198" width="199" height="34" rx="3" fill="#fbf3ee" stroke="#333"/>
+<text x="397.7" y="219.1" font-size="12.5" fill="#111" xml:space="preserve">&lt; </text>
+<text x="408.2" y="219.1" font-size="12.5" fill="#111" xml:space="preserve">ប្រតិបត្តិការ</text>
+<text x="456.6" y="219.1" font-size="12.5" fill="#111" xml:space="preserve"> &gt;</text>
+<path d="M540 10 C565 10 550 145 575 145 C550 145 565 245 540 245" fill="none" stroke="#888" stroke-width="1.2"/>
+<polyline points="575,145 610,145" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#a)"/>
+<rect x="610" y="10" width="215" height="235" rx="3" fill="#f7d9c8" stroke="#999"/>
+<text x="620.0" y="40.0" font-size="17" font-weight="700" fill="#c4551a" xml:space="preserve">ប្លុក</text>
+<text x="640.3" y="40.0" font-size="17" font-weight="700" fill="#c4551a" xml:space="preserve"> 5626</text>
+<rect x="618" y="58" width="199" height="34" rx="3" fill="#fbf3ee" stroke="#333"/>
+<text x="627.0" y="79.0" font-size="12" fill="#111" xml:space="preserve">ពេលវេលា៖</text>
+<text x="675.8" y="79.0" font-size="12" fill="#111" xml:space="preserve"> 135763321</text>
+<rect x="618" y="102" width="199" height="34" rx="3" fill="#fbf3ee" stroke="#333"/>
+<text x="627.0" y="123.0" font-size="12" fill="#111" xml:space="preserve">លេខប្រើម្តង៖</text>
+<text x="682.9" y="123.0" font-size="12" fill="#111" xml:space="preserve"> 2092352335</text>
+<rect x="618" y="146" width="199" height="34" rx="3" fill="#fbf3ee" stroke="#333"/>
+<text x="627.0" y="167.0" font-size="12" fill="#111" xml:space="preserve">ហាសមុន៖</text>
+<text x="672.2" y="167.0" font-size="12" fill="#111" xml:space="preserve"> 8ef2752b7bc3</text>
+<rect x="618" y="198" width="199" height="34" rx="3" fill="#fbf3ee" stroke="#333"/>
+<text x="682.7" y="219.1" font-size="12.5" fill="#111" xml:space="preserve">&lt; </text>
+<text x="693.2" y="219.1" font-size="12.5" fill="#111" xml:space="preserve">ប្រតិបត្តិការ</text>
+<text x="741.6" y="219.1" font-size="12.5" fill="#111" xml:space="preserve"> &gt;</text>
+<path d="M825 10 C850 10 835 145 860 145 C835 145 850 245 825 245" fill="none" stroke="#888" stroke-width="1.2"/>
+<polyline points="860,145 892,145" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#a)"/>
+</svg>
