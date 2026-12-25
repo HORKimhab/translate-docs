@@ -87,3 +87,10 @@ def test_internal_links_work_in_the_pdf(doc):
         ["pdfinfo", "-dests", doc / "km.pdf"], capture_output=True, text=True
     ).stdout
     assert "part-drink-water" in targets
+
+
+def test_code_keeps_its_indentation(doc):
+    finish(doc, "guide", "# ក\n\n```c\nfor\n    BRACE\n    {\n```")
+    assert run("pdf", doc, "km").returncode == 0
+    pdf = doc / "km.pdf"
+    assert abs(left_edge(pdf, "{") - left_edge(pdf, "BRACE")) < 1

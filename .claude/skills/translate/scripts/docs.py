@@ -502,7 +502,7 @@ def render(text):
     for number, name in enumerate(names):
         anchor = f'<a id="part-{html.escape(name)}"></a>'
         body = body.replace(f"<p>anchor{key}n{number}n</p>", anchor)
-    return body
+    return body.replace("<pre>", '<pre lang="en">')
 
 
 def has_local_script(body):
