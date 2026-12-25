@@ -168,6 +168,11 @@ def join_blocks(blocks):
     return [chunk.strip() for chunk in [*chunks, current] if chunk.strip()]
 
 
+def split_heading(heading):
+    found = HEADING_ID.search(heading)
+    return (heading[: found.start()], found[1]) if found else (heading, None)
+
+
 def find_headings(text):
     tokens = MARKDOWN.parse(text)
     return [
@@ -188,8 +193,8 @@ def text_parts(path):
     for blocks in sections:
         first = MARKDOWN.parse(blocks[0])[:2] if blocks and path.suffix == ".md" else []
         titled = len(first) == 2 and first[0].tag in ("h1", "h2")
-        base = re.sub(r"[^\w]+", "-", HEADING_ID.sub("", first[1].content).lower()) if titled else ""
-        base = base.strip("-_")
+        title = split_heading(first[1].content)[0] if titled else ""
+        base = re.sub(r"[^\w]+", "-", title.lower()).strip("-_")
         for chunk in join_blocks(blocks):
             name = base or "text"
             number = 2
@@ -204,9 +209,8 @@ def link_targets(parts):
     targets = {}
     for name, part in parts.items():
         for heading in find_headings(part.text):
-            written = HEADING_ID.search(heading)
-            plain = re.sub(r"[^\w\- ]", "", heading.lower()).replace(" ", "-")
-            base = written[1] if written else plain
+            title, written_id = split_heading(heading)
+            base = written_id or re.sub(r"[^\w\- ]", "", title.lower()).replace(" ", "-")
             slug, number = base, 1
             while slug in targets:
                 slug = f"{base}-{number}"
