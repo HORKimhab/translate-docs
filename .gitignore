@@ -5,3 +5,4 @@ __pycache__/
 .venv/
 .pytest_cache/
 docs/technology/bitcoin-paper/source.pdf
+docs/technology/xrp-ledger-consensus-analysis/source.pdf
