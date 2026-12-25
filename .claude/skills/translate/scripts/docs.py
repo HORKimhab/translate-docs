@@ -544,6 +544,11 @@ def render(text):
     for number, name in enumerate(names):
         anchor = f'<a id="{html.escape(name)}"></a>'
         body = body.replace(f"<p>anchor{key}n{number}n</p>", anchor)
+    body = re.sub(
+        r'<ol start="(\d+)">',
+        lambda start: f'<ol start="{start[1]}" style="counter-reset: list-item {int(start[1]) - 1}">',
+        body,
+    )
     return body.replace("<pre>", '<pre lang="en">')
 
 
