@@ -27,6 +27,7 @@ Public domain, an open license that permits translations, or written permission 
 ## Translations
 
 - Every translation is full and faithful, never a summary.
+- Every translation gives the original wording in brackets beside each heading and the first use of each key term, by the rules in `languages/<lang>.md`.
 - PDF text is justified, with line breaks only between words. `docs.py pdf` does this; keep it when changing the template.
 - Every translation carries the unofficial translation note, a link to the original, its license, and the translation date.
 - A translation starts as `draft`. Only a fluent human reader's check makes it `reviewed`; Claude never sets that status on its own.

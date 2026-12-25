@@ -55,9 +55,10 @@ For each part to translate, in order and one at a time:
 
 1. Read it with `docs.py plan <folder> <lang> --show <part>`. For a PDF, also view the page image with Read: extracted text loses tables and columns, and length `0` means a scanned page. A sentence that crosses pages belongs to the page where it starts. Leave out running headers, footers, and page numbers.
 2. Translate all of it as Markdown by the language rules. Turn raw HTML into Markdown. Write formulas and result tables as fenced `text` blocks, and keep code unchanged. Redraw a diagram as an SVG with translated labels in `images/<lang>/`, with alt text that says what it shows; the PDF draws it as a picture. Keep links to a heading in the document as they are (`#drink-water`): `done` points them at the translated part, and names any without a target.
-3. Compare with the source: every heading, list item, table row, number, date, name, and link is there, with the same meaning.
-4. Write it to a file in a temp folder, then save it: `docs.py done <folder> <lang> <part> < <temp file>`.
-5. Add new terms to the glossary, marked `(new)`.
+3. Give the source wording beside headings and the first use of key terms, as the language file says. `glossary/<lang>.md` has the pairs.
+4. Compare with the source: every heading, list item, table row, number, date, name, and link is there, with the same meaning.
+5. Write it to a file in a temp folder, then save it: `docs.py done <folder> <lang> <part> < <temp file>`.
+6. Add new terms to the glossary, marked `(new)`.
 
 Done when `plan` shows every requested part as `done`. After a stop, running the same command resumes here.
 
