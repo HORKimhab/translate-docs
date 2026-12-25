@@ -273,3 +273,25 @@ One Khmer term per concept, used in every document. Rows marked `(new)` were add
 | proposition / theorem | សំណើគណិត / ទ្រឹស្តីបទ (new) |
 | lemma / corollary / proof | ទ្រឹស្តីបទជំនួយ / វិបាក / សម្រាយបញ្ជាក់ (new) |
 | if and only if (iff) | លុះត្រាតែ និងគ្រាន់តែ (new) |
+| Byzantine Generals Problem | បញ្ហាមេទ័ពប៊ីហ្សង់ទីន (new) |
+| Byzantine failure | ការបរាជ័យប៊ីហ្សង់ទីន (new) |
+| correctness (strong / weak) | ភាពត្រឹមត្រូវ (ខ្លាំង / ខ្សោយ) (new) |
+| agreement | ការព្រមព្រៀង (new) |
+| utility | អត្ថប្រយោជន៍ (new) |
+| fraudulent transaction | ប្រតិបត្តិការក្លែងបន្លំ (new) |
+| server | ម៉ាស៊ីនមេ (new) |
+| last-closed ledger / open ledger | បញ្ជីកត់ត្រាបិទចុងក្រោយ / បញ្ជីកត់ត្រាបើក (new) |
+| proposer | អ្នកស្នើ (new) |
+| candidate set | សំណុំបេក្ខជន (new) |
+| nonfaulty | គ្មានកំហុស (new) |
+| axiom | ស្វ័យសត្យ (new) |
+| trivial (solution, consensus) | ឥតខ្លឹមសារ (new) |
+| convergence | ការរួមចូលគ្នា (new) |
+| connectivity | ការតភ្ជាប់ (new) |
+| clique | ក្រុមតភ្ជាប់ពេញលេញ (new) |
+| cartel | ក្រុមឃុបឃិត (new) |
+| binomial distribution | របាយទ្វេធា (new) |
+| upper bound / lower bound | ព្រំដែនខាងលើ / ព្រំដែនក្រោម (new) |
+| network split | ការបែកបណ្តាញ (new) |
+| partial validation | ការផ្ទៀងផ្ទាត់ដោយផ្នែក (new) |
+| simulation / simulator | ការក្លែងធ្វើ / កម្មវិធីក្លែងធ្វើ (new) |
