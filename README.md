@@ -46,4 +46,16 @@ Only documents that may be translated and shared: public domain, an open license
 
 ## Disclaimer
 
-These translations are unofficial. If a translation and the original differ, follow the original. Each document keeps its own license.
+These translations are unofficial. If a translation and the original differ, follow the original.
+
+## License
+
+| Content | License |
+|---|---|
+| Skill, scripts, tests, templates, glossary, and project docs | [MIT](LICENSE) |
+| Original documents (`source.*`) and their images | The original's own license, unchanged |
+| Translations (`km.md` and its PDF) | The same license as the original |
+
+The MIT license does not cover original documents or their translations. Each document's license is in its `meta.yml` and in the note at the top of the translation.
+
+When the original is in the public domain, our translation is too, under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). When we translate with written permission, the terms of that permission apply.

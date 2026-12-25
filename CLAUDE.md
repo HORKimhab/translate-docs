@@ -17,6 +17,12 @@ Built PDFs are ignored by git and shared through GitHub Releases.
 
 Public domain, an open license that permits translations, or written permission from the owner. Free to read online is not enough: a no-derivatives license such as CC BY-ND does not permit sharing translations. When the license is missing or unclear, stop and ask.
 
+## Licenses
+
+- The skill, scripts, tests, templates, glossary, and project docs are MIT (`LICENSE`). MIT never covers `source.*` files, their images, or translations.
+- A translation takes the same license as its original; for a public domain original it is CC0 1.0; with written permission, the terms of that permission apply.
+- `license` in `meta.yml` always records the original's license.
+
 ## Translations
 
 - Every translation is full and faithful, never a summary.
