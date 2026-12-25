@@ -250,3 +250,9 @@ q=0.45    z=340
 [7] R.C. Merkle, "Protocols for public key cryptosystems," In Proc. 1980 Symposium on Security and Privacy, IEEE Computer Society, pages 122-133, April 1980.
 
 [8] W. Feller, "An introduction to probability theory and its applications," 1957.
+
+<a id="source-reference"></a>
+
+## ឯកសារយោងដើម (Original Reference)
+
+Satoshi Nakamoto, "Bitcoin: A Peer-to-Peer Electronic Cash System," [https://bitcoin.org/bitcoin.pdf](https://bitcoin.org/bitcoin.pdf)។ ចូលមើលនៅថ្ងៃទី 2026-12-25។
