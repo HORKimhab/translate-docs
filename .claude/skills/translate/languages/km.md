@@ -20,6 +20,7 @@ Readers can always trace a term back to the original:
 - Every key term gives its English in brackets at its first use in the document's text: `ហត្ថលេខាឌីជីថល (digital signature)`. After that, use the Khmer alone. Key terms are the glossary terms and the document's own technical terms, not everyday words.
 - Take the English from the source, in lowercase unless it is a name.
 - Leave diagram labels, tables, and alt text without them.
+- Reference lists, and the reference to the original at the end, stay fully in English; only their headings are translated.
 
 ## Latin script
 
@@ -51,4 +52,4 @@ Khmer script everywhere except:
 
 > ## ឯកសារយោងដើម (Original Reference)
 >
-> {publisher}, "{title}," [{url}]({url})។ ចូលមើលនៅថ្ងៃទី {accessed}។
+> {publisher}, "{title}," [{url}]({url}), accessed {accessed}.

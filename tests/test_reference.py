@@ -68,3 +68,10 @@ def test_pdf_prints_the_reference(doc):
     ).stdout
     assert " ".join(text.split()).count("Example Health") == 2
     assert "source-reference" not in text
+
+
+def test_reference_is_written_in_english(doc):
+    finish(doc, "guide", "# មគ្គុទ្ទេសក៍")
+    citation = (doc / "km.md").read_text().strip().splitlines()[-1]
+    link = "[https://example.org/health](https://example.org/health)"
+    assert citation == f'Example Health, "Health Guide," {link}, accessed 2026-12-25.'
