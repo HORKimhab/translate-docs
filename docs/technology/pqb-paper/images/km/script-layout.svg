@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 250" width="800" height="250" font-family="Battambang, 'Khmer OS Battambang', 'Noto Sans Khmer', sans-serif">
+<title>ប្លង់ស្គ្រីបចាក់សោ PQB</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 1L10 5L0 9z" fill="#333"/></marker><marker id="r" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 1L10 5L0 9z" fill="#a3352b"/></marker></defs>
+<rect width="800" height="250" fill="#fff"/>
+<text x="80.0" y="16.0" font-size="11.5" fill="#111" xml:space="preserve">ហត្ថលេខារួម</text>
+<text x="131.4" y="16.0" font-size="11.5" fill="#111" xml:space="preserve"> ECDSA (25 B)</text>
+<polyline points="82.53407155025553,22 82.53407155025553,40" fill="none" stroke="#333" stroke-width="1.2"/>
+<text x="59.7" y="65.0" font-size="11.5" fill="#6b7280" xml:space="preserve">បៃ</text>
+<text x="35.7" y="146.0" font-size="11.5" fill="#6b7280" xml:space="preserve">កូដបញ្ជា</text>
+<rect x="80.0" y="40" width="0.6" height="40" rx="0" fill="#c9ced6" stroke="#333"/>
+<rect x="80.6" y="40" width="3.7" height="40" rx="0" fill="#dcae4e" stroke="#333"/>
+<rect x="84.3" y="40" width="39.7" height="40" rx="0" fill="#e3ebf6" stroke="#333"/>
+<text x="94.3" y="64.0" font-size="11" fill="#111" xml:space="preserve">ខ្ទាស់</text>
+<rect x="124.0" y="40" width="503.8" height="40" rx="0" fill="#f4e7cb" stroke="#333"/>
+<text x="319.3" y="64.0" font-size="12" fill="#111" xml:space="preserve">តារាងរួមតភ្ជាប់</text>
+<text x="380.1" y="64.0" font-size="12" fill="#111" xml:space="preserve"> (109 </text>
+<text x="410.7" y="64.0" font-size="12" fill="#111" xml:space="preserve">ធាតុ</text>
+<text x="428.6" y="64.0" font-size="12" fill="#111" xml:space="preserve">)</text>
+<rect x="627.8" y="40" width="74.5" height="40" rx="0" fill="#a9c0e2" stroke="#333"/>
+<text x="654.0" y="64.0" font-size="12" fill="#111" xml:space="preserve">ជុំទី១</text>
+<rect x="702.3" y="40" width="77.7" height="40" rx="0" fill="#6f97cc" stroke="#333"/>
+<text x="729.3" y="64.0" font-size="12" font-weight="700" fill="#fff" xml:space="preserve">ជុំទី២</text>
+<polyline points="80.0,80 80.0,86" fill="none" stroke="#333" stroke-width="1.2"/>
+<text x="76.9" y="100.0" font-size="11" fill="#111" xml:space="preserve">0</text>
+<polyline points="123.97359454855196,80 123.97359454855196,86" fill="none" stroke="#333" stroke-width="1.2"/>
+<text x="114.9" y="100.0" font-size="11" fill="#111" xml:space="preserve">295</text>
+<polyline points="627.8066439522999,80 627.8066439522999,86" fill="none" stroke="#333" stroke-width="1.2"/>
+<text x="615.8" y="100.0" font-size="11" fill="#111" xml:space="preserve">3675</text>
+<polyline points="702.3381601362862,80 702.3381601362862,86" fill="none" stroke="#333" stroke-width="1.2"/>
+<text x="691.0" y="100.0" font-size="11" fill="#111" xml:space="preserve">4175</text>
+<polyline points="780.0,80 780.0,86" fill="none" stroke="#333" stroke-width="1.2"/>
+<text x="767.6" y="100.0" font-size="11" fill="#111" xml:space="preserve">4696</text>
+<rect x="80.0" y="128" width="7.0" height="28" rx="0" fill="#c9ced6" stroke="#333"/>
+<rect x="87.0" y="128" width="13.9" height="28" rx="0" fill="#dcae4e" stroke="#333"/>
+<rect x="100.9" y="128" width="34.8" height="28" rx="0" fill="#e3ebf6" stroke="#333"/>
+<rect x="135.7" y="128" width="299.5" height="28" rx="0" fill="#a9c0e2" stroke="#333"/>
+<text x="242.8" y="146.0" font-size="12" fill="#111" xml:space="preserve">ជុំទី១៖ កូដបញ្ជា</text>
+<text x="310.7" y="146.0" font-size="12" fill="#111" xml:space="preserve"> 86</text>
+<rect x="435.2" y="128" width="337.8" height="28" rx="0" fill="#6f97cc" stroke="#333"/>
+<text x="561.0" y="146.0" font-size="12" font-weight="700" fill="#fff" xml:space="preserve">ជុំទី២៖ កូដបញ្ជា</text>
+<text x="630.0" y="146.0" font-size="12" font-weight="700" fill="#fff" xml:space="preserve"> 97</text>
+<rect x="773.0" y="128" width="7.0" height="28" rx="0" fill="#fff" stroke="#333" stroke-dasharray="5 3"/>
+<text x="101.2" y="122.0" font-size="11" fill="#111" xml:space="preserve">ខ្ទាស់</text>
+<text x="120.9" y="122.0" font-size="11" fill="#111" xml:space="preserve"> 10</text>
+<text x="80.0" y="184.0" font-size="11.5" fill="#6b7280" xml:space="preserve">របាំងជម្រៅ</text>
+<text x="124.6" y="184.0" font-size="11.5" fill="#6b7280" xml:space="preserve"> 4 B / 2; </text>
+<text x="171.7" y="184.0" font-size="11.5" fill="#6b7280" xml:space="preserve">ហត្ថលេខារួម</text>
+<text x="223.1" y="184.0" font-size="11.5" fill="#6b7280" xml:space="preserve"> ECDSA 25 B / 4; </text>
+<text x="317.5" y="184.0" font-size="11.5" fill="#6b7280" xml:space="preserve">ខ្ទាស់</text>
+<text x="338.1" y="184.0" font-size="11.5" fill="#6b7280" xml:space="preserve"> 266 B / 10; </text>
+<text x="402.6" y="184.0" font-size="11.5" fill="#6b7280" xml:space="preserve">តារាង</text>
+<text x="426.6" y="184.0" font-size="11.5" fill="#6b7280" xml:space="preserve"> 3,380 B / 0;</text>
+<text x="80.0" y="206.0" font-size="11.5" fill="#6b7280" xml:space="preserve">ជុំទី១</text>
+<text x="101.3" y="206.0" font-size="11.5" fill="#6b7280" xml:space="preserve"> 500 B / 86; </text>
+<text x="167.3" y="206.0" font-size="11.5" fill="#6b7280" xml:space="preserve">ជុំទី២</text>
+<text x="189.4" y="206.0" font-size="11.5" fill="#6b7280" xml:space="preserve"> 521 B / 97 </text>
+<text x="251.1" y="206.0" font-size="11.5" fill="#6b7280" xml:space="preserve">ដែលបញ្ចប់ស្គ្រីបដោយ</text>
+<text x="340.2" y="206.0" font-size="11.5" fill="#6b7280" xml:space="preserve"> CHECKMULTISIG (</text>
+<text x="446.5" y="206.0" font-size="11.5" fill="#6b7280" xml:space="preserve">បៃ</text>
+<text x="456.8" y="206.0" font-size="11.5" fill="#6b7280" xml:space="preserve"> / </text>
+<text x="469.3" y="206.0" font-size="11.5" fill="#6b7280" xml:space="preserve">កូដបញ្ជា</text>
+<text x="503.5" y="206.0" font-size="11.5" fill="#6b7280" xml:space="preserve">)</text>
+<text x="507.2" y="206.0" font-size="11.5" fill="#6b7280" xml:space="preserve">។</text>
+<text x="80.0" y="228.0" font-size="11.5" fill="#6b7280" xml:space="preserve">កូដបញ្ជាដែលប្រើ៖</text>
+<text x="154.2" y="228.0" font-size="11.5" fill="#6b7280" xml:space="preserve"> 199 </text>
+<text x="179.7" y="228.0" font-size="11.5" fill="#6b7280" xml:space="preserve">ក្នុង</text>
+<text x="193.5" y="228.0" font-size="11.5" fill="#6b7280" xml:space="preserve"> 201 (</text>
+<text x="222.7" y="228.0" font-size="11.5" fill="#6b7280" xml:space="preserve">ប្រឡោះបន្ទាត់ដាច់គឺ</text>
+<text x="302.7" y="228.0" font-size="11.5" fill="#6b7280" xml:space="preserve"> 2 </text>
+<text x="316.9" y="228.0" font-size="11.5" fill="#6b7280" xml:space="preserve">ដែលនៅសល់</text>
+<text x="371.8" y="228.0" font-size="11.5" fill="#6b7280" xml:space="preserve">)</text>
+<text x="375.4" y="228.0" font-size="11.5" fill="#6b7280" xml:space="preserve">។</text>
+</svg>

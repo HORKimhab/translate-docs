@@ -2,7 +2,7 @@
 
 Free Khmer translations of public documents, made with [Claude Code](https://claude.com/claude-code) and checked by people.
 
-> **Status:** early version. The first document, the Bitcoin paper, is a draft that no fluent reader has checked yet. Follow [issue #2](https://github.com/HORKimhab/translate-docs/issues/2) for progress.
+> **Status:** early version. The Bitcoin paper and the PQB paper are drafts that no fluent reader has checked yet. Follow [issue #2](https://github.com/HORKimhab/translate-docs/issues/2) and [issue #9](https://github.com/HORKimhab/translate-docs/issues/9) for progress.
 
 ## Usage
 
@@ -32,7 +32,7 @@ See the [document list](docs/README.md). Each document has its own folder, `docs
 | `km.md` | Khmer translation |
 | `meta.yml` | Source link, publisher, license, and review status |
 
-PDF versions are shared on the [Releases](https://github.com/HORKimhab/translate-docs/releases) page.
+PDF versions are beside each translation in `docs/`, and on the [Releases](https://github.com/HORKimhab/translate-docs/releases) page.
 
 A `draft` translation has not been checked yet. A `reviewed` one has been checked by a fluent Khmer reader.
 

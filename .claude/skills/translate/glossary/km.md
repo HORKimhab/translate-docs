@@ -104,3 +104,55 @@ One Khmer term per concept, used in every document. Rows marked `(new)` were add
 | moving average | មធ្យមភាគរំកិល (new) |
 | expected value | តម្លៃរំពឹងទុក (new) |
 | Moore's Law | ច្បាប់ Moore (new) |
+| quantum computer / post-quantum | កុំព្យូទ័រកង់ទិច / ក្រោយកង់ទិច (new) |
+| classical (not quantum) | បែបបុរាណ (new) |
+| Shor's algorithm / Grover's algorithm | ក្បួនដោះស្រាយ Shor / ក្បួនដោះស្រាយ Grover (new) |
+| consensus rules | ច្បាប់ឯកភាពគ្នា (new) |
+| relay policy | គោលការណ៍បញ្ជូនបន្ត (new) |
+| soft fork | ការបំបែកទន់ (new) |
+| mainnet | បណ្តាញមេ (new) |
+| mempool | អាងរង់ចាំ (new) |
+| miner / miner-direct | អ្នកជីករ៉ែ / ផ្ញើទៅអ្នកជីករ៉ែដោយផ្ទាល់ (new) |
+| wallet / vault | កាបូប / ឃ្លាំងសុវត្ថិភាព (new) |
+| seed | គ្រាប់ពូជ (new) |
+| locking script / unlocking script | ស្គ្រីបចាក់សោ / ស្គ្រីបដោះសោ (new) |
+| locking transaction / spending transaction | ប្រតិបត្តិការចាក់សោ / ប្រតិបត្តិការចំណាយ (new) |
+| bare script | ស្គ្រីបចំហ (new) |
+| legacy | ជំនាន់ចាស់ (new) |
+| opcode | កូដបញ្ជា (new) |
+| stack / push | ជង់ / ការរុញទិន្នន័យ (new) |
+| transaction digest | តម្លៃសង្ខេបប្រតិបត្តិការ (new) |
+| hash function | អនុគមន៍ហាស (new) |
+| hash commitment | ការប្តេជ្ញាហាស (new) |
+| hash puzzle | ចំណោទហាស (new) |
+| hash-to-signature puzzle | ចំណោទហាសទៅជាហត្ថលេខា (new) |
+| hashtype | ប្រភេទហាស (new) |
+| preimage | តម្លៃដើម (new) |
+| collision | ការប៉ះទង្គិច (new) |
+| secret / one-time secret | អាថ៌កំបាំង / អាថ៌កំបាំងប្រើម្តង (new) |
+| witness | ទិន្នន័យសាក្សី (new) |
+| one-time signature | ហត្ថលេខាប្រើម្តង (new) |
+| co-signature | ហត្ថលេខារួម (new) |
+| hybrid signature | ហត្ថលេខាចម្រុះ (new) |
+| dummy signature | ហត្ថលេខាសន្មត (new) |
+| fixed signature | ហត្ថលេខាថេរ (new) |
+| multisig | ពហុហត្ថលេខា (new) |
+| key recovery | ការទាញយកសោមកវិញ (new) |
+| menu (of signatures) | បញ្ជីជម្រើស (new) |
+| multiplicity | ពហុគុណភាព (new) |
+| stage / round | វគ្គ / ជុំ (new) |
+| pin / re-pin | ការខ្ទាស់ / ខ្ទាស់ឡើងវិញ (new) |
+| grinding / grinder | ការកិន / កម្មវិធីកិន (new) |
+| forger / adversary | អ្នកក្លែងបន្លំ / សត្រូវ (new) |
+| owner / honest spender | ម្ចាស់ / អ្នកចំណាយស្មោះត្រង់ (new) |
+| exposure | ការលាតត្រដាង (new) |
+| reorg | ការរៀបចំខ្សែសង្វាក់ឡើងវិញ (new) |
+| elliptic curve | ខ្សែកោងអេលីប (new) |
+| discrete logarithm / oracle | លោការីតដាច់ / ឧបករណ៍ទាយ (new) |
+| scalar | ស្កាលែ (new) |
+| encoding / serialisation | ការអ៊ិនកូដ / ទម្រង់បៃ (new) |
+| compressed / uncompressed (key) | បង្រួម / មិនបង្រួម (new) |
+| subset | សំណុំរង (new) |
+| enumeration / sampling | ការរាប់អស់ / ការជ្រើសគំរូ (new) |
+| GPU | អង្គដំណើរការក្រាហ្វិក (GPU) (new) |
+| UTXO | ធាតុចេញដែលមិនទាន់ចំណាយ (UTXO) (new) |
