@@ -208,3 +208,34 @@ One Khmer term per concept, used in every document. Rows marked `(new)` were add
 | supply growth rate | អត្រាកំណើនបរិមាណផ្គត់ផ្គង់ (new) |
 | endowment pool | មូលនិធិទុនទ្រទ្រង់ (new) |
 | challenge-response protocol | ពិធីការប្រឈម-ឆ្លើយតប (new) |
+| decentralized consensus / distributed consensus | ការឯកភាពគ្នាបែបវិមជ្ឈការ / ការឯកភាពគ្នាបែបចែកចាយ (new) |
+| consensus algorithm | ក្បួនដោះស្រាយឯកភាពគ្នា (new) |
+| public key cryptography | គ្រីបតូក្រាហ្វីសោសាធារណៈ (new) |
+| trusted computing | ការគណនាដែលត្រូវទុកចិត្ត (new) |
+| denomination | តម្លៃកំណត់ (new) |
+| pseudo-random function | អនុគមន៍ចៃដន្យក្លែងក្លាយ (new) |
+| binary tree / leaf node / root node | មែកធាងទ្វេភាគ / ថ្នាំងស្លឹក / ថ្នាំងឫស (new) |
+| non-fungible asset | ទ្រព្យសកម្មដែលមិនអាចជំនួសគ្នាបាន (new) |
+| domain name | ឈ្មោះដែន (new) |
+| light client / client | កម្មវិធីភ្ញៀវស្រាល / កម្មវិធីភ្ញៀវ (new) |
+| options contract | កិច្ចសន្យាជម្រើស (new) |
+| withdrawal limit | ដែនកំណត់ការដកប្រាក់ (new) |
+| bandwidth | កម្រិតបញ្ជូនទិន្នន័យ (new) |
+| recursion | ការហៅខ្លួនឯង (new) |
+| program counter / call stack | អ្នករាប់កម្មវិធី / ជង់ហៅ (new) |
+| pointer | ទ្រនិច (new) |
+| issuer-backed asset | ទ្រព្យសកម្មដែលធានាដោយអ្នកបោះផ្សាយ (new) |
+| speculator | អ្នកស្មានទុក (new) |
+| web-of-trust | បណ្តាញទំនុកចិត្ត (new) |
+| micropayment channel / microtransaction | បណ្តាញទូទាត់ខ្នាតតូច / ប្រតិបត្តិការខ្នាតតូច (new) |
+| secret sharing | ការចែករំលែកអាថ៌កំបាំង (new) |
+| decentralized governance | អភិបាលកិច្ចវិមជ្ឈការ (new) |
+| cloud computing | ការគណនាលើពពក (new) |
+| onchain | លើខ្សែសង្វាក់ (new) |
+| tragedy of the commons | សោកនាដកម្មនៃទ្រព្យរួម (new) |
+| utility function | អនុគមន៍ប្រយោជន៍ (new) |
+| logic bomb | គ្រាប់បែកតក្កវិជ្ជា (new) |
+| median | មេដ្យាន (new) |
+| currency sale | ការលក់រូបិយវត្ថុ (new) |
+| social contract | កិច្ចសន្យាសង្គម (new) |
+| proof of invalidity | ភស្តុតាងនៃភាពមិនត្រឹមត្រូវ (new) |
