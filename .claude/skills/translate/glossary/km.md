@@ -54,3 +54,53 @@ One Khmer term per concept, used in every document. Rows marked `(new)` were add
 | Cambodia Securities Exchange (CSX) | ផ្សារមូលបត្រកម្ពុជា |
 | National Bank of Cambodia (NBC) | ធនាគារជាតិនៃកម្ពុជា |
 | Khmer riel (KHR) | ប្រាក់រៀល |
+
+## Bitcoin and cryptography
+
+| English | Khmer |
+|---|---|
+| electronic cash | សាច់ប្រាក់អេឡិចត្រូនិក (new) |
+| peer-to-peer | ពីបុគ្គលទៅបុគ្គល (new) |
+| financial institution | គ្រឹះស្ថានហិរញ្ញវត្ថុ (new) |
+| trusted third party | ភាគីទីបីដែលគេទុកចិត្ត (new) |
+| digital signature | ហត្ថលេខាឌីជីថល (new) |
+| double-spending | ការចំណាយស្ទួន (new) |
+| transaction | ប្រតិបត្តិការ (new) |
+| transaction fee | កម្រៃប្រតិបត្តិការ (new) |
+| coin | កាក់ (new) |
+| mint | រោងផលិតកាក់ (new) |
+| payee | អ្នកទទួលប្រាក់ (new) |
+| escrow | ការតម្កល់ប្រាក់ជាមួយភាគីកណ្តាល (new) |
+| public key / private key | សោសាធារណៈ / សោឯកជន (new) |
+| key pair | គូសោ (new) |
+| hash | ហាស (new) |
+| block / block header | ប្លុក / ក្បាលប្លុក (new) |
+| chain | ខ្សែសង្វាក់ (new) |
+| node | ថ្នាំង (new) |
+| timestamp / timestamp server | ត្រាពេលវេលា / ម៉ាស៊ីនមេត្រាពេលវេលា (new) |
+| proof-of-work | ភស្តុតាងនៃការងារ (new) |
+| difficulty | កម្រិតលំបាក (new) |
+| nonce | លេខប្រើម្តង (new) |
+| CPU power | កម្លាំង CPU (new) |
+| honest / attacker | ស្មោះត្រង់ / អ្នកវាយប្រហារ (new) |
+| incentive | ការលើកទឹកចិត្ត (new) |
+| Merkle Tree / branch / root | មែកធាង Merkle / មែក Merkle / ឫស Merkle (new) |
+| payment verification | ការផ្ទៀងផ្ទាត់ការទូទាត់ (new) |
+| input / output (of a transaction) | ធាតុចូល / ធាតុចេញ (new) |
+| fan-out | ការបែកសាខា (new) |
+| privacy / anonymous | ឯកជនភាព / អនាមិក (new) |
+| tape (of trades) | តារាងជួញដូរ (new) |
+| consensus | ការឯកភាពគ្នា (new) |
+| probability | ប្រូបាប (new) |
+| exponentially | ជាអិចស្ប៉ូណង់ស្យែល (new) |
+| Poisson distribution | របាយ Poisson (new) |
+| Binomial Random Walk | ដំណើរចៃដន្យទ្វេធា (new) |
+| Gambler's Ruin problem | បញ្ហាអ្នកលេងល្បែងក្ស័យធន (new) |
+| CPU | អង្គដំណើរការកណ្តាល (CPU) (new) |
+| RAM | អង្គចងចាំ (RAM) (new) |
+| IP address | អាសយដ្ឋានពិធីការអ៊ីនធឺណិត (IP) (new) |
+| firewall | ជញ្ជាំងការពារ (new) |
+| counterparty | ភាគីម្ខាងទៀត (new) |
+| moving average | មធ្យមភាគរំកិល (new) |
+| expected value | តម្លៃរំពឹងទុក (new) |
+| Moore's Law | ច្បាប់ Moore (new) |

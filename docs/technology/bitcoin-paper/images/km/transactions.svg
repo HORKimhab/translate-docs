@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 370" width="720" height="370" font-family="Battambang, 'Khmer OS Battambang', 'Noto Sans Khmer', sans-serif">
+<title>ខ្សែសង្វាក់ហត្ថលេខានៃប្រតិបត្តិការ</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 1L10 5L0 9z"/></marker></defs>
+<rect width="720" height="370" fill="#fff"/>
+<rect x="50" y="10" width="170" height="225" fill="#fff" stroke="#000"/>
+<text x="58" y="29" text-anchor="start" font-size="13">ប្រតិបត្តិការ</text>
+<rect x="65" y="38" width="140" height="48" fill="#fff" stroke="#000"/>
+<text x="135.0" y="57.5" text-anchor="middle" font-size="13">សោសាធារណៈ</text>
+<text x="135.0" y="75.5" text-anchor="middle" font-size="13">របស់ម្ចាស់ទី១</text>
+<rect x="95" y="122" width="60" height="28" fill="#fff" stroke="#000"/>
+<text x="125.0" y="140.5" text-anchor="middle" font-size="13">ហាស</text>
+<rect x="65" y="178" width="140" height="48" fill="#fff" stroke="#000"/>
+<text x="135.0" y="197.5" text-anchor="middle" font-size="13">ហត្ថលេខា</text>
+<text x="135.0" y="215.5" text-anchor="middle" font-size="13">របស់ម្ចាស់ទី០</text>
+<rect x="65" y="300" width="140" height="48" fill="#fff" stroke="#000"/>
+<text x="135.0" y="319.5" text-anchor="middle" font-size="13">សោឯកជន</text>
+<text x="135.0" y="337.5" text-anchor="middle" font-size="13">របស់ម្ចាស់ទី១</text>
+<polyline points="138,86 138,122" fill="none" stroke="#000" marker-end="url(#a)"/>
+<polyline points="125,150 125,178" fill="none" stroke="#000" marker-end="url(#a)"/>
+<polyline points="5,105 112,105 112,122" fill="none" stroke="#000" marker-end="url(#a)"/>
+<rect x="275" y="10" width="170" height="225" fill="#fff" stroke="#000"/>
+<text x="283" y="29" text-anchor="start" font-size="13">ប្រតិបត្តិការ</text>
+<rect x="290" y="38" width="140" height="48" fill="#fff" stroke="#000"/>
+<text x="360.0" y="57.5" text-anchor="middle" font-size="13">សោសាធារណៈ</text>
+<text x="360.0" y="75.5" text-anchor="middle" font-size="13">របស់ម្ចាស់ទី២</text>
+<rect x="320" y="122" width="60" height="28" fill="#fff" stroke="#000"/>
+<text x="350.0" y="140.5" text-anchor="middle" font-size="13">ហាស</text>
+<rect x="290" y="178" width="140" height="48" fill="#fff" stroke="#000"/>
+<text x="360.0" y="197.5" text-anchor="middle" font-size="13">ហត្ថលេខា</text>
+<text x="360.0" y="215.5" text-anchor="middle" font-size="13">របស់ម្ចាស់ទី១</text>
+<rect x="290" y="300" width="140" height="48" fill="#fff" stroke="#000"/>
+<text x="360.0" y="319.5" text-anchor="middle" font-size="13">សោឯកជន</text>
+<text x="360.0" y="337.5" text-anchor="middle" font-size="13">របស់ម្ចាស់ទី២</text>
+<polyline points="363,86 363,122" fill="none" stroke="#000" marker-end="url(#a)"/>
+<polyline points="350,150 350,178" fill="none" stroke="#000" marker-end="url(#a)"/>
+<polyline points="220,105 337,105 337,122" fill="none" stroke="#000" marker-end="url(#a)"/>
+<rect x="500" y="10" width="170" height="225" fill="#fff" stroke="#000"/>
+<text x="508" y="29" text-anchor="start" font-size="13">ប្រតិបត្តិការ</text>
+<rect x="515" y="38" width="140" height="48" fill="#fff" stroke="#000"/>
+<text x="585.0" y="57.5" text-anchor="middle" font-size="13">សោសាធារណៈ</text>
+<text x="585.0" y="75.5" text-anchor="middle" font-size="13">របស់ម្ចាស់ទី៣</text>
+<rect x="545" y="122" width="60" height="28" fill="#fff" stroke="#000"/>
+<text x="575.0" y="140.5" text-anchor="middle" font-size="13">ហាស</text>
+<rect x="515" y="178" width="140" height="48" fill="#fff" stroke="#000"/>
+<text x="585.0" y="197.5" text-anchor="middle" font-size="13">ហត្ថលេខា</text>
+<text x="585.0" y="215.5" text-anchor="middle" font-size="13">របស់ម្ចាស់ទី២</text>
+<rect x="515" y="300" width="140" height="48" fill="#fff" stroke="#000"/>
+<text x="585.0" y="319.5" text-anchor="middle" font-size="13">សោឯកជន</text>
+<text x="585.0" y="337.5" text-anchor="middle" font-size="13">របស់ម្ចាស់ទី៣</text>
+<polyline points="588,86 588,122" fill="none" stroke="#000" marker-end="url(#a)"/>
+<polyline points="575,150 575,178" fill="none" stroke="#000" marker-end="url(#a)"/>
+<polyline points="445,105 562,105 562,122" fill="none" stroke="#000" marker-end="url(#a)"/>
+<polyline points="185,86 185,155 290,192" fill="none" stroke="#000" stroke-dasharray="4 3" marker-end="url(#a)"/>
+<text x="247" y="168" text-anchor="middle" font-size="12" transform="rotate(19 247 168)">ផ្ទៀងផ្ទាត់</text>
+<polyline points="205,310 290,216" fill="none" stroke="#000" stroke-dasharray="2 3" marker-end="url(#a)"/>
+<text x="244" y="258" text-anchor="middle" font-size="12" transform="rotate(-48 244 258)">ចុះហត្ថលេខា</text>
+<polyline points="410,86 410,155 515,192" fill="none" stroke="#000" stroke-dasharray="4 3" marker-end="url(#a)"/>
+<text x="472" y="168" text-anchor="middle" font-size="12" transform="rotate(19 472 168)">ផ្ទៀងផ្ទាត់</text>
+<polyline points="430,310 515,216" fill="none" stroke="#000" stroke-dasharray="2 3" marker-end="url(#a)"/>
+<text x="469" y="258" text-anchor="middle" font-size="12" transform="rotate(-48 469 258)">ចុះហត្ថលេខា</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 230" width="780" height="230" font-family="Battambang, 'Khmer OS Battambang', 'Noto Sans Khmer', sans-serif">
+<title>គំរូឯកជនភាពបែបប្រពៃណី និងគំរូថ្មី</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 1L10 5L0 9z"/></marker></defs>
+<rect width="780" height="230" fill="#fff"/>
+<text x="20" y="22" text-anchor="start" font-size="13">គំរូឯកជនភាពបែបប្រពៃណី</text>
+<text x="20" y="130" text-anchor="start" font-size="13">គំរូឯកជនភាពថ្មី</text>
+<rect x="20" y="34" width="130" height="54" fill="#fff" stroke="#000"/>
+<text x="85.0" y="65.5" text-anchor="middle" font-size="13">អត្តសញ្ញាណ</text>
+<rect x="175" y="34" width="115" height="54" fill="#fff" stroke="#000"/>
+<text x="232.5" y="65.5" text-anchor="middle" font-size="13">ប្រតិបត្តិការ</text>
+<rect x="325" y="34" width="130" height="54" fill="#fff" stroke="#000"/>
+<text x="390.0" y="56.5" text-anchor="middle" font-size="13">ភាគីទីបី</text>
+<text x="390.0" y="74.5" text-anchor="middle" font-size="13">ដែលគេទុកចិត្ត</text>
+<rect x="490" y="34" width="110" height="54" fill="#fff" stroke="#000"/>
+<text x="545.0" y="65.5" text-anchor="middle" font-size="13">ភាគីម្ខាងទៀត</text>
+<rect x="645" y="34" width="115" height="54" fill="#fff" stroke="#000"/>
+<text x="702.5" y="65.5" text-anchor="middle" font-size="13">សាធារណជន</text>
+<polyline points="150,61 175,61" fill="none" stroke="#000"/>
+<polyline points="290,61 325,61" fill="none" stroke="#000" marker-end="url(#a)"/>
+<polyline points="455,61 490,61" fill="none" stroke="#000" marker-end="url(#a)"/>
+<polyline points="622,30 622,92" fill="none" stroke="#000"/>
+<rect x="20" y="144" width="130" height="54" fill="#fff" stroke="#000"/>
+<text x="85.0" y="175.5" text-anchor="middle" font-size="13">អត្តសញ្ញាណ</text>
+<polyline points="170,138 170,204" fill="none" stroke="#000"/>
+<rect x="190" y="144" width="115" height="54" fill="#fff" stroke="#000"/>
+<text x="247.5" y="175.5" text-anchor="middle" font-size="13">ប្រតិបត្តិការ</text>
+<rect x="345" y="144" width="115" height="54" fill="#fff" stroke="#000"/>
+<text x="402.5" y="175.5" text-anchor="middle" font-size="13">សាធារណជន</text>
+<polyline points="305,171 345,171" fill="none" stroke="#000" marker-end="url(#a)"/>
+</svg>

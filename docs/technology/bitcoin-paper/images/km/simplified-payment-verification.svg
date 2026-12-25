@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 400" width="820" height="400" font-family="Battambang, 'Khmer OS Battambang', 'Noto Sans Khmer', sans-serif">
+<title>ការផ្ទៀងផ្ទាត់ការទូទាត់បែបសាមញ្ញ</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 1L10 5L0 9z"/></marker></defs>
+<rect width="820" height="400" fill="#fff"/>
+<text x="40" y="22" text-anchor="start" font-size="13">ខ្សែសង្វាក់ភស្តុតាងនៃការងារដែលវែងជាងគេ</text>
+<rect x="40" y="34" width="225" height="118" fill="#fff" stroke="#000"/>
+<text x="48" y="53" text-anchor="start" font-size="13">ក្បាលប្លុក</text>
+<rect x="50" y="62" width="105" height="32" fill="#fff" stroke="#000"/>
+<text x="102.5" y="82.5" text-anchor="middle" font-size="12">ហាសប្លុកមុន</text>
+<rect x="163" y="62" width="92" height="32" fill="#fff" stroke="#000"/>
+<text x="209.0" y="82.5" text-anchor="middle" font-size="12">លេខប្រើម្តង</text>
+<rect x="85" y="108" width="115" height="32" fill="#fff" stroke="#000"/>
+<text x="142.5" y="128.5" text-anchor="middle" font-size="13">ឫស Merkle</text>
+<polyline points="10,78 50,78" fill="none" stroke="#000" marker-end="url(#a)"/>
+<rect x="295" y="34" width="225" height="118" fill="#fff" stroke="#000"/>
+<text x="303" y="53" text-anchor="start" font-size="13">ក្បាលប្លុក</text>
+<rect x="305" y="62" width="105" height="32" fill="#fff" stroke="#000"/>
+<text x="357.5" y="82.5" text-anchor="middle" font-size="12">ហាសប្លុកមុន</text>
+<rect x="418" y="62" width="92" height="32" fill="#fff" stroke="#000"/>
+<text x="464.0" y="82.5" text-anchor="middle" font-size="12">លេខប្រើម្តង</text>
+<rect x="340" y="108" width="115" height="32" fill="#fff" stroke="#000"/>
+<text x="397.5" y="128.5" text-anchor="middle" font-size="13">ឫស Merkle</text>
+<polyline points="265,78 305,78" fill="none" stroke="#000" marker-end="url(#a)"/>
+<rect x="550" y="34" width="225" height="118" fill="#fff" stroke="#000"/>
+<text x="558" y="53" text-anchor="start" font-size="13">ក្បាលប្លុក</text>
+<rect x="560" y="62" width="105" height="32" fill="#fff" stroke="#000"/>
+<text x="612.5" y="82.5" text-anchor="middle" font-size="12">ហាសប្លុកមុន</text>
+<rect x="673" y="62" width="92" height="32" fill="#fff" stroke="#000"/>
+<text x="719.0" y="82.5" text-anchor="middle" font-size="12">លេខប្រើម្តង</text>
+<rect x="595" y="108" width="115" height="32" fill="#fff" stroke="#000"/>
+<text x="652.5" y="128.5" text-anchor="middle" font-size="13">ឫស Merkle</text>
+<polyline points="520,78 560,78" fill="none" stroke="#000" marker-end="url(#a)"/>
+<polyline points="775,78 810,78" fill="none" stroke="#000" marker-end="url(#a)"/>
+<rect x="265" y="195" width="90" height="30" fill="#fff" stroke="#000"/>
+<text x="310.0" y="214.5" text-anchor="middle" font-size="13">Hash01</text>
+<rect x="415" y="195" width="90" height="30" fill="#fff" stroke="#000" stroke-dasharray="4 3"/>
+<text x="460.0" y="214.5" text-anchor="middle" font-size="13">Hash23</text>
+<polyline points="310,195 380,140" fill="none" stroke="#000" marker-end="url(#a)"/>
+<polyline points="460,195 415,140" fill="none" stroke="#000" marker-end="url(#a)"/>
+<rect x="375" y="270" width="80" height="30" fill="#fff" stroke="#000"/>
+<text x="415.0" y="289.5" text-anchor="middle" font-size="13">Hash2</text>
+<rect x="475" y="270" width="80" height="30" fill="#fff" stroke="#000" stroke-dasharray="4 3"/>
+<text x="515.0" y="289.5" text-anchor="middle" font-size="13">Hash3</text>
+<polyline points="415,270 445,225" fill="none" stroke="#000" marker-end="url(#a)"/>
+<polyline points="515,270 475,225" fill="none" stroke="#000" marker-end="url(#a)"/>
+<rect x="475" y="345" width="80" height="30" fill="#fff" stroke="#000"/>
+<text x="515.0" y="364.5" text-anchor="middle" font-size="13">Tx3</text>
+<polyline points="515,345 515,300" fill="none" stroke="#000" marker-end="url(#a)"/>
+<text x="570" y="240" text-anchor="start" font-size="13">មែក Merkle សម្រាប់ Tx3</text>
+</svg>
