@@ -1,0 +1,40 @@
+# translate-docs
+
+Faithful Khmer translations of public documents, shared openly. This repo is **public**: everything committed here is published.
+
+## Layout
+
+- `.claude/skills/translate/`: the `/translate` skill. `languages/<lang>.md` holds a language's translation rules and `glossary/<lang>.md` its approved terms.
+- `docs/<topic>/<doc-slug>/`: one folder per document.
+  - `meta.yml`: source URL, publisher, license, access date, progress, and review status.
+  - `source.<ext>`: the original, only when its license allows redistribution.
+  - `<lang>.md`: the translation, and the only place to edit its text. The PDF is built from it.
+- `docs/README.md`: the document list, generated from every `meta.yml`. Never edit it by hand.
+
+Built PDFs are ignored by git and shared through GitHub Releases.
+
+## Allowed documents
+
+Public domain, an open license that permits translations, or written permission from the owner. Free to read online is not enough: a no-derivatives license such as CC BY-ND does not permit sharing translations. When the license is missing or unclear, stop and ask.
+
+## Translations
+
+- Every translation is full and faithful, never a summary.
+- Every translation carries the unofficial translation note, a link to the original, its license, and the translation date.
+- A translation starts as `draft`. Only a fluent human reader's check makes it `reviewed`; Claude never sets that status on its own.
+- A translation edited by hand is never overwritten without asking.
+
+- The note at the top of `<lang>.md` is regenerated; edit its wording in `languages/<lang>.md`. Keep the `<a id="part-...">` lines, which track progress.
+
+## Verify
+
+Run before every commit; both must pass:
+
+```sh
+uv run pytest
+uv run .claude/skills/translate/scripts/docs.py index
+```
+
+## Publishing
+
+Commit, push, open a PR, or create a Release only when asked.
