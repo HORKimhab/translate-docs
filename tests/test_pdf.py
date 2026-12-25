@@ -1,0 +1,89 @@
+import re
+import subprocess
+
+from conftest import finish, run
+
+
+def pdf_text(path):
+    return subprocess.run(["pdftotext", path, "-"], capture_output=True, text=True).stdout
+
+
+def test_pdf_has_khmer_fonts_and_source_link(doc):
+    finish(doc, "guide", "# មគ្គុទ្ទេសក៍\n\nរក្សាសុខភាព។")
+    result = run("pdf", doc, "km")
+    assert result.returncode == 0, result.stderr
+    pdf = doc / "km.pdf"
+    fonts = subprocess.run(["pdffonts", pdf], capture_output=True, text=True).stdout
+    links = subprocess.run(["pdfinfo", "-url", pdf], capture_output=True, text=True).stdout
+    assert "Bayon" in fonts and "Battambang" in fonts
+    assert "https://example.org/health" in links
+    assert "CC BY 4.0" in pdf_text(pdf)
+
+
+def test_missing_license_note_stops(doc):
+    finish(doc, "guide", "# មគ្គុទ្ទេសក៍")
+    translation = doc / "km.md"
+    translation.write_text(translation.read_text().replace("CC BY 4.0", ""))
+    result = run("pdf", doc, "km")
+    assert result.returncode == 1
+    assert "note" in result.stderr
+    assert not (doc / "km.pdf").exists()
+
+
+def test_raw_html_is_shown_as_text(doc):
+    finish(doc, "guide", '# ក\n\n<div>RAWTEXT</div>\n\nខ <b>INLINE</b>')
+    assert run("pdf", doc, "km").returncode == 0
+    text = pdf_text(doc / "km.pdf")
+    assert "<div>RAWTEXT</div>" in text
+    assert "<b>INLINE</b>" in text
+
+
+def test_untranslated_document_stops(doc):
+    assert run("pdf", doc, "km").returncode == 1
+
+
+def test_corrected_title_reaches_the_note(doc):
+    finish(doc, "guide", "# មគ្គុទ្ទេសក៍")
+    meta = doc / "meta.yml"
+    meta.write_text(meta.read_text().replace("Health Guide", "Better Guide"))
+    assert run("pdf", doc, "km").returncode == 0
+    assert "Better Guide" in (doc / "km.md").read_text()
+    assert "Better Guide" in pdf_text(doc / "km.pdf")
+
+
+def test_latin_heading_is_accepted(doc):
+    finish(doc, "guide", "# GitHub\n\nអត្ថបទ")
+    result = run("pdf", doc, "km")
+    assert result.returncode == 0, result.stderr
+
+
+def test_missing_image_stops(doc):
+    finish(doc, "guide", "# ក\n\n![រូប](images/none.png)")
+    result = run("pdf", doc, "km")
+    assert result.returncode == 1
+    assert "none.png" in result.stderr
+
+
+def left_edge(path, word):
+    boxes = subprocess.run(["pdftotext", "-bbox", path, "-"], capture_output=True, text=True).stdout
+    return float(re.search(rf'xMin="([\d.]+)"[^>]*>{word}</word>', boxes)[1])
+
+
+def test_lists_keep_their_structure(doc):
+    finish(doc, "guide", "# ក\n\n- outer\n  - inner\n\nSteps:\n1. one\n2. two")
+    assert run("pdf", doc, "km").returncode == 0
+    pdf = doc / "km.pdf"
+    assert left_edge(pdf, "inner") > left_edge(pdf, "outer") + 5
+    lines = [line.strip() for line in pdf_text(pdf).splitlines()]
+    assert "Steps:" in lines
+    assert "Steps: 1. one 2. two" not in lines
+
+
+def test_internal_links_work_in_the_pdf(doc):
+    finish(doc, "guide", "# ក\n\n[ទឹក](#drink-water)")
+    finish(doc, "drink-water", "## ផឹកទឹក")
+    assert run("pdf", doc, "km").returncode == 0
+    targets = subprocess.run(
+        ["pdfinfo", "-dests", doc / "km.pdf"], capture_output=True, text=True
+    ).stdout
+    assert "part-drink-water" in targets

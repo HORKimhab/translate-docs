@@ -1,0 +1,8 @@
+.DS_Store
+.env
+.env.*
+__pycache__/
+docs/**/*.pdf
+!docs/**/source.pdf
+.venv/
+.pytest_cache/
