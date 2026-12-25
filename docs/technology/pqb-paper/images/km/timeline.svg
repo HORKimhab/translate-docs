@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" width="800" height="330" font-family="Battambang, 'Khmer OS Battambang', 'Noto Sans Khmer', sans-serif">
+<title>បន្ទាត់ពេលវេលា</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 1L10 5L0 9z" fill="#333"/></marker><marker id="r" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 1L10 5L0 9z" fill="#a3352b"/></marker></defs>
+<rect width="800" height="330" fill="#fff"/>
+<polyline points="30,170 52,170" fill="none" stroke="#333" stroke-width="1.2"/>
+<polyline points="62,170 795,170" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#a)"/>
+<polyline points="48,178 56,162" fill="none" stroke="#333" stroke-width="1.2"/>
+<polyline points="58,178 66,162" fill="none" stroke="#333" stroke-width="1.2"/>
+<polyline points="135.0,166 135.0,174" fill="none" stroke="#333" stroke-width="1.2"/>
+<text x="161.5" y="190.0" font-size="11" fill="#6b7280" xml:space="preserve">កុម្ភៈ</text>
+<polyline points="205.0,166 205.0,174" fill="none" stroke="#333" stroke-width="1.2"/>
+<text x="231.8" y="190.0" font-size="11" fill="#6b7280" xml:space="preserve">មីនា</text>
+<polyline points="275.0,166 275.0,174" fill="none" stroke="#333" stroke-width="1.2"/>
+<text x="298.5" y="190.0" font-size="11" fill="#6b7280" xml:space="preserve">មេសា</text>
+<polyline points="345.0,166 345.0,174" fill="none" stroke="#333" stroke-width="1.2"/>
+<text x="366.9" y="190.0" font-size="11" fill="#6b7280" xml:space="preserve">ឧសភា</text>
+<polyline points="415.0,166 415.0,174" fill="none" stroke="#333" stroke-width="1.2"/>
+<text x="438.5" y="190.0" font-size="11" fill="#6b7280" xml:space="preserve">មិថុនា</text>
+<polyline points="485.0,166 485.0,174" fill="none" stroke="#333" stroke-width="1.2"/>
+<text x="508.5" y="190.0" font-size="11" fill="#6b7280" xml:space="preserve">កក្កដា</text>
+<polyline points="555.0,166 555.0,174" fill="none" stroke="#333" stroke-width="1.2"/>
+<text x="578.5" y="190.0" font-size="11" fill="#6b7280" xml:space="preserve">សីហា</text>
+<polyline points="625.0,166 625.0,174" fill="none" stroke="#333" stroke-width="1.2"/>
+<text x="650.2" y="190.0" font-size="11" fill="#6b7280" xml:space="preserve">កញ្ញា</text>
+<polyline points="695.0,166 695.0,174" fill="none" stroke="#333" stroke-width="1.2"/>
+<text x="720.2" y="190.0" font-size="11" fill="#6b7280" xml:space="preserve">តុលា</text>
+<text x="17.6" y="190.0" font-size="11" fill="#6b7280" xml:space="preserve">2024</text>
+<text x="85.1" y="190.0" font-size="11.5" font-weight="700" fill="#1f3b63" xml:space="preserve">2026</text>
+<polyline points="35,170 35,154" fill="none" stroke="#777" stroke-width="1.2"/>
+<circle cx="35.0" cy="170" r="3.5" fill="#777"/>
+<text x="21.5" y="98.0" font-size="11.5" font-weight="700" fill="#111" xml:space="preserve">Heilman</text>
+<text x="21.9" y="114.0" font-size="11.5" fill="#111" xml:space="preserve">Lamport</text>
+<text x="20.2" y="130.0" font-size="11.5" fill="#111" xml:space="preserve">ក្នុង</text>
+<text x="33.9" y="130.0" font-size="11.5" fill="#111" xml:space="preserve"> Script</text>
+<text x="18.1" y="146.0" font-size="11.5" fill="#6b7280" xml:space="preserve">មេសា</text>
+<text x="42.1" y="146.0" font-size="11.5" fill="#6b7280" xml:space="preserve"> 2024</text>
+<polyline points="192.37704918032787,170 192.37704918032787,56" fill="none" stroke="#1f5fa8" stroke-width="1.2"/>
+<circle cx="192.4" cy="170" r="3.5" fill="#1f5fa8"/>
+<text x="159.0" y="16.0" font-size="11.5" font-weight="700" fill="#111" xml:space="preserve">Binohash</text>
+<text x="121.7" y="32.0" font-size="11.5" fill="#111" xml:space="preserve">FindAndDelete + HORS</text>
+<text x="167.9" y="48.0" font-size="11.5" fill="#6b7280" xml:space="preserve">25 </text>
+<text x="184.2" y="48.0" font-size="11.5" fill="#6b7280" xml:space="preserve">កុម្ភៈ</text>
+<polyline points="250.9016393442623,170 250.9016393442623,124" fill="none" stroke="#1f5fa8" stroke-width="1.2"/>
+<circle cx="250.9" cy="170" r="3.5" fill="#1f5fa8"/>
+<text x="244.1" y="84.0" font-size="11.5" font-weight="700" fill="#111" xml:space="preserve">sha2-ecdsa</text>
+<text x="235.3" y="100.0" font-size="11.5" fill="#111" xml:space="preserve">ហាស</text>
+<text x="259.3" y="100.0" font-size="11.5" fill="#111" xml:space="preserve"> = </text>
+<text x="273.5" y="100.0" font-size="11.5" fill="#111" xml:space="preserve">ហត្ថលេខា</text>
+<text x="258.0" y="116.0" font-size="11.5" fill="#6b7280" xml:space="preserve">20 </text>
+<text x="274.9" y="116.0" font-size="11.5" fill="#6b7280" xml:space="preserve">មីនា</text>
+<polyline points="614.672131147541,170 614.672131147541,110" fill="none" stroke="#1f5fa8" stroke-width="1.2"/>
+<circle cx="614.7" cy="170" r="3.5" fill="#1f5fa8"/>
+<text x="566.4" y="70.0" font-size="11.5" font-weight="700" fill="#111" xml:space="preserve">QSB </text>
+<text x="593.0" y="70.0" font-size="11.5" font-weight="700" fill="#111" xml:space="preserve">ដំបូង</text>
+<text x="531.7" y="86.0" font-size="11.5" fill="#111" xml:space="preserve">ប្រតិបត្តិការចំណាយបានជីករ៉ែ</text>
+<text x="539.1" y="102.0" font-size="11.5" fill="#6b7280" xml:space="preserve">26 </text>
+<text x="555.8" y="102.0" font-size="11.5" fill="#6b7280" xml:space="preserve">សីហា ប្លុក</text>
+<text x="597.4" y="102.0" font-size="11.5" fill="#6b7280" xml:space="preserve"> 964,199</text>
+<polyline points="745.4918032786885,170 745.4918032786885,56" fill="none" stroke="#1d6b3f" stroke-width="1.2"/>
+<circle cx="745.5" cy="170" r="3.5" fill="#1d6b3f"/>
+<text x="733.9" y="16.0" font-size="11.5" font-weight="700" fill="#111" xml:space="preserve">PQB</text>
+<text x="722.6" y="32.0" font-size="11.5" fill="#111" xml:space="preserve">ឯកសារនេះ</text>
+<text x="726.9" y="48.0" font-size="11.5" fill="#6b7280" xml:space="preserve">22 </text>
+<text x="743.5" y="48.0" font-size="11.5" fill="#6b7280" xml:space="preserve">តុលា</text>
+<polyline points="160.24590163934425,196 160.24590163934425,208" fill="none" stroke="#777" stroke-width="1.2"/>
+<circle cx="160.2" cy="170" r="3.5" fill="#777"/>
+<text x="106.4" y="222.0" font-size="11.5" font-weight="700" fill="#111" xml:space="preserve">BIP 360 (P2MR)</text>
+<text x="107.2" y="238.0" font-size="11.5" fill="#111" xml:space="preserve">បញ្ចូលជាសេចក្តីព្រាង</text>
+<text x="134.4" y="254.0" font-size="11.5" fill="#6b7280" xml:space="preserve">11 </text>
+<text x="147.8" y="254.0" font-size="11.5" fill="#6b7280" xml:space="preserve">កុម្ភៈ</text>
+<polyline points="295.655737704918,196 295.655737704918,261" fill="none" stroke="#1f5fa8" stroke-width="1.2"/>
+<circle cx="295.7" cy="170" r="3.5" fill="#1f5fa8"/>
+<text x="281.0" y="275.0" font-size="11.5" font-weight="700" fill="#111" xml:space="preserve">ឯកសារ</text>
+<text x="312.4" y="275.0" font-size="11.5" font-weight="700" fill="#111" xml:space="preserve"> QSB</text>
+<text x="248.3" y="291.0" font-size="11.5" fill="#111" xml:space="preserve">ចំណោទហាសទៅជាហត្ថលេខា</text>
+<text x="292.8" y="307.0" font-size="11.5" fill="#6b7280" xml:space="preserve">9 </text>
+<text x="303.2" y="307.0" font-size="11.5" fill="#6b7280" xml:space="preserve">មេសា</text>
+<polyline points="661.7213114754098,196 661.7213114754098,208" fill="none" stroke="#777" stroke-width="1.2"/>
+<circle cx="661.7" cy="170" r="3.5" fill="#777"/>
+<text x="629.3" y="222.0" font-size="11.5" font-weight="700" fill="#111" xml:space="preserve">ការប្រកួត</text>
+<text x="667.6" y="222.0" font-size="11.5" font-weight="700" fill="#111" xml:space="preserve"> QSB</text>
+<text x="622.4" y="238.0" font-size="11.5" fill="#111" xml:space="preserve">ការកិនដោយ</text>
+<text x="673.8" y="238.0" font-size="11.5" fill="#111" xml:space="preserve"> GPU</text>
+<text x="643.9" y="254.0" font-size="11.5" fill="#6b7280" xml:space="preserve">16 </text>
+<text x="659.0" y="254.0" font-size="11.5" fill="#6b7280" xml:space="preserve">កញ្ញា</text>
+</svg>

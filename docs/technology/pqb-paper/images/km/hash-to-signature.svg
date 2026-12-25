@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 330" width="780" height="330" font-family="Battambang, 'Khmer OS Battambang', 'Noto Sans Khmer', sans-serif">
+<title>ចំណោទហាសទៅជាហត្ថលេខា</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 1L10 5L0 9z" fill="#333"/></marker><marker id="r" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 1L10 5L0 9z" fill="#a3352b"/></marker></defs>
+<rect width="780" height="330" fill="#fff"/>
+<text x="318.1" y="16.0" font-size="11.5" fill="#6b7280" xml:space="preserve">ទេ៖ ប្តូរជម្រើស ហើយសាកម្តងទៀត</text>
+<polyline points="690,55 690,24 75,24 75,55" fill="none" stroke="#6b7280" stroke-width="1.2" marker-end="url(#a)"/>
+<rect x="10" y="55" width="135" height="50" rx="3" fill="#e3ebf6" stroke="#333"/>
+<text x="45.2" y="74.6" font-size="12.5" fill="#111" xml:space="preserve">ប្រតិបត្តិការនេះ</text>
+<text x="47.0" y="93.6" font-size="12.5" fill="#111" xml:space="preserve">+ </text>
+<text x="58.3" y="93.6" font-size="12.5" fill="#111" xml:space="preserve">ជម្រើសនេះ</text>
+<rect x="172" y="62" width="115" height="36" rx="3" fill="#f2f2f2" stroke="#333"/>
+<text x="199.8" y="84.1" font-size="12.5" fill="#111" xml:space="preserve">តម្លៃសង្ខេប</text>
+<text x="248.3" y="84.1" font-size="12.5" fill="#111" xml:space="preserve"> </text>
+<path d="M258.44 81.8H257.99C257.56 82.94 257.26 83.15 256.3 83.15H254.23V83.11L258.96 78.19L259.02 77.82H254.08L253.59 79.9H254.01C254.28 79 254.43 78.75 255.29 78.75H257.49V78.79L252.75 83.73L252.7 84.12H257.83Z" fill="#111"/>
+<rect x="314" y="55" width="150" height="50" rx="3" fill="#f2f2f2" stroke="#333"/>
+<text x="344.3" y="74.6" font-size="12.5" fill="#111" xml:space="preserve">សោទាញយកមកវិញ</text>
+<text x="359.7" y="93.6" font-size="12.5" fill="#111" xml:space="preserve">33 </text>
+<text x="377.5" y="93.6" font-size="12.5" fill="#111" xml:space="preserve">ឬ</text>
+<text x="385.0" y="93.6" font-size="12.5" fill="#111" xml:space="preserve"> 65 </text>
+<text x="407.1" y="93.6" font-size="12.5" fill="#111" xml:space="preserve">បៃ</text>
+<rect x="491" y="62" width="90" height="36" rx="3" fill="#f2f2f2" stroke="#333"/>
+<text x="510.2" y="84.1" font-size="12.5" fill="#111" xml:space="preserve">SHA-256</text>
+<rect x="608" y="55" width="165" height="50" rx="3" fill="#fff" stroke="#333"/>
+<text x="664.4" y="74.6" font-size="12.5" fill="#111" xml:space="preserve">តើវាញែកជា</text>
+<text x="642.9" y="93.6" font-size="12.5" fill="#111" xml:space="preserve">ហត្ថលេខាត្រឹមត្រូវទេ</text>
+<text x="732.3" y="93.6" font-size="12.5" fill="#111" xml:space="preserve">?</text>
+<polyline points="145,80 172,80" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#a)"/>
+<polyline points="287,80 314,80" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#a)"/>
+<polyline points="464,80 491,80" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#a)"/>
+<polyline points="581,80 608,80" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#a)"/>
+<polyline points="690,105 690,128" fill="none" stroke="#333" stroke-width="1.2" marker-end="url(#a)"/>
+<rect x="588" y="128" width="185" height="50" rx="3" fill="#e2efe6" stroke="#333"/>
+<text x="619.2" y="147.6" font-size="12.5" fill="#111" xml:space="preserve">បាទ៖ ប្រហែល</text>
+<text x="685.5" y="147.6" font-size="12.5" fill="#111" xml:space="preserve"> 1 </text>
+<text x="699.1" y="147.6" font-size="12.5" fill="#111" xml:space="preserve">ក្នុង</text>
+<text x="714.1" y="147.6" font-size="12.5" fill="#111" xml:space="preserve"> </text>
+<path d="M724.59 145.47H724.2C723.89 146.28 723.71 146.56 722.99 146.56H721.12L720.17 146.6V146.53L721.96 144.84C723.39 143.4 724.16 142.47 724.16 141.27C724.16 139.85 723.09 138.93 721.56 138.93C720.25 138.93 719.34 139.69 718.92 141L719.24 141.13C719.74 140.12 720.34 139.81 721.21 139.81C722.25 139.81 722.9 140.46 722.9 141.47C722.9 142.89 722.23 143.74 720.89 145.11L718.84 147.17V147.62H724.16ZM729.68 141.09V140.42H728.69V136.36H728.1L725.13 140.48V141.09H727.83V142.62H728.69V141.09ZM727.83 140.42H725.67V140.38L727.79 137.42H727.83ZM733.87 137.29 734.03 136.5H731.36L730.76 139.04L730.88 139.18C731.01 139.18 731.06 139.18 731.31 139.2C732.66 139.27 733.41 139.67 733.41 140.89C733.41 141.9 732.8 142.27 732.11 142.27C731.49 142.27 731.17 141.79 730.78 141.79C730.54 141.79 730.39 141.98 730.39 142.21C730.39 142.57 730.76 142.75 731.51 142.75C733.05 142.75 734.12 141.99 734.12 140.5C734.12 138.97 732.93 138.51 731.78 138.43L731.32 138.4L731.59 137.29ZM736.41 142.14C736.41 141.81 736.19 141.52 735.81 141.52C735.46 141.52 735.23 141.8 735.23 142.13C735.23 142.46 735.42 142.7 735.81 142.7C736.19 142.7 736.41 142.44 736.41 142.14ZM741.69 141.09V140.42H740.69V136.36H740.1L737.14 140.48V141.09H739.83V142.62H740.69V141.09ZM739.83 140.42H737.67V140.38L739.79 137.42H739.83Z" fill="#111"/>
+<path d="M641.72 160.06C641.51 161.05 641.06 161.97 640.1 161.97C639.1 161.97 637.61 160.2 636.29 160.2C634.93 160.2 634.1 161.64 634.04 163.02H634.49C634.71 162.03 635.22 161.12 636.2 161.12C637.18 161.12 638.67 162.89 639.99 162.89C641.35 162.89 642.09 161.24 642.18 160.06ZM641.72 163.33C641.51 164.3 641.06 165.23 640.1 165.23C639.1 165.23 637.61 163.47 636.29 163.47C634.93 163.47 634.1 164.9 634.04 166.29H634.49C634.71 165.3 635.22 164.37 636.2 164.37C637.18 164.37 638.67 166.14 639.99 166.14C641.35 166.14 642.09 164.51 642.18 163.33Z" fill="#111"/>
+<text x="643.0" y="166.6" font-size="12.5" fill="#111" xml:space="preserve"> 1 </text>
+<text x="656.7" y="166.6" font-size="12.5" fill="#111" xml:space="preserve">ក្នុង</text>
+<text x="671.6" y="166.6" font-size="12.5" fill="#111" xml:space="preserve"> 47 </text>
+<text x="694.2" y="166.6" font-size="12.5" fill="#111" xml:space="preserve">ទ្រីលាន</text>
+<rect x="14.0" y="215" width="23.4" height="26" rx="0" fill="#374151" stroke="#555"/>
+<text x="19.9" y="232.0" font-size="10.5" fill="#fff" xml:space="preserve">30</text>
+<rect x="37.4" y="215" width="23.4" height="26" rx="0" fill="#374151" stroke="#555"/>
+<text x="43.5" y="232.0" font-size="10.5" fill="#fff" xml:space="preserve">1D</text>
+<rect x="60.8" y="215" width="23.4" height="26" rx="0" fill="#374151" stroke="#555"/>
+<text x="66.6" y="232.0" font-size="10.5" fill="#fff" xml:space="preserve">02</text>
+<rect x="84.2" y="215" width="23.4" height="26" rx="0" fill="#374151" stroke="#555"/>
+<text x="89.6" y="232.0" font-size="10.5" fill="#fff" xml:space="preserve">0C</text>
+<rect x="107.6" y="215" width="23.4" height="26" rx="0" fill="#bcd0ea" stroke="#555"/>
+<rect x="131.0" y="215" width="23.4" height="26" rx="0" fill="#fff" stroke="#555"/>
+<rect x="154.4" y="215" width="23.4" height="26" rx="0" fill="#fff" stroke="#555"/>
+<rect x="177.8" y="215" width="23.4" height="26" rx="0" fill="#fff" stroke="#555"/>
+<rect x="201.2" y="215" width="23.4" height="26" rx="0" fill="#fff" stroke="#555"/>
+<rect x="224.6" y="215" width="23.4" height="26" rx="0" fill="#fff" stroke="#555"/>
+<rect x="248.0" y="215" width="23.4" height="26" rx="0" fill="#fff" stroke="#555"/>
+<rect x="271.4" y="215" width="23.4" height="26" rx="0" fill="#fff" stroke="#555"/>
+<rect x="294.8" y="215" width="23.4" height="26" rx="0" fill="#fff" stroke="#555"/>
+<rect x="318.2" y="215" width="23.4" height="26" rx="0" fill="#fff" stroke="#555"/>
+<rect x="341.6" y="215" width="23.4" height="26" rx="0" fill="#fff" stroke="#555"/>
+<rect x="365.0" y="215" width="23.4" height="26" rx="0" fill="#fff" stroke="#555"/>
+<rect x="388.4" y="215" width="23.4" height="26" rx="0" fill="#374151" stroke="#555"/>
+<text x="394.2" y="232.0" font-size="10.5" fill="#fff" xml:space="preserve">02</text>
+<rect x="411.8" y="215" width="23.4" height="26" rx="0" fill="#374151" stroke="#555"/>
+<text x="417.0" y="232.0" font-size="10.5" fill="#fff" xml:space="preserve">0D</text>
+<rect x="435.2" y="215" width="23.4" height="26" rx="0" fill="#bcd0ea" stroke="#555"/>
+<rect x="458.6" y="215" width="23.4" height="26" rx="0" fill="#fff" stroke="#555"/>
+<rect x="482.0" y="215" width="23.4" height="26" rx="0" fill="#fff" stroke="#555"/>
+<rect x="505.4" y="215" width="23.4" height="26" rx="0" fill="#fff" stroke="#555"/>
+<rect x="528.8" y="215" width="23.4" height="26" rx="0" fill="#fff" stroke="#555"/>
+<rect x="552.2" y="215" width="23.4" height="26" rx="0" fill="#fff" stroke="#555"/>
+<rect x="575.6" y="215" width="23.4" height="26" rx="0" fill="#fff" stroke="#555"/>
+<rect x="599.0" y="215" width="23.4" height="26" rx="0" fill="#fff" stroke="#555"/>
+<rect x="622.4" y="215" width="23.4" height="26" rx="0" fill="#fff" stroke="#555"/>
+<rect x="645.8" y="215" width="23.4" height="26" rx="0" fill="#fff" stroke="#555"/>
+<rect x="669.2" y="215" width="23.4" height="26" rx="0" fill="#fff" stroke="#555"/>
+<rect x="692.6" y="215" width="23.4" height="26" rx="0" fill="#fff" stroke="#555"/>
+<rect x="716.0" y="215" width="23.4" height="26" rx="0" fill="#fff" stroke="#555"/>
+<rect x="739.4" y="215" width="23.4" height="26" rx="0" fill="#f4e7cb" stroke="#555"/>
+<text x="22.8" y="206.0" font-size="11.5" fill="#6b7280" xml:space="preserve">ក្បាល ប្រវែង ស្លាក</text>
+<text x="387.8" y="206.0" font-size="11.5" fill="#6b7280" xml:space="preserve">ស្លាក ប្រវែង</text>
+<text x="709.3" y="206.0" font-size="11.5" fill="#6b7280" xml:space="preserve">ប្រភេទហាស</text>
+<path d="M108 245 v7 H388 v-7" fill="none" stroke="#333" stroke-width="1.2"/>
+<path d="M436 245 v7 H738 v-7" fill="none" stroke="#333" stroke-width="1.2"/>
+<path d="M230.01 265.78 230.64 263.09H230.37L228.64 263.22V263.56C228.64 263.56 228.89 263.54 229.03 263.54C229.38 263.54 229.44 263.67 229.44 263.91C229.44 264.13 229.38 264.45 229.33 264.68L228.41 269H229.46L229.83 267.26C230.03 266.76 231.15 264.09 231.75 264.09C231.78 264.09 231.91 264.55 232.31 264.55C232.63 264.55 232.96 264.32 232.96 263.77C232.96 263.29 232.67 263.05 232.27 263.05C231.28 263.05 230.53 264.95 230.13 265.78Z" fill="#6b7280"/>
+<text x="233.1" y="269.0" font-size="11.5" fill="#6b7280" xml:space="preserve">៖</text>
+<text x="238.8" y="269.0" font-size="11.5" fill="#6b7280" xml:space="preserve"> 12 </text>
+<text x="257.7" y="269.0" font-size="11.5" fill="#6b7280" xml:space="preserve">បៃ</text>
+<path d="M571.94 263.05H571.7L571.38 263.39H571.34C571.19 263.3 570.73 263.05 570.07 263.05C568.94 263.05 568.38 263.72 568.38 264.57C568.38 265.34 568.97 265.77 569.48 266.26C569.95 266.7 570.4 267.14 570.4 267.81C570.4 268.45 570 268.71 569.43 268.71C568.58 268.71 568.26 268.14 568.13 267.06H567.82L567.5 269.14H567.77L568.07 268.8H568.11C568.28 268.88 568.76 269.14 569.54 269.14C570.94 269.14 571.43 268.32 571.43 267.6C571.43 266.8 570.98 266.34 570.44 265.77C569.9 265.19 569.27 264.74 569.27 264.22C569.27 263.86 569.53 263.42 570.17 263.42C570.9 263.42 571.31 264.03 571.35 264.99H571.65Z" fill="#6b7280"/>
+<text x="572.0" y="269.0" font-size="11.5" fill="#6b7280" xml:space="preserve">៖</text>
+<text x="577.7" y="269.0" font-size="11.5" fill="#6b7280" xml:space="preserve"> 13 </text>
+<text x="596.5" y="269.0" font-size="11.5" fill="#6b7280" xml:space="preserve">បៃ</text>
+<rect x="14" y="281" width="13" height="13" rx="0" fill="#374151" stroke="#555"/>
+<text x="34.0" y="292.0" font-size="11.5" fill="#6b7280" xml:space="preserve">ត្រូវតែជាបៃនេះពិតប្រាកដ</text>
+<text x="134.6" y="292.0" font-size="11.5" fill="#6b7280" xml:space="preserve"> (6 </text>
+<text x="152.6" y="292.0" font-size="11.5" fill="#6b7280" xml:space="preserve">បៃ</text>
+<text x="162.9" y="292.0" font-size="11.5" fill="#6b7280" xml:space="preserve">)</text>
+<rect x="390" y="281" width="13" height="13" rx="0" fill="#bcd0ea" stroke="#555"/>
+<text x="410.0" y="292.0" font-size="11.5" fill="#6b7280" xml:space="preserve">ប៊ីតសញ្ញាត្រូវតែជា</text>
+<text x="482.0" y="292.0" font-size="11.5" fill="#6b7280" xml:space="preserve"> 0 (2 </text>
+<text x="510.4" y="292.0" font-size="11.5" fill="#6b7280" xml:space="preserve">ប៊ីត</text>
+<text x="524.1" y="292.0" font-size="11.5" fill="#6b7280" xml:space="preserve">)</text>
+<rect x="14" y="303" width="13" height="13" rx="0" fill="#fff" stroke="#555"/>
+<text x="34.0" y="314.0" font-size="11.5" fill="#6b7280" xml:space="preserve">អ្វីក៏បាន</text>
+<rect x="390" y="303" width="13" height="13" rx="0" fill="#f4e7cb" stroke="#555"/>
+<text x="410.0" y="314.0" font-size="11.5" fill="#6b7280" xml:space="preserve">បៃណាក៏បាន</text>
+<text x="461.4" y="314.0" font-size="11.5" fill="#6b7280" xml:space="preserve"> (</text>
+<text x="469.1" y="314.0" font-size="11.5" fill="#6b7280" xml:space="preserve">ច្បាប់ឯកភាពគ្នា</text>
+<text x="530.8" y="314.0" font-size="11.5" fill="#6b7280" xml:space="preserve">)</text>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" width="800" height="430" font-family="Battambang, 'Khmer OS Battambang', 'Noto Sans Khmer', sans-serif">
+<title>តម្លៃនៃប្រតិបត្តិការចំណាយ PQB</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 1L10 5L0 9z" fill="#333"/></marker><marker id="r" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 1L10 5L0 9z" fill="#a3352b"/></marker></defs>
+<rect width="800" height="430" fill="#fff"/>
+<text x="151.4" y="22.0" font-size="14" font-weight="700" fill="#111" xml:space="preserve">ម៉ោងលើ</text>
+<text x="193.9" y="22.0" font-size="14" font-weight="700" fill="#111" xml:space="preserve"> RTX 4090 </text>
+<text x="269.1" y="22.0" font-size="14" font-weight="700" fill="#111" xml:space="preserve">មួយ</text>
+<polyline points="300,34 300,150" fill="none" stroke="#ddd" stroke-width="1.2"/>
+<text x="284.5" y="168.0" font-size="11.5" fill="#111" xml:space="preserve">0 </text>
+<text x="295.0" y="168.0" font-size="11.5" fill="#111" xml:space="preserve">ម៉ោង</text>
+<polyline points="410,34 410,150" fill="none" stroke="#ddd" stroke-width="1.2"/>
+<text x="394.7" y="168.0" font-size="11.5" fill="#111" xml:space="preserve">5 </text>
+<text x="404.7" y="168.0" font-size="11.5" fill="#111" xml:space="preserve">ម៉ោង</text>
+<polyline points="520,34 520,150" fill="none" stroke="#ddd" stroke-width="1.2"/>
+<text x="502.1" y="168.0" font-size="11.5" fill="#111" xml:space="preserve">10 </text>
+<text x="517.3" y="168.0" font-size="11.5" fill="#111" xml:space="preserve">ម៉ោង</text>
+<polyline points="630,34 630,150" fill="none" stroke="#ddd" stroke-width="1.2"/>
+<text x="612.3" y="168.0" font-size="11.5" fill="#111" xml:space="preserve">15 </text>
+<text x="627.1" y="168.0" font-size="11.5" fill="#111" xml:space="preserve">ម៉ោង</text>
+<polyline points="740,34 740,150" fill="none" stroke="#ddd" stroke-width="1.2"/>
+<text x="721.3" y="168.0" font-size="11.5" fill="#111" xml:space="preserve">20 </text>
+<text x="738.1" y="168.0" font-size="11.5" fill="#111" xml:space="preserve">ម៉ោង</text>
+<polyline points="300,150 740,150" fill="none" stroke="#333" stroke-width="1.2"/>
+<text x="257.8" y="58.0" font-size="12" fill="#111" xml:space="preserve">មេដ្យាន</text>
+<rect x="300" y="44" width="143.0" height="20" rx="0" fill="#bccfe8" stroke="#333"/>
+<text x="451.0" y="58.0" font-size="12" font-weight="700" fill="#111" xml:space="preserve">6.5</text>
+<text x="257.8" y="92.0" font-size="12" fill="#111" xml:space="preserve">រំពឹងទុក</text>
+<rect x="300" y="78" width="176.0" height="20" rx="0" fill="#6c98d2" stroke="#333"/>
+<text x="484.0" y="92.0" font-size="12" font-weight="700" fill="#111" xml:space="preserve">8.0</text>
+<text x="233.0" y="126.0" font-size="12" fill="#111" xml:space="preserve">ភាគរយទី</text>
+<text x="272.3" y="126.0" font-size="12" fill="#111" xml:space="preserve"> 90</text>
+<rect x="300" y="112" width="338.8" height="20" rx="0" fill="#bccfe8" stroke="#333"/>
+<text x="646.8" y="126.0" font-size="12" font-weight="700" fill="#111" xml:space="preserve">15.4</text>
+<text x="125.0" y="212.0" font-size="14" font-weight="700" fill="#111" xml:space="preserve">ដុល្លារក្នុងមួយប្រតិបត្តិការចំណាយ</text>
+<polyline points="300,224 300,330" fill="none" stroke="#ddd" stroke-width="1.2"/>
+<text x="300" y="348" font-size="11.5" text-anchor="middle" fill="#111">$0</text>
+<polyline points="388,224 388,330" fill="none" stroke="#ddd" stroke-width="1.2"/>
+<text x="388" y="348" font-size="11.5" text-anchor="middle" fill="#111">$2</text>
+<polyline points="476,224 476,330" fill="none" stroke="#ddd" stroke-width="1.2"/>
+<text x="476" y="348" font-size="11.5" text-anchor="middle" fill="#111">$4</text>
+<polyline points="564,224 564,330" fill="none" stroke="#ddd" stroke-width="1.2"/>
+<text x="564" y="348" font-size="11.5" text-anchor="middle" fill="#111">$6</text>
+<polyline points="652,224 652,330" fill="none" stroke="#ddd" stroke-width="1.2"/>
+<text x="652" y="348" font-size="11.5" text-anchor="middle" fill="#111">$8</text>
+<polyline points="740,224 740,330" fill="none" stroke="#ddd" stroke-width="1.2"/>
+<text x="740" y="348" font-size="11.5" text-anchor="middle" fill="#111">$10</text>
+<polyline points="300,330 740,330" fill="none" stroke="#333" stroke-width="1.2"/>
+<text x="207.2" y="254.0" font-size="12" fill="#111" xml:space="preserve">ការស្វែងរក រំពឹងទុក</text>
+<rect x="300" y="240" width="132" height="20" rx="0" fill="#6c98d2" stroke="#333"/>
+<path d="M448.14 247.7C447.94 248.65 447.5 249.53 446.58 249.53C445.62 249.53 444.2 247.83 442.93 247.83C441.62 247.83 440.83 249.22 440.76 250.54H441.21C441.41 249.59 441.91 248.71 442.84 248.71C443.78 248.71 445.21 250.41 446.48 250.41C447.79 250.41 448.5 248.83 448.58 247.7ZM448.14 250.84C447.94 251.77 447.5 252.67 446.58 252.67C445.62 252.67 444.2 250.97 442.93 250.97C441.62 250.97 440.83 252.34 440.76 253.68H441.21C441.41 252.73 441.91 251.84 442.84 251.84C443.78 251.84 445.21 253.53 446.48 253.53C447.79 253.53 448.5 251.97 448.58 250.84Z" fill="#111"/>
+<text x="450.3" y="254" font-size="12" font-weight="700" fill="#111">$3</text>
+<text x="96.7" y="294.0" font-size="12" fill="#111" xml:space="preserve">កម្រៃខ្សែសង្វាក់ ប្រតិបត្តិការទាំងពីរ</text>
+<text x="240.3" y="294.0" font-size="12" fill="#111" xml:space="preserve"> 1 sat/vB</text>
+<rect x="300" y="280" width="237.6" height="20" rx="0" fill="#dcae4e" stroke="#333"/>
+<path d="M553.74 287.7C553.54 288.65 553.1 289.53 552.18 289.53C551.22 289.53 549.8 287.83 548.53 287.83C547.22 287.83 546.43 289.22 546.36 290.54H546.81C547.01 289.59 547.51 288.71 548.44 288.71C549.38 288.71 550.81 290.41 552.08 290.41C553.39 290.41 554.1 288.83 554.18 287.7ZM553.74 290.84C553.54 291.77 553.1 292.67 552.18 292.67C551.22 292.67 549.8 290.97 548.53 290.97C547.22 290.97 546.43 292.34 546.36 293.68H546.81C547.01 292.73 547.51 291.84 548.44 291.84C549.38 291.84 550.81 293.53 552.08 293.53C553.39 293.53 554.1 291.97 554.18 290.84Z" fill="#111"/>
+<text x="555.9" y="294" font-size="12" font-weight="700" fill="#111">$5.4</text>
+<text x="400" y="376" font-size="11.5" text-anchor="middle" fill="#6b7280">ការស្វែងរកមានតម្លៃប្រហែល $3 (8 ម៉ោង RTX 4090); ការដំណើរការដែលបានវាស់ប្រាំដង</text>
+<text x="400" y="398" font-size="11.5" text-anchor="middle" fill="#6b7280">មានតម្លៃ $1.06-$3.79 មធ្យម $1.98។ កម្រៃខ្សែសង្វាក់៖ 6,303 vB សម្រាប់ប្រតិបត្តិការចាក់សោ</text>
+<text x="400" y="420" font-size="11.5" text-anchor="middle" fill="#6b7280">បូកប្រតិបត្តិការចំណាយ នៅ 1 sat/vB និង $85,000 ក្នុងមួយ BTC។</text>
+</svg>

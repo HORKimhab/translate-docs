@@ -1,0 +1,113 @@
+title: 'PQB: Efficient Post-Quantum Bitcoin Transactions Without Softforks'
+url: https://github.com/fireblocks-labs/pqb/blob/main/whitepaper/PQB.pdf
+publisher: Oren Yomtov (Fireblocks)
+license: MIT, Copyright (c) 2026 Fireblocks Ltd.
+accessed: 2026-12-25
+translations:
+  km:
+    status: draft
+    translated: 2026-12-25
+    finished: 33
+    total: 33
+    parts:
+      p1:
+        source: a0ab96fcf2d05531
+        text: d522d32c42d8963e
+      p2:
+        source: 0743c37856f3832b
+        text: 9d93d45943bf7885
+      p3:
+        source: 176e2f1b287fd4f3
+        text: 8fe17e77dce9ffa7
+      p4:
+        source: 8ce10edea9ec342e
+        text: 3d53ccedb8e90cb4
+      p5:
+        source: 315bf88f6648fa44
+        text: 2254712a3c87bc9c
+      p6:
+        source: d2e2b9a5c3fff458
+        text: f991a317955c485d
+      p7:
+        source: 8e871f443dc9f346
+        text: 93349abc403fd71e
+      p8:
+        source: 49275fc644ed07c0
+        text: 7b08c9896bec2717
+      p9:
+        source: 5c294ce6486b01ed
+        text: b8f775a02dbe0d00
+      p10:
+        source: 6526b06b2041e8d9
+        text: e44d0680f375470f
+      p11:
+        source: ed218eb2a22205fd
+        text: bdfd6d070a56c3eb
+      p12:
+        source: 706d3750d458a8f0
+        text: 82c7d1d0fec097a7
+      p13:
+        source: f1ffede1cde60578
+        text: 9177ca98c1df8a18
+      p14:
+        source: a775e88699eef1f2
+        text: 8bff22766f0ada38
+      p15:
+        source: 9eb97bda2668b7d5
+        text: 530f8f44ffee4d9c
+      p16:
+        source: 92f9086b2cfa8934
+        text: 2a9888fe79297122
+      p17:
+        source: 7bdeda9d1097a01d
+        text: a3915b23bf7562f4
+      p18:
+        source: 4b3bdf8fa3ef76e9
+        text: 50c0ce8ecf9f0298
+      p19:
+        source: 4e5333b5c3464b78
+        text: 318a5fb349a64590
+      p20:
+        source: 8297689a43c8f756
+        text: 93aee46332aa8973
+      p21:
+        source: 440eb16dbf9018aa
+        text: b46aab29c6c79c55
+      p22:
+        source: 4dc96fbf64c00e17
+        text: 75c71b2e68efe183
+      p23:
+        source: 3049c6801e8609dd
+        text: 6ae0677641b73ece
+      p24:
+        source: 114716a3e77beebd
+        text: 197b34ad7d746f59
+      p25:
+        source: 29f01eb89c5baf78
+        text: afdd8cf7ce8be604
+      p26:
+        source: e1f3989d01632a8e
+        text: e3abda5dcc11c8c2
+      p27:
+        source: ebd404402f3ddb9f
+        text: c499996a1573b8b6
+      p28:
+        source: 8cd2c4af47284ab5
+        text: 4034a18e50149c2b
+      p29:
+        source: c3e6599b376141bf
+        text: 97e199167b4c0d68
+      p30:
+        source: 6acb32692616e034
+        text: 30284ac80eaec23e
+      p31:
+        source: b8b480e2330427ba
+        text: 457c7060c647e4c1
+      p32:
+        source: 8b18bbfe4d3f112c
+        text: a7f912829e4471f2
+      p33:
+        source: 8ea81957df766887
+        text: e4e38f6d063d3d40
+    note: c2b3ed5f4de3c276
+    reference: cd64ad0c0dee2c0f
