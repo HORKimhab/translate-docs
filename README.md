@@ -44,6 +44,28 @@ Only documents that may be translated and shared: public domain, an open license
 
 [Open an issue](https://github.com/HORKimhab/translate-docs/issues/new) to suggest a document or report a translation mistake. For a new document, include its link and license.
 
+## Donate
+
+<table>
+  <tr>
+    <td valign="top" width="65%">
+      <p>Support this project with PayPal or by scanning the QR code.</p>
+      <p>Your donation helps translate public documents into Khmer, have fluent readers check them, and share them with everyone for free.</p>
+      <p>👦 សម្រាប់ការបរិច្ចាគរបស់អ្នក ១០% នឹងត្រូវបានចូលរួមចំណែកជូនមន្ទីរពេទ្យគន្ធបុប្ផា។</p>
+      <p>👦 Ten percent of your donation will be contributed to Kantha Bopha Children's Hospital.</p>
+    </td>
+    <td align="center" valign="top" width="35%">
+      <a href="https://www.paypal.com/donate/?hosted_button_id=GHBZLGLY76KNA"><img src="https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif" alt="Donate with PayPal"></a>
+      <br><br>
+      <a href="https://github.com/HORKimhab/awesome-cybersecurity-resources/blob/main/data/images/aba-merchant-hkimhab.jpeg"><img src="https://raw.githubusercontent.com/HORKimhab/awesome-cybersecurity-resources/refs/heads/main/data/images/aba-merchant-hkimhab.jpeg" alt="ABA QR code for donations" height="180"></a>
+      <br>
+      <sub>Scan with ABA Mobile · Click to enlarge</sub>
+      <br>
+      <sub><a href="https://github.com/HORKimhab/poc-cve-collection/tree/main/asset/donate-image">View donation records and images →</a></sub>
+    </td>
+  </tr>
+</table>
+
 ## Disclaimer
 
 These translations are unofficial. If a translation and the original differ, follow the original.
