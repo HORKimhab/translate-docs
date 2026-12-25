@@ -94,3 +94,26 @@ def test_code_keeps_its_indentation(doc):
     assert run("pdf", doc, "km").returncode == 0
     pdf = doc / "km.pdf"
     assert abs(left_edge(pdf, "{") - left_edge(pdf, "BRACE")) < 1
+
+
+def test_svg_diagram_becomes_a_picture(doc):
+    svg = '<svg xmlns="http://www.w3.org/2000/svg" width="200" height="50"><text y="20">ប្លុក</text></svg>'
+    (doc / "a b.svg").write_text(svg)
+    finish(doc, "guide", "# ក\n\n![ប្លុក](<a b.svg>)")
+    result = run("pdf", doc, "km")
+    assert result.returncode == 0, result.stderr
+    pictures = subprocess.run(
+        ["pdfimages", "-list", doc / "km.pdf"], capture_output=True, text=True
+    ).stdout.splitlines()[2:]
+    assert {tuple(line.split()[3:5]) for line in pictures} == {("600", "150")}
+    pixels_per_inch = int(pictures[0].split()[12])
+    assert pixels_per_inch > 250
+
+
+def test_diagram_with_letters_the_font_lacks_stops(doc):
+    svg = '<svg xmlns="http://www.w3.org/2000/svg" width="200" height="50"><text y="20">漢字</text></svg>'
+    (doc / "a.svg").write_text(svg)
+    finish(doc, "guide", "# ក\n\n![ក](a.svg)")
+    result = run("pdf", doc, "km")
+    assert result.returncode == 1
+    assert "font" in result.stderr

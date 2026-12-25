@@ -13,6 +13,7 @@ from typing import NamedTuple
 from urllib.parse import unquote
 
 import pypdf
+import resvg_py
 import yaml
 from markdown_it import MarkdownIt
 from mdit_py_plugins.footnote import footnote_plugin
@@ -23,6 +24,7 @@ REQUIRED = ("title", "url", "publisher", "license", "accessed")
 PART_LIMIT = 8000
 PART_MINIMUM = 2000
 CUT_ODDS = 6
+PICTURE_ZOOM = 3
 MARKDOWN = (
     MarkdownIt("commonmark", {"html": False})
     .enable(["table", "strikethrough"])
@@ -505,6 +507,43 @@ def render(text):
     return body.replace("<pre>", '<pre lang="en">')
 
 
+def diagram_fonts(svg, family):
+    labels = html.unescape(re.sub(r"<[^>]+>", "", svg))
+    letters = sorted({f"{ord(letter):x}" for letter in labels if letter.isprintable()})
+    pattern = f":family={family}:charset={' '.join(letters)}"
+    files = run_tool("fc-list", "--format", "%{file}\n", pattern)[0].splitlines()
+    if not files:
+        raise Problem(f"no {family} font file has every letter in the diagram")
+    return sorted(files)
+
+
+def draw_diagrams(body, folder, temp, family):
+    def draw(match):
+        path = folder / unquote(html.unescape(match[1]))
+        if not path.is_file():
+            return match[0]
+        try:
+            picture = bytes(
+                resvg_py.svg_to_bytes(
+                    svg_path=str(path),
+                    zoom=PICTURE_ZOOM,
+                    skip_system_fonts=True,
+                    font_files=diagram_fonts(path.read_text(encoding="utf-8"), family),
+                    font_family=family,
+                )
+            )
+        except Problem:
+            raise
+        except Exception as error:
+            raise Problem(f"{path} cannot be drawn: {error}") from error
+        target = temp / f"{digest(match[1])}.png"
+        target.write_bytes(picture)
+        width = int.from_bytes(picture[16:20], "big") // PICTURE_ZOOM
+        return f'<img style="width: {width}px" src="{target.as_uri()}"'
+
+    return re.sub(r'<img src="([^":]+\.svg)"', draw, body)
+
+
 def has_local_script(body):
     headings = re.findall(r"<h[1-6][^>]*>(.*?)</h[1-6]>", body, re.DOTALL)
     text = html.unescape(re.sub(r"<[^>]+>", "", "".join(headings)))
@@ -538,16 +577,17 @@ def pdf(args):
     source = args.folder / f"{args.lang}.md"
     fonts = language_fonts(args.lang)
     body = render(source.read_text(encoding="utf-8"))
-    page = Template((SKILL / "templates/document.html").read_text(encoding="utf-8")).substitute(
-        lang=args.lang,
-        title=html.escape(str(meta["title"])),
-        heading_font=fonts.heading,
-        body_font=fonts.body,
-        body=body,
-    )
+    template = Template((SKILL / "templates/document.html").read_text(encoding="utf-8"))
     target = args.folder / f"{args.lang}.pdf"
     with tempfile.TemporaryDirectory() as temp:
         draft, printed = Path(temp) / "page.html", Path(temp) / "page.pdf"
+        page = template.substitute(
+            lang=args.lang,
+            title=html.escape(str(meta["title"])),
+            heading_font=fonts.heading,
+            body_font=fonts.body,
+            body=draw_diagrams(body, args.folder, Path(temp), fonts.body),
+        )
         draft.write_text(page, encoding="utf-8")
         base = f"{args.folder.resolve()}/"
         errors = run_tool("weasyprint", "-u", base, draft, printed)[1]

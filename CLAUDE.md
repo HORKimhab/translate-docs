@@ -8,6 +8,7 @@ Faithful Khmer translations of public documents, shared openly. This repo is **p
 - `docs/<topic>/<doc-slug>/`: one folder per document.
   - `meta.yml`: source URL, publisher, license, access date, progress, and review status.
   - `source.<ext>`: the original, only when its license allows redistribution.
+  - `images/<lang>/`: diagrams redrawn with translated labels.
   - `<lang>.md`: the translation, and the only place to edit its text. The PDF is built from it.
 - `docs/README.md`: the document list, generated from every `meta.yml`. Never edit it by hand.
 
