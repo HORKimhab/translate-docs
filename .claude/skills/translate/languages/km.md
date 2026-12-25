@@ -12,13 +12,24 @@
 - A term missing from the glossary: choose the clearest common Khmer word, add a row marked `(new)`, and report it.
 - An abbreviation keeps its Latin letters after the Khmer term on first use, then stands alone.
 
+## English references
+
+Readers can always trace a term back to the original:
+
+- Every heading ends with the source heading in brackets: `## ៤. ភស្តុតាងនៃការងារ (Proof-of-Work)`.
+- Every key term gives its English in brackets at its first use in the document's text: `ហត្ថលេខាឌីជីថល (digital signature)`. After that, use the Khmer alone. Key terms are the glossary terms and the document's own technical terms, not everyday words.
+- Take the English from the source, in lowercase unless it is a name.
+- Leave diagram labels, tables, and alt text without them.
+- Reference lists, and the reference to the original at the end, stay fully in English; only their headings are translated.
+
 ## Latin script
 
 Khmer script everywhere except:
 
 - people, companies, products, and publications, spelled as in the source; places and Cambodian institutions take their usual Khmer name;
 - abbreviations, ticker symbols, formulas, code, commands, and file names;
-- URLs and image paths.
+- URLs and image paths;
+- English references in brackets, as above.
 
 ## Typography
 
@@ -36,3 +47,9 @@ Khmer script everywhere except:
 > ការបកប្រែនេះមិនមែនជាការបកប្រែផ្លូវការទេ។ បើមានចំណុចខុសគ្នា សូមយកឯកសារដើមជាគោល។
 >
 > ឯកសារដើម៖ [{title}]({url}) ដោយ {publisher}។ អាជ្ញាប័ណ្ណ៖ {license}។ កាលបរិច្ឆេទបកប្រែ៖ {translated}។
+
+## Source reference
+
+> ## ឯកសារយោងដើម (Original Reference)
+>
+> {publisher}, "{title}," [{url}]({url}), accessed {accessed}.

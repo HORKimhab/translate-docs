@@ -13,7 +13,9 @@ from typing import NamedTuple
 from urllib.parse import unquote
 
 import pypdf
+import resvg_py
 import yaml
+from khmercut import tokenize
 from markdown_it import MarkdownIt
 from mdit_py_plugins.footnote import footnote_plugin
 from mdit_py_plugins.front_matter import front_matter_plugin
@@ -23,6 +25,10 @@ REQUIRED = ("title", "url", "publisher", "license", "accessed")
 PART_LIMIT = 8000
 PART_MINIMUM = 2000
 CUT_ODDS = 6
+PICTURE_ZOOM = 3
+WORD_BREAK = "\u200b"
+KHMER_RUN = re.compile(r"[\u1780-\u17ff]+")
+KHMER_LETTER = re.compile(r"[\u1780-\u17b3]")
 MARKDOWN = (
     MarkdownIt("commonmark", {"html": False})
     .enable(["table", "strikethrough"])
@@ -31,6 +37,8 @@ MARKDOWN = (
 )
 LINK = re.compile(r"(\]\(|^ {0,3}\[[^\]\n]+\]:[ \t]*)#([^)\s]+)", re.MULTILINE)
 ANCHOR = re.compile(r'^<a id="part-([^"\n]+)"></a>$', re.MULTILINE)
+REFERENCE_ANCHOR = '<a id="source-reference"></a>'
+ANY_ANCHOR = re.compile(r'^<a id="(part-[^"\n]+|source-reference)"></a>$', re.MULTILINE)
 
 
 class Problem(Exception):
@@ -285,15 +293,30 @@ def select_pages(parts, pages):
     return [f"p{number}" for number in range(first, last + 1)]
 
 
-def language_note(lang, meta, translated):
-    section = read_language(lang).partition("## Unofficial translation note")[2]
-    note = "\n".join(line for line in section.splitlines() if line.startswith(">"))
-    if not all(field in note for field in ("{url}", "{license}", "{translated}")):
+def fill_template(lang, heading, fields, values):
+    section = read_language(lang).partition(f"## {heading}\n")[2].partition("\n## ")[0]
+    lines = [line for line in section.splitlines() if line.startswith(">")]
+    template = "\n".join(lines)
+    missing = [field for field in fields if f"{{{field}}}" not in template]
+    if missing:
         raise Problem(
-            f"languages/{lang}.md needs a quoted note under '## Unofficial translation note'"
-            " with {url}, {license}, and {translated}"
+            f"languages/{lang}.md needs quoted text under '## {heading}'"
+            f" with: {', '.join(missing)}"
         )
-    return note.format_map({**meta, "translated": translated})
+    return template.format_map(values)
+
+
+def language_note(lang, meta, translated):
+    values = {**meta, "translated": translated}
+    return fill_template(
+        lang, "Unofficial translation note", ("url", "license", "translated"), values
+    )
+
+
+def source_reference(lang, meta):
+    fields = ("publisher", "title", "url", "accessed")
+    quoted = fill_template(lang, "Source reference", fields, meta)
+    return "\n".join(line.removeprefix(">").removeprefix(" ") for line in quoted.splitlines())
 
 
 def get_translation(meta, lang):
@@ -304,7 +327,15 @@ def read_translation(folder, lang, translation):
     path = folder / f"{lang}.md"
     if not path.is_file():
         return {}
-    pieces = [piece.strip() for piece in ANCHOR.split(path.read_text(encoding="utf-8"))]
+    text, anchor, reference = path.read_text(encoding="utf-8").partition(REFERENCE_ANCHOR)
+    if "reference" in translation and text.strip() and not anchor:
+        raise Problem(f"{path} has lost its {REFERENCE_ANCHOR} line; put it back")
+    if reference.strip() and digest(reference) != translation.get("reference"):
+        raise Problem(
+            f"{path}: the source reference at the end was changed by hand;"
+            " move your text into a part so nothing is lost"
+        )
+    pieces = [piece.strip() for piece in ANCHOR.split(text)]
     if pieces[0] and digest(pieces[0]) != translation.get("note"):
         raise Problem(
             f"{path}: the note above the first part was changed by hand, or a part anchor is"
@@ -322,7 +353,10 @@ def write_translation(folder, lang, meta, texts):
     note = language_note(lang, meta, translation["translated"])
     translation["note"] = digest(note)
     body = [f'<a id="part-{name}"></a>\n\n{text}' for name, text in texts.items()]
-    (folder / f"{lang}.md").write_text("\n\n".join([note, *body]) + "\n", encoding="utf-8")
+    reference = source_reference(lang, meta)
+    translation["reference"] = digest(reference)
+    pieces = [note, *body, REFERENCE_ANCHOR, reference]
+    (folder / f"{lang}.md").write_text("\n\n".join(pieces) + "\n", encoding="utf-8")
     save_meta(folder, meta)
 
 
@@ -404,7 +438,7 @@ def done(args):
     if args.part in parts:
         if not text:
             raise Problem("the translation is empty")
-        if ANCHOR.search(text):
+        if ANY_ANCHOR.search(text):
             raise Problem("the translation contains a part anchor")
         if any(args.folder.glob("source.md")):
             text, missing = point_links(text, parts)
@@ -495,14 +529,65 @@ def language_fonts(lang):
 
 
 def render(text):
-    names = ANCHOR.findall(text)
+    names = ANY_ANCHOR.findall(text)
     key = digest(text)
     numbers = iter(range(len(names)))
-    body = MARKDOWN.render(ANCHOR.sub(lambda _: f"anchor{key}n{next(numbers)}n", text))
+    body = MARKDOWN.render(ANY_ANCHOR.sub(lambda _: f"anchor{key}n{next(numbers)}n", text))
     for number, name in enumerate(names):
-        anchor = f'<a id="part-{html.escape(name)}"></a>'
+        anchor = f'<a id="{html.escape(name)}"></a>'
         body = body.replace(f"<p>anchor{key}n{number}n</p>", anchor)
-    return body
+    return body.replace("<pre>", '<pre lang="en">')
+
+
+def diagram_fonts(svg, family):
+    labels = html.unescape(re.sub(r"<[^>]+>", "", svg))
+    letters = sorted({f"{ord(letter):x}" for letter in labels if letter.isprintable()})
+    pattern = f":family={family}:charset={' '.join(letters)}"
+    files = run_tool("fc-list", "--format", "%{file}\n", pattern)[0].splitlines()
+    if not files:
+        raise Problem(f"no {family} font file has every letter in the diagram")
+    return sorted(files)
+
+
+def separate_words(text):
+    words = tokenize(text)
+    return words[0] + "".join(
+        WORD_BREAK + word if KHMER_LETTER.match(word) else word for word in words[1:]
+    )
+
+
+def allow_line_breaks(body):
+    pieces = re.split(r"(<pre\b.*?</pre>|<code\b.*?</code>|<[^>]+>)", body, flags=re.DOTALL)
+    for number in range(0, len(pieces), 2):
+        pieces[number] = KHMER_RUN.sub(lambda run: separate_words(run[0]), pieces[number])
+    return "".join(pieces)
+
+
+def draw_diagrams(body, folder, temp, family):
+    def draw(match):
+        path = folder / unquote(html.unescape(match[1]))
+        if not path.is_file():
+            return match[0]
+        try:
+            picture = bytes(
+                resvg_py.svg_to_bytes(
+                    svg_path=str(path),
+                    zoom=PICTURE_ZOOM,
+                    skip_system_fonts=True,
+                    font_files=diagram_fonts(path.read_text(encoding="utf-8"), family),
+                    font_family=family,
+                )
+            )
+        except Problem:
+            raise
+        except Exception as error:
+            raise Problem(f"{path} cannot be drawn: {error}") from error
+        target = temp / f"{digest(match[1])}.png"
+        target.write_bytes(picture)
+        width = int.from_bytes(picture[16:20], "big") // PICTURE_ZOOM
+        return f'<img style="width: {width}px" src="{target.as_uri()}"'
+
+    return re.sub(r'<img src="([^":]+\.svg)"', draw, body)
 
 
 def has_local_script(body):
@@ -538,16 +623,17 @@ def pdf(args):
     source = args.folder / f"{args.lang}.md"
     fonts = language_fonts(args.lang)
     body = render(source.read_text(encoding="utf-8"))
-    page = Template((SKILL / "templates/document.html").read_text(encoding="utf-8")).substitute(
-        lang=args.lang,
-        title=html.escape(str(meta["title"])),
-        heading_font=fonts.heading,
-        body_font=fonts.body,
-        body=body,
-    )
+    template = Template((SKILL / "templates/document.html").read_text(encoding="utf-8"))
     target = args.folder / f"{args.lang}.pdf"
     with tempfile.TemporaryDirectory() as temp:
         draft, printed = Path(temp) / "page.html", Path(temp) / "page.pdf"
+        page = template.substitute(
+            lang=args.lang,
+            title=html.escape(str(meta["title"])),
+            heading_font=fonts.heading,
+            body_font=fonts.body,
+            body=draw_diagrams(allow_line_breaks(body), args.folder, Path(temp), fonts.body),
+        )
         draft.write_text(page, encoding="utf-8")
         base = f"{args.folder.resolve()}/"
         errors = run_tool("weasyprint", "-u", base, draft, printed)[1]

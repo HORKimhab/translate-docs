@@ -1,0 +1,41 @@
+title: 'Bitcoin: A Peer-to-Peer Electronic Cash System'
+url: https://bitcoin.org/bitcoin.pdf
+publisher: Satoshi Nakamoto
+license: Not confirmed (the paper has no notice; bitcoin.org's website is MIT)
+accessed: 2026-12-25
+translations:
+  km:
+    status: draft
+    translated: 2026-12-25
+    finished: 9
+    total: 9
+    parts:
+      p1:
+        source: 4b32f2b8b502a106
+        text: 32612d38d9412b0e
+      p2:
+        source: e9985cc80fe57329
+        text: 370262c70176322a
+      p3:
+        source: 3e741d1600c56c05
+        text: 2fddafdfacb3c54e
+      p4:
+        source: 976766ea53c34aa4
+        text: 3d1300f5fd726f1d
+      p5:
+        source: e4ddfab54d8c9dec
+        text: 062478e0ac237993
+      p6:
+        source: a437e97fedda636f
+        text: 4f9eaa04d97be699
+      p7:
+        source: 1f4efee0e8dbd2af
+        text: fef36f72afb6ee19
+      p8:
+        source: 224fcd3db6f3e985
+        text: 29274b05caaa286a
+      p9:
+        source: a7ab2107e80bdbc3
+        text: 17e96e3937573b6e
+    note: ec8f9f735b51425e
+    reference: 4c8e6db05b068cfd

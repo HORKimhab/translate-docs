@@ -87,3 +87,50 @@ def test_internal_links_work_in_the_pdf(doc):
         ["pdfinfo", "-dests", doc / "km.pdf"], capture_output=True, text=True
     ).stdout
     assert "part-drink-water" in targets
+
+
+def test_code_keeps_its_indentation(doc):
+    finish(doc, "guide", "# ក\n\n```c\nfor\n    BRACE\n    {\n```")
+    assert run("pdf", doc, "km").returncode == 0
+    pdf = doc / "km.pdf"
+    assert abs(left_edge(pdf, "{") - left_edge(pdf, "BRACE")) < 1
+
+
+def test_svg_diagram_becomes_a_picture(doc):
+    svg = '<svg xmlns="http://www.w3.org/2000/svg" width="200" height="50"><text y="20">ប្លុក</text></svg>'
+    (doc / "a b.svg").write_text(svg)
+    finish(doc, "guide", "# ក\n\n![ប្លុក](<a b.svg>)")
+    result = run("pdf", doc, "km")
+    assert result.returncode == 0, result.stderr
+    pictures = subprocess.run(
+        ["pdfimages", "-list", doc / "km.pdf"], capture_output=True, text=True
+    ).stdout.splitlines()[2:]
+    assert {tuple(line.split()[3:5]) for line in pictures} == {("600", "150")}
+    pixels_per_inch = int(pictures[0].split()[12])
+    assert pixels_per_inch > 250
+
+
+def test_diagram_with_letters_the_font_lacks_stops(doc):
+    svg = '<svg xmlns="http://www.w3.org/2000/svg" width="200" height="50"><text y="20">漢字</text></svg>'
+    (doc / "a.svg").write_text(svg)
+    finish(doc, "guide", "# ក\n\n![ក](a.svg)")
+    result = run("pdf", doc, "km")
+    assert result.returncode == 1
+    assert "font" in result.stderr
+
+
+def test_khmer_paragraphs_fill_both_margins(doc):
+    sentence = "ទោះបីប្រព័ន្ធនេះដំណើរការបានល្អគ្រប់គ្រាន់សម្រាប់ប្រតិបត្តិការភាគច្រើនក៏ដោយ វានៅតែមានចំណុចខ្សោយ។ "
+    finish(doc, "guide", "# ក\n\n" + sentence * 8)
+    before = (doc / "km.md").read_text()
+    assert run("pdf", doc, "km").returncode == 0
+    layout = subprocess.run(
+        ["pdftotext", "-bbox-layout", doc / "km.pdf", "-"], capture_output=True, text=True
+    ).stdout
+    lines = {}
+    for top, right in re.findall(r'<line xMin="[\d.]+" yMin="([\d.]+)" xMax="([\d.]+)"', layout):
+        lines[float(top)] = max(lines.get(float(top), 0), float(right))
+    paragraph = [right for top, right in sorted(lines.items()) if top > 200][:5]
+    assert len(paragraph) == 5
+    assert min(paragraph) > 530
+    assert (doc / "km.md").read_text() == before

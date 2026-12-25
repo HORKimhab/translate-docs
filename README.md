@@ -2,7 +2,7 @@
 
 Free Khmer translations of public documents, made with [Claude Code](https://claude.com/claude-code) and checked by people.
 
-> **Status:** early version. The first document is still to come. Follow [issue #1](https://github.com/HORKimhab/translate-docs/issues/1) for progress.
+> **Status:** early version. The first document, the Bitcoin paper, is a draft that no fluent reader has checked yet. Follow [issue #2](https://github.com/HORKimhab/translate-docs/issues/2) for progress.
 
 ## Usage
 
@@ -54,7 +54,7 @@ These translations are unofficial. If a translation and the original differ, fol
 |---|---|
 | Skill, scripts, tests, templates, glossary, and project docs | [MIT](LICENSE) |
 | Original documents (`source.*`) and their images | The original's own license, unchanged |
-| Translations (`km.md` and its PDF) | The same license as the original |
+| Translations (`km.md`, its diagrams, and its PDF) | The same license as the original |
 
 The MIT license does not cover original documents or their translations. The note at the top of each translation shows the original's license, and the translation's own license or terms when they differ.
 
