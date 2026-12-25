@@ -6,3 +6,4 @@ __pycache__/
 .pytest_cache/
 docs/technology/bitcoin-paper/source.pdf
 docs/technology/xrp-ledger-consensus-analysis/source.pdf
+docs/technology/ripple-consensus-whitepaper/source.pdf
