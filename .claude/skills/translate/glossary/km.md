@@ -295,3 +295,9 @@ One Khmer term per concept, used in every document. Rows marked `(new)` were add
 | network split | ការបែកបណ្តាញ (new) |
 | partial validation | ការផ្ទៀងផ្ទាត់ដោយផ្នែក (new) |
 | simulation / simulator | ការក្លែងធ្វើ / កម្មវិធីក្លែងធ្វើ (new) |
+| ledger version / ledger index | កំណែបញ្ជីកត់ត្រា / លិបិក្រមបញ្ជីកត់ត្រា (new) |
+| metadata | មេតាទិន្នន័យ (new) |
+| single point of failure | ចំណុចបរាជ័យតែមួយ (new) |
+| state root | ឫសស្ថានភាព (new) |
+| gossip protocol | ពិធីការផ្សព្វផ្សាយតគ្នា (new) |
+| test network | បណ្តាញសាកល្បង (new) |

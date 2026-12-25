@@ -1,0 +1,36 @@
+title: Consensus Protocol
+url: https://xrpl.org/docs/concepts/consensus-protocol
+publisher: XRP Ledger Foundation and contributors (XRPL.org)
+license: MIT, Copyright (c) 2023 XRP Ledger Foundation and contributors
+version: XRPLF/xrpl-dev-portal commit 3e22f0003335ebc3f5acade81c3ab3b9fef11959
+accessed: 2026-12-25
+translations:
+  km:
+    status: draft
+    translated: 2026-12-25
+    finished: 7
+    total: 7
+    parts:
+      text:
+        source: 3c43ec781c4fdd20
+        text: 14eb093cc43890c8
+      consensus-protocol:
+        source: df75d1123c39a8eb
+        text: 939d415a7b817fe4
+      consensus-protocol-properties:
+        source: 789f492c90e8639c
+        text: cde2744c86a998ed
+      background:
+        source: d1fa973c0bd41120
+        text: ae45c2ee1787fa6d
+      ledger-history:
+        source: 6f5ade622df6daa1
+        text: 86a3585a4e944c8b
+      trust-based-validation:
+        source: 8cf961f8adfcb559
+        text: f56f72bb2b930e93
+      footnotes:
+        source: 3f05708d354b6297
+        text: d1f1ea291d88332f
+    note: 643f0985f286bd18
+    reference: e955e0889921d98d
