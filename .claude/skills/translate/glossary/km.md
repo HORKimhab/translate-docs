@@ -301,3 +301,22 @@ One Khmer term per concept, used in every document. Rows marked `(new)` were add
 | state root | ឫសស្ថានភាព (new) |
 | gossip protocol | ពិធីការផ្សព្វផ្សាយតគ្នា (new) |
 | test network | បណ្តាញសាកល្បង (new) |
+| supermajority | ភាគច្រើនលើសលប់ (new) |
+| tracking server | ម៉ាស៊ីនមេតាមដាន (new) |
+| flag ledger | បញ្ជីកត់ត្រាទង់ (new) |
+| Negative UNL / effective UNL / configured UNL | UNL អវិជ្ជមាន / UNL ដែលមានប្រសិទ្ធភាព / UNL ដែលបានកំណត់រចនាសម្ព័ន្ធ (new) |
+| transaction cost (XRP Ledger) | ថ្លៃប្រតិបត្តិការ (new) |
+| reserve (XRP Ledger) | ប្រាក់បម្រុង (new) |
+| trust line | ខ្សែទំនុកចិត្ត (new) |
+| offer (XRP Ledger) | ការដាក់ទិញលក់ (new) |
+| amendment (XRP Ledger) | វិសោធនកម្ម (new) |
+| pseudo-transaction | ប្រតិបត្តិការនិម្មិត (new) |
+| canonical order | លំដាប់ស្តង់ដារ (new) |
+| result code | កូដលទ្ធផល (new) |
+| ledger entry | ធាតុបញ្ជីកត់ត្រា (new) |
+| account root | ឫសគណនី (new) |
+| invariant checking / invariant checker | ការពិនិត្យលក្ខខណ្ឌថេរ / កម្មវិធីពិនិត្យលក្ខខណ្ឌថេរ (new) |
+| uptime | រយៈពេលដំណើរការ (new) |
+| reliability | ភាពអាចទុកចិត្តបាន (new) |
+| validation vote | សំឡេងផ្ទៀងផ្ទាត់ (new) |
+| validator list / publisher | បញ្ជីអ្នកផ្ទៀងផ្ទាត់ / អ្នកផ្សព្វផ្សាយ (new) |
