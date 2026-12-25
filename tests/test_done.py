@@ -177,3 +177,11 @@ def test_internal_links_point_to_the_translated_part(doc):
     assert "](#gone)" in text
     assert "gone" in result.stdout
     assert ("done", "guide") in states(run("plan", doc, "km"))
+
+
+def test_links_reach_a_heading_with_a_written_id(doc):
+    source = doc / "source.md"
+    source.write_text(source.read_text() + "\n### Further notes {#notes}\n\nBoil it.\n")
+    result = finish(doc, "guide", "# ក\n\n[ទឹក](#notes)")
+    assert "](#part-drink-water)" in (doc / "km.md").read_text()
+    assert "without a target" not in result.stdout

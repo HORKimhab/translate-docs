@@ -36,6 +36,7 @@ MARKDOWN = (
     .use(front_matter_plugin)
 )
 LINK = re.compile(r"(\]\(|^ {0,3}\[[^\]\n]+\]:[ \t]*)#([^)\s]+)", re.MULTILINE)
+HEADING_ID = re.compile(r"\s*\{#([^}\s]+)\}$")
 ANCHOR = re.compile(r'^<a id="part-([^"\n]+)"></a>$', re.MULTILINE)
 REFERENCE_ANCHOR = '<a id="source-reference"></a>'
 ANY_ANCHOR = re.compile(r'^<a id="(part-[^"\n]+|source-reference)"></a>$', re.MULTILINE)
@@ -187,7 +188,8 @@ def text_parts(path):
     for blocks in sections:
         first = MARKDOWN.parse(blocks[0])[:2] if blocks and path.suffix == ".md" else []
         titled = len(first) == 2 and first[0].tag in ("h1", "h2")
-        base = re.sub(r"[^\w]+", "-", first[1].content.lower()).strip("-_") if titled else ""
+        base = re.sub(r"[^\w]+", "-", HEADING_ID.sub("", first[1].content).lower()) if titled else ""
+        base = base.strip("-_")
         for chunk in join_blocks(blocks):
             name = base or "text"
             number = 2
@@ -202,7 +204,9 @@ def link_targets(parts):
     targets = {}
     for name, part in parts.items():
         for heading in find_headings(part.text):
-            base = re.sub(r"[^\w\- ]", "", heading.lower()).replace(" ", "-")
+            written = HEADING_ID.search(heading)
+            plain = re.sub(r"[^\w\- ]", "", heading.lower()).replace(" ", "-")
+            base = written[1] if written else plain
             slug, number = base, 1
             while slug in targets:
                 slug = f"{base}-{number}"
