@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1030 545" width="1030" height="545" font-family="Battambang, 'Khmer OS Battambang', 'Noto Sans Khmer', sans-serif">
+<title>អត្រាអតិផរណារយៈពេលវែង</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 1L10 5L0 9z" fill="#333"/></marker><marker id="r" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 1L10 5L0 9z" fill="#a3352b"/></marker></defs>
+<rect width="1030" height="545" fill="#fff"/>
+<text x="348.7" y="46.0" font-size="26" fill="#c4551a" xml:space="preserve">អត្រាអតិផរណារយៈពេលវែង</text>
+<text x="606.0" y="46.0" font-size="26" fill="#c4551a" xml:space="preserve"> (</text>
+<text x="623.3" y="46.0" font-size="26" fill="#c4551a" xml:space="preserve">ភាគរយ</text>
+<text x="693.0" y="46.0" font-size="26" fill="#c4551a" xml:space="preserve">)</text>
+<rect x="47" y="66" width="958" height="427" rx="0" fill="#e6e6e6" stroke="#999"/>
+<text x="24.3" y="499.0" font-size="17" fill="#666" xml:space="preserve">0</text>
+<polyline points="47,421.8333333333333 1005,421.8333333333333" fill="none" stroke="#c8c8c8" stroke-width="1.2"/>
+<text x="17.3" y="427.8" font-size="17" fill="#666" xml:space="preserve">10</text>
+<polyline points="47,350.66666666666663 1005,350.66666666666663" fill="none" stroke="#c8c8c8" stroke-width="1.2"/>
+<text x="14.9" y="356.7" font-size="17" fill="#666" xml:space="preserve">20</text>
+<polyline points="47,279.5 1005,279.5" fill="none" stroke="#c8c8c8" stroke-width="1.2"/>
+<text x="15.1" y="285.5" font-size="17" fill="#666" xml:space="preserve">30</text>
+<polyline points="47,208.33333333333331 1005,208.33333333333331" fill="none" stroke="#c8c8c8" stroke-width="1.2"/>
+<text x="14.5" y="214.3" font-size="17" fill="#666" xml:space="preserve">40</text>
+<polyline points="47,137.16666666666669 1005,137.16666666666669" fill="none" stroke="#c8c8c8" stroke-width="1.2"/>
+<text x="15.3" y="143.2" font-size="17" fill="#666" xml:space="preserve">50</text>
+<text x="14.8" y="72.0" font-size="17" fill="#666" xml:space="preserve">60</text>
+<polyline points="99.0,66 99.0,502" fill="none" stroke="#c8c8c8" stroke-width="1.2"/>
+<text x="94.3" y="526.0" font-size="17" fill="#666" xml:space="preserve">6</text>
+<polyline points="156.2,66 156.2,502" fill="none" stroke="#c8c8c8" stroke-width="1.2"/>
+<text x="148.0" y="526.0" font-size="17" fill="#666" xml:space="preserve">12</text>
+<polyline points="213.4,66 213.4,502" fill="none" stroke="#c8c8c8" stroke-width="1.2"/>
+<text x="205.2" y="526.0" font-size="17" fill="#666" xml:space="preserve">18</text>
+<polyline points="270.6,66 270.6,502" fill="none" stroke="#c8c8c8" stroke-width="1.2"/>
+<text x="261.0" y="526.0" font-size="17" fill="#666" xml:space="preserve">24</text>
+<polyline points="327.8,66 327.8,502" fill="none" stroke="#c8c8c8" stroke-width="1.2"/>
+<text x="318.4" y="526.0" font-size="17" fill="#666" xml:space="preserve">30</text>
+<polyline points="385.0,66 385.0,502" fill="none" stroke="#c8c8c8" stroke-width="1.2"/>
+<text x="375.7" y="526.0" font-size="17" fill="#666" xml:space="preserve">36</text>
+<polyline points="442.2,66 442.2,502" fill="none" stroke="#c8c8c8" stroke-width="1.2"/>
+<text x="432.6" y="526.0" font-size="17" fill="#666" xml:space="preserve">42</text>
+<polyline points="499.4,66 499.4,502" fill="none" stroke="#c8c8c8" stroke-width="1.2"/>
+<text x="489.8" y="526.0" font-size="17" fill="#666" xml:space="preserve">48</text>
+<polyline points="556.6,66 556.6,502" fill="none" stroke="#c8c8c8" stroke-width="1.2"/>
+<text x="547.2" y="526.0" font-size="17" fill="#666" xml:space="preserve">54</text>
+<polyline points="613.8,66 613.8,502" fill="none" stroke="#c8c8c8" stroke-width="1.2"/>
+<text x="604.2" y="526.0" font-size="17" fill="#666" xml:space="preserve">60</text>
+<polyline points="671.0,66 671.0,502" fill="none" stroke="#c8c8c8" stroke-width="1.2"/>
+<text x="661.5" y="526.0" font-size="17" fill="#666" xml:space="preserve">66</text>
+<polyline points="728.2,66 728.2,502" fill="none" stroke="#c8c8c8" stroke-width="1.2"/>
+<text x="718.8" y="526.0" font-size="17" fill="#666" xml:space="preserve">72</text>
+<polyline points="785.4,66 785.4,502" fill="none" stroke="#c8c8c8" stroke-width="1.2"/>
+<text x="776.0" y="526.0" font-size="17" fill="#666" xml:space="preserve">78</text>
+<polyline points="842.6,66 842.6,502" fill="none" stroke="#c8c8c8" stroke-width="1.2"/>
+<text x="833.0" y="526.0" font-size="17" fill="#666" xml:space="preserve">84</text>
+<polyline points="899.8,66 899.8,502" fill="none" stroke="#c8c8c8" stroke-width="1.2"/>
+<text x="890.2" y="526.0" font-size="17" fill="#666" xml:space="preserve">90</text>
+<polyline points="957.0,66 957.0,502" fill="none" stroke="#c8c8c8" stroke-width="1.2"/>
+<text x="947.5" y="526.0" font-size="17" fill="#666" xml:space="preserve">96</text>
+<polyline points="48,66 47.5,80 47.5,88 47.5,96 47.5,104 47.5,112 48.0,120 48.0,128 48.5,136 48.5,144 49.0,152 49.5,160 49.5,168 50.5,176 50.5,184 51.5,192 51.5,200 52.5,208 52.5,216 53.5,224 54.5,232 55.5,240 56.0,248 57.0,256 58.0,264 59.5,272 60.5,280 61.5,288 63.5,296 64.5,304 66.5,312 68.5,320 70.5,328 72.5,336 74.5,344 77.5,352 80.5,360 83.5,368 87.0,376 91.0,384 96.0,392 104,404.0 114,414.5 124,423.0 134,430.0 144,435.0 154,439.5 164,443.5 174,446.5 184,449.5 194,451.5 204,453.5 214,455.5 224,457.0 234,458.5 244,459.5 254,461.0 264,462.5 274,463.5 284,464.5 294,465.5 304,466.0 314,466.5 324,467.5 334,468.5 344,469.0 354,469.5 364,470.5 374,470.5 384,471.5 394,472.0 404,472.5 414,473.0 424,473.5 434,473.5 444,474.5 454,474.5 464,475.5 474,475.5 484,475.5 494,476.5 504,476.5 514,476.5 524,477.5 534,477.5 544,477.5 554,477.5 564,478.5 574,478.5 584,478.5 594,478.5 604,479.0 614,479.5 624,479.5 634,479.5 644,479.5 654,480.0 664,480.5 674,480.5 684,480.5 694,480.5 704,480.5 714,480.5 724,481.0 734,481.5 744,481.5 754,481.5 764,481.5 774,481.5 784,481.5 794,481.5 804,481.5 814,481.5 824,481.5 834,482.0 844,482.0 854,482.5 864,482.5 874,482.5 884,482.5 894,482.5 904,482.5 914,482.5 924,482.5 934,482.5 944,482.5 954,482.5 964,482.5 974,482.5 984,482.5 994,482.5 1003,482.5" fill="none" stroke="#e8701f" stroke-width="5"/>
+</svg>

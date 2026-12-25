@@ -156,3 +156,86 @@ One Khmer term per concept, used in every document. Rows marked `(new)` were add
 | enumeration / sampling | ការរាប់អស់ / ការជ្រើសគំរូ (new) |
 | GPU | អង្គដំណើរការក្រាហ្វិក (GPU) (new) |
 | UTXO | ធាតុចេញដែលមិនទាន់ចំណាយ (UTXO) (new) |
+| whitepaper | ឯកសារ |
+| blockchain | ខ្សែសង្វាក់ប្លុក (new) |
+| decentralized / centralization | វិមជ្ឈការ / មជ្ឈការ (new) |
+| cryptocurrency / digital asset | រូបិយវត្ថុគ្រីបតូ / ទ្រព្យសកម្មឌីជីថល (new) |
+| smart contract / contract | កិច្ចសន្យាឆ្លាតវៃ / កិច្ចសន្យា (new) |
+| smart property | ទ្រព្យឆ្លាតវៃ (new) |
+| decentralized application | កម្មវិធីវិមជ្ឈការ (new) |
+| decentralized autonomous organization (DAO) | អង្គការស្វយ័តវិមជ្ឈការ (DAO) (new) |
+| decentralized autonomous corporation (DAC) | សាជីវកម្មស្វយ័តវិមជ្ឈការ (DAC) (new) |
+| decentralized exchange | ការដោះដូរបែបវិមជ្ឈការ (new) |
+| Turing-complete / Turing-incomplete | ពេញលេញតាម Turing / មិនពេញលេញតាម Turing (new) |
+| state / state transition function | ស្ថានភាព / អនុគមន៍ប្តូរស្ថានភាព (new) |
+| ledger | បញ្ជីកត់ត្រា (new) |
+| proof-of-stake | ភស្តុតាងនៃការដាក់ភាគ (new) |
+| sybil attack / 51% attack | ការវាយប្រហារ Sybil / ការវាយប្រហារ ៥១% (new) |
+| mining / mining pool | ការជីករ៉ែ / ក្រុមជីករ៉ែ (new) |
+| hashpower | កម្លាំងហាស (new) |
+| target (mining) | គោលដៅ (new) |
+| fork | ការបំបែក (new) |
+| genesis block / genesis state | ប្លុកដើមកំណើត / ស្ថានភាពដើមកំណើត (new) |
+| full node / light node | ថ្នាំងពេញ / ថ្នាំងស្រាល (new) |
+| simplified payment verification (SPV) | ការផ្ទៀងផ្ទាត់ការទូទាត់សាមញ្ញ (SPV) (new) |
+| colored coins / metacoin | កាក់ពណ៌ / មេតាកាក់ (new) |
+| meta-protocol | មេតាពិធីការ (new) |
+| script / scripting | ស្គ្រីប / ការសរសេរស្គ្រីប (new) |
+| loop / infinite loop | រង្វិលជុំ / រង្វិលជុំឥតកំណត់ (new) |
+| value-blindness / blockchain-blindness | ភាពមើលមិនឃើញតម្លៃ / ភាពមើលមិនឃើញខ្សែសង្វាក់ប្លុក (new) |
+| oracle (supplies outside data to a contract) | អ្នកផ្តល់ទិន្នន័យ (new) |
+| data feed | ប្រភពទិន្នន័យ (new) |
+| hedging contract | កិច្ចសន្យាការពារហានិភ័យ (new) |
+| contract for difference | កិច្ចសន្យាលើផលសង (new) |
+| financial derivative | ឧបករណ៍ហិរញ្ញវត្ថុនិស្សន្ទ (new) |
+| account / externally owned account / contract account | គណនី / គណនីមានម្ចាស់ខាងក្រៅ / គណនីកិច្ចសន្យា (new) |
+| message | សារ (new) |
+| gas / gas limit | ហ្គាស / ដែនកំណត់ហ្គាស (new) |
+| virtual machine / bytecode | ម៉ាស៊ីននិម្មិត / កូដបៃ (new) |
+| memory / storage (of a contract) | អង្គចងចាំ / ឃ្លាំងផ្ទុក (new) |
+| index | លិបិក្រម (new) |
+| revert | ត្រឡប់មកដើមវិញ (new) |
+| block reward | រង្វាន់ប្លុក (new) |
+| stale block / uncle / nephew | ប្លុកហួសសម័យ / ប្លុកពូ / ប្លុកក្មួយ (new) |
+| Patricia tree | មែកធាង Patricia (new) |
+| token / token system | ថូខឹន / ប្រព័ន្ធថូខឹន (new) |
+| sub-currency | រូបិយវត្ថុរង (new) |
+| reputation system | ប្រព័ន្ធកេរ្តិ៍ឈ្មោះ (new) |
+| prediction market | ទីផ្សារព្យាករណ៍ (new) |
+| scalability | លទ្ធភាពពង្រីក (new) |
+| halting problem | បញ្ហាការឈប់ (new) |
+| issuer / issuance | អ្នកបោះផ្សាយ / ការបោះផ្សាយ (new) |
+| supply growth rate | អត្រាកំណើនបរិមាណផ្គត់ផ្គង់ (new) |
+| endowment pool | មូលនិធិទុនទ្រទ្រង់ (new) |
+| challenge-response protocol | ពិធីការប្រឈម-ឆ្លើយតប (new) |
+| decentralized consensus / distributed consensus | ការឯកភាពគ្នាបែបវិមជ្ឈការ / ការឯកភាពគ្នាបែបចែកចាយ (new) |
+| consensus algorithm | ក្បួនដោះស្រាយឯកភាពគ្នា (new) |
+| public key cryptography | គ្រីបតូក្រាហ្វីសោសាធារណៈ (new) |
+| trusted computing | ការគណនាដែលត្រូវទុកចិត្ត (new) |
+| denomination | តម្លៃកំណត់ (new) |
+| pseudo-random function | អនុគមន៍ចៃដន្យក្លែងក្លាយ (new) |
+| binary tree / leaf node / root node | មែកធាងទ្វេភាគ / ថ្នាំងស្លឹក / ថ្នាំងឫស (new) |
+| non-fungible asset | ទ្រព្យសកម្មដែលមិនអាចជំនួសគ្នាបាន (new) |
+| domain name | ឈ្មោះដែន (new) |
+| light client / client | កម្មវិធីភ្ញៀវស្រាល / កម្មវិធីភ្ញៀវ (new) |
+| options contract | កិច្ចសន្យាជម្រើស (new) |
+| withdrawal limit | ដែនកំណត់ការដកប្រាក់ (new) |
+| bandwidth | កម្រិតបញ្ជូនទិន្នន័យ (new) |
+| recursion | ការហៅខ្លួនឯង (new) |
+| program counter / call stack | អ្នករាប់កម្មវិធី / ជង់ហៅ (new) |
+| pointer | ទ្រនិច (new) |
+| issuer-backed asset | ទ្រព្យសកម្មដែលធានាដោយអ្នកបោះផ្សាយ (new) |
+| speculator | អ្នកស្មានទុក (new) |
+| web-of-trust | បណ្តាញទំនុកចិត្ត (new) |
+| micropayment channel / microtransaction | បណ្តាញទូទាត់ខ្នាតតូច / ប្រតិបត្តិការខ្នាតតូច (new) |
+| secret sharing | ការចែករំលែកអាថ៌កំបាំង (new) |
+| decentralized governance | អភិបាលកិច្ចវិមជ្ឈការ (new) |
+| cloud computing | ការគណនាលើពពក (new) |
+| onchain | លើខ្សែសង្វាក់ (new) |
+| tragedy of the commons | សោកនាដកម្មនៃទ្រព្យរួម (new) |
+| utility function | អនុគមន៍ប្រយោជន៍ (new) |
+| logic bomb | គ្រាប់បែកតក្កវិជ្ជា (new) |
+| median | មេដ្យាន (new) |
+| currency sale | ការលក់រូបិយវត្ថុ (new) |
+| social contract | កិច្ចសន្យាសង្គម (new) |
+| proof of invalidity | ភស្តុតាងនៃភាពមិនត្រឹមត្រូវ (new) |

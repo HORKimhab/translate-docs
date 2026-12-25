@@ -29,6 +29,11 @@ def test_repeated_headings_get_distinct_parts(doc):
     assert states(run("plan", doc, "km")) == [("open", "notes"), ("open", "notes-2")]
 
 
+def test_written_heading_id_is_left_out_of_the_part_name(doc):
+    (doc / "source.md").write_text("## Clean water {#water}\n\na\n")
+    assert states(run("plan", doc, "km")) == [("open", "clean-water")]
+
+
 def test_long_text_without_headings_is_split(doc):
     (doc / "source.md").unlink()
     (doc / "source.txt").write_text("\n\n".join(["word " * 400] * 10))

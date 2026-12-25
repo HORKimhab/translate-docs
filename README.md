@@ -2,7 +2,7 @@
 
 Free Khmer translations of public documents, made with [Claude Code](https://claude.com/claude-code) and checked by people.
 
-> **Status:** early version. The Bitcoin paper and the PQB paper are drafts that no fluent reader has checked yet. Follow [issue #2](https://github.com/HORKimhab/translate-docs/issues/2) and [issue #9](https://github.com/HORKimhab/translate-docs/issues/9) for progress.
+> **Status:** early version. The Bitcoin paper, the PQB paper, and the Ethereum whitepaper are drafts that no fluent reader has checked yet. Follow [issue #2](https://github.com/HORKimhab/translate-docs/issues/2), [issue #9](https://github.com/HORKimhab/translate-docs/issues/9), and [issue #14](https://github.com/HORKimhab/translate-docs/issues/14) for progress.
 
 ## Usage
 

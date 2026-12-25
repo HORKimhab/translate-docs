@@ -1,0 +1,86 @@
+title: 'Ethereum Whitepaper: A Next-Generation Smart Contract and Decentralized Application
+  Platform'
+url: https://ethereum.org/whitepaper/
+publisher: Vitalik Buterin (ethereum.org)
+license: MIT, Copyright (c) 2019-2026 ethereum.org contributors; also CC BY 4.0 under
+  the ethereum.org terms of use
+version: ethereum/ethereum-org-website commit 26880cd95bd4878d64705b57793fb338d5cab5fb
+accessed: 2026-12-25
+translations:
+  km:
+    status: draft
+    translated: 2026-12-25
+    finished: 23
+    total: 23
+    parts:
+      text:
+        source: a9e23a24de0cd68b
+        text: a17595b3d906cc01
+      a-next-generation-smart-contract-and-decentralized-application-platform:
+        source: 1b9645eb5d3ddf28
+        text: b82b0a29afa4b4b0
+      introduction-to-bitcoin-and-existing-concepts:
+        source: 0b485936ee1834ef
+        text: 9d1cc4114d5d66f8
+      introduction-to-bitcoin-and-existing-concepts-2:
+        source: ad46ee2fa6b76ae6
+        text: 27d138347ff70979
+      introduction-to-bitcoin-and-existing-concepts-3:
+        source: 2f155dad49e2f03e
+        text: 83423553b9a52e26
+      introduction-to-bitcoin-and-existing-concepts-4:
+        source: e7df67de2b488174
+        text: 51226014014ea31f
+      ethereum:
+        source: 4b674b1eecc86b99
+        text: ee8e6770464259da
+      ethereum-2:
+        source: 9b85edcc91edcd2d
+        text: d9dd7332482c73d3
+      ethereum-3:
+        source: 8beabece1ca57b7e
+        text: ae87e2fbdbfbcaf4
+      ethereum-4:
+        source: b2213dc050db10a9
+        text: 4048bd4c4a14425f
+      ethereum-5:
+        source: c7c9dc7041d491c8
+        text: adda85b2d140fd79
+      applications:
+        source: 639904abe7c18603
+        text: f56956e59ff1b676
+      applications-2:
+        source: 94fe11c642c53bba
+        text: 4bff07a32938da40
+      applications-3:
+        source: 7ac0bb880d546e22
+        text: 3ab099dbf3ae047c
+      miscellanea-and-concerns:
+        source: 2e4e8491f85427cc
+        text: f6a95c514cac4c6f
+      miscellanea-and-concerns-2:
+        source: 2d1883f4907d2a3c
+        text: bdfc626592f90cf0
+      miscellanea-and-concerns-3:
+        source: 5c2783e173b5c6ce
+        text: 2dfb48439b68cab2
+      miscellanea-and-concerns-4:
+        source: 6fdb4f34ff52a2da
+        text: abf9f713f494d43b
+      miscellanea-and-concerns-5:
+        source: 82d56af33bf88aa9
+        text: 6b6d0b6fc229507a
+      miscellanea-and-concerns-6:
+        source: 40802275d0f2d087
+        text: a3e8e5e5816b5b53
+      miscellanea-and-concerns-7:
+        source: 221761610e99560b
+        text: aeafc31d09a9f66d
+      conclusion:
+        source: 653037bef4190ee2
+        text: 091696c0fcad6867
+      notes-and-further-reading:
+        source: 393ca59fb4a2cad1
+        text: 889f3320dc7e731f
+    note: 7d046059451b20ac
+    reference: 2e0bd15a2e483f1c
