@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 210" width="720" height="210" font-family="Battambang, 'Khmer OS Battambang', 'Noto Sans Khmer', sans-serif">
+<title>បណ្តាញជាប់គាំង</title>
+<rect width="720" height="210" fill="#fff"/>
+<rect x="28" y="30" width="568" height="95" rx="0" fill="none" stroke="#e00" stroke-width="2"/>
+<rect x="92" y="42" width="572" height="71" rx="0" fill="none" stroke="#00e" stroke-width="2"/>
+<text x="16" y="24" font-size="17" fill="#e00" text-anchor="middle" font-style="italic">X</text>
+<text x="684" y="36" font-size="17" fill="#00e" text-anchor="middle" font-style="italic">Y</text>
+<polyline points="60.0,104.0 60.0,138.0" fill="none" stroke="#222" stroke-width="1.1"/>
+<path d="M60.0 138.0L62.9 131.6L57.1 131.6z" fill="#222"/>
+<circle cx="60" cy="78" r="26" fill="#fff" stroke="#222"/>
+<text x="60" y="83" font-size="14" fill="#111" text-anchor="middle">1</text>
+<path d="M60 138L90 168L60 198L30 168z" fill="#ffcaca" stroke="#222"/>
+<text x="60" y="173" font-size="15" fill="#111" text-anchor="middle" font-style="italic">L</text>
+<polyline points="125.0,104.0 125.0,138.0" fill="none" stroke="#222" stroke-width="1.1"/>
+<path d="M125.0 138.0L127.9 131.6L122.1 131.6z" fill="#222"/>
+<circle cx="125" cy="78" r="26" fill="#fff" stroke="#222"/>
+<text x="125" y="83" font-size="14" fill="#111" text-anchor="middle">2</text>
+<path d="M125 138L155 168L125 198L95 168z" fill="#ffcaca" stroke="#222"/>
+<text x="125" y="173" font-size="15" fill="#111" text-anchor="middle" font-style="italic">L</text>
+<polyline points="190.0,104.0 190.0,138.0" fill="none" stroke="#222" stroke-width="1.1"/>
+<path d="M190.0 138.0L192.9 131.6L187.1 131.6z" fill="#222"/>
+<circle cx="190" cy="78" r="26" fill="#fff" stroke="#222"/>
+<text x="190" y="83" font-size="14" fill="#111" text-anchor="middle">3</text>
+<path d="M190 138L220 168L190 198L160 168z" fill="#ffcaca" stroke="#222"/>
+<text x="190" y="173" font-size="15" fill="#111" text-anchor="middle" font-style="italic">L</text>
+<text x="250" y="82" font-size="18" fill="#111" text-anchor="middle">...</text>
+<text x="250" y="170" font-size="18" fill="#111" text-anchor="middle">...</text>
+<polyline points="310.0,104.0 310.0,138.0" fill="none" stroke="#222" stroke-width="1.1"/>
+<path d="M310.0 138.0L312.9 131.6L307.1 131.6z" fill="#222"/>
+<circle cx="310" cy="78" r="26" fill="#fff" stroke="#222"/>
+<text x="310" y="83" font-size="14" fill="#111" text-anchor="middle">51</text>
+<path d="M310 138L340 168L310 198L280 168z" fill="#ffcaca" stroke="#222"/>
+<text x="310" y="173" font-size="15" fill="#111" text-anchor="middle" font-style="italic">L</text>
+<polyline points="375.0,104.0 375.0,138.0" fill="none" stroke="#222" stroke-width="1.1"/>
+<path d="M375.0 138.0L377.9 131.6L372.1 131.6z" fill="#222"/>
+<circle cx="375" cy="78" r="26" fill="#fff" stroke="#222"/>
+<text x="375" y="83" font-size="14" fill="#111" text-anchor="middle">52</text>
+<path d="M375 138L405 168L375 198L345 168z" fill="#cacaff" stroke="#222"/>
+<text x="375" y="173" font-size="15" fill="#111" text-anchor="middle" font-style="italic">L&#x27;</text>
+<text x="435" y="82" font-size="18" fill="#111" text-anchor="middle">...</text>
+<text x="435" y="170" font-size="18" fill="#111" text-anchor="middle">...</text>
+<polyline points="495.0,104.0 495.0,138.0" fill="none" stroke="#222" stroke-width="1.1"/>
+<path d="M495.0 138.0L497.9 131.6L492.1 131.6z" fill="#222"/>
+<circle cx="495" cy="78" r="26" fill="#fff" stroke="#222"/>
+<text x="495" y="83" font-size="14" fill="#111" text-anchor="middle">100</text>
+<path d="M495 138L525 168L495 198L465 168z" fill="#cacaff" stroke="#222"/>
+<text x="495" y="173" font-size="15" fill="#111" text-anchor="middle" font-style="italic">L&#x27;</text>
+<polyline points="560.0,104.0 560.0,138.0" fill="none" stroke="#222" stroke-width="1.1"/>
+<path d="M560.0 138.0L562.9 131.6L557.1 131.6z" fill="#222"/>
+<circle cx="560" cy="78" r="26" fill="#fff" stroke="#222"/>
+<text x="560" y="83" font-size="14" fill="#111" text-anchor="middle">101</text>
+<path d="M560 138L590 168L560 198L530 168z" fill="#cacaff" stroke="#222"/>
+<text x="560" y="173" font-size="15" fill="#111" text-anchor="middle" font-style="italic">L&#x27;</text>
+<polyline points="630.0,104.0 630.0,138.0" fill="none" stroke="#222" stroke-width="1.1"/>
+<path d="M630.0 138.0L632.9 131.6L627.1 131.6z" fill="#222"/>
+<circle cx="630" cy="78" r="26" fill="#fff" stroke="#222"/>
+<text x="630" y="83" font-size="14" fill="#111" text-anchor="middle">102</text>
+<path d="M630 138L660 168L630 198L600 168z" fill="#cacaff" stroke="#222"/>
+<text x="630" y="173" font-size="15" fill="#111" text-anchor="middle" font-style="italic">L&#x27;</text>
+</svg>

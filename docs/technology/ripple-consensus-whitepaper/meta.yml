@@ -1,0 +1,39 @@
+title: The Ripple Protocol Consensus Algorithm
+url: https://ripple.com/files/ripple_consensus_whitepaper.pdf
+publisher: David Schwartz, Noah Youngs, Arthur Britto (Ripple Labs Inc)
+license: None stated in the paper (no permission to share this translation yet)
+version: 2014; copy dated 20 February 2019, with a notice that it is out of date
+accessed: 2026-12-25
+translations:
+  km:
+    status: draft
+    translated: 2026-12-25
+    finished: 8
+    total: 8
+    parts:
+      p1:
+        source: 4fea095dfe2ace14
+        text: f0e6eb27e5a94cf6
+      p2:
+        source: ed9adf8a9170ff55
+        text: bd0388650234b000
+      p3:
+        source: 7c7859af03fb6436
+        text: bd02157685190f0a
+      p4:
+        source: 33eb93cafc7b88e6
+        text: 45b2e9b11999de2f
+      p5:
+        source: 11fcf5c3917e8a3d
+        text: fbc19247b7009106
+      p6:
+        source: 7839b98f6dc39a02
+        text: 872ec71721522e75
+      p7:
+        source: 3f29367dcb7deada
+        text: d038eb9d1510cf9a
+      p8:
+        source: cbd7a11b9deea964
+        text: 271c158117d0bd73
+    note: d44dbbabf1315f48
+    reference: 92ce69cfb47d9091

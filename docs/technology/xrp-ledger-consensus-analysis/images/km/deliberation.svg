@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 350" width="700" height="350" font-family="Battambang, 'Khmer OS Battambang', 'Noto Sans Khmer', sans-serif">
+<title>លំហូរការពិភាក្សាសម្រេច</title>
+<rect width="700" height="350" fill="#fff"/>
+<polyline points="150.0,80.0 150.0,186.0" fill="none" stroke="#222" stroke-width="1.1"/>
+<path d="M150.0 186.0L152.9 179.6L147.1 179.6z" fill="#222"/>
+<polyline points="140.0,110.0 140.0,186.0" fill="none" stroke="#222" stroke-width="1.1"/>
+<path d="M140.0 186.0L142.9 179.6L137.1 179.6z" fill="#222"/>
+<polyline points="310.0,90.0 310.0,186.0" fill="none" stroke="#222" stroke-width="1.1"/>
+<path d="M310.0 186.0L312.9 179.6L307.1 179.6z" fill="#222"/>
+<polyline points="320.0,120.0 320.0,186.0" fill="none" stroke="#222" stroke-width="1.1"/>
+<path d="M320.0 186.0L322.9 179.6L317.1 179.6z" fill="#222"/>
+<polyline points="470.0,118.0 470.0,186.0" fill="none" stroke="#222" stroke-width="1.1"/>
+<path d="M470.0 186.0L472.9 179.6L467.1 179.6z" fill="#222"/>
+<path d="M152 12L190 50L152 88L114 50z" fill="#cacaff" stroke="#222"/>
+<text x="152" y="54" font-size="15" fill="#111" text-anchor="middle" font-style="italic">P<tspan font-size="10.2" dy="4">0,k</tspan></text>
+<path d="M136 70L174 108L136 146L98 108z" fill="#caffca" stroke="#222"/>
+<text x="136" y="112" font-size="15" fill="#111" text-anchor="middle" font-style="italic">P<tspan font-size="10.2" dy="4">0,j</tspan></text>
+<path d="M302 24L340 62L302 100L264 62z" fill="#cacaff" stroke="#222"/>
+<text x="302" y="66" font-size="15" fill="#111" text-anchor="middle" font-style="italic">P<tspan font-size="10.2" dy="4">1,k</tspan></text>
+<path d="M318 84L356 122L318 160L280 122z" fill="#caffca" stroke="#222"/>
+<text x="318" y="126" font-size="15" fill="#111" text-anchor="middle" font-style="italic">P<tspan font-size="10.2" dy="4">1,j</tspan></text>
+<path d="M470 72L508 110L470 148L432 110z" fill="#caffca" stroke="#222"/>
+<text x="470" y="114" font-size="15" fill="#111" text-anchor="middle" font-style="italic">P<tspan font-size="10.2" dy="4">2,j</tspan></text>
+<polyline points="105.0,188.0 205.0,188.0" fill="none" stroke="#222" stroke-width="1.1"/>
+<path d="M205.0 188.0L198.6 185.1L198.6 190.9z" fill="#222"/>
+<polyline points="285.0,188.0 365.0,188.0" fill="none" stroke="#222" stroke-width="1.1"/>
+<path d="M365.0 188.0L358.6 185.1L358.6 190.9z" fill="#222"/>
+<polyline points="445.0,188.0 525.0,188.0" fill="none" stroke="#222" stroke-width="1.1"/>
+<path d="M525.0 188.0L518.6 185.1L518.6 190.9z" fill="#222"/>
+<polyline points="565.0,200.0 565.0,258.0" fill="none" stroke="#222" stroke-width="1.1"/>
+<path d="M565.0 258.0L567.9 251.6L562.1 251.6z" fill="#222"/>
+<polyline points="605.0,272.0 624.0,272.0" fill="none" stroke="#222" stroke-width="1.1"/>
+<path d="M624.0 272.0L617.6 269.1L617.6 274.9z" fill="#222"/>
+<polyline points="565.0,286.0 565.0,335.0 10.0,335.0 10.0,188.0 31.0,188.0" fill="none" stroke="#222" stroke-width="1.1"/>
+<path d="M31.0 188.0L24.6 185.1L24.6 190.9z" fill="#222"/>
+<polyline points="68.0,225.0 68.0,236.0" fill="none" stroke="#222" stroke-width="1.1"/>
+<path d="M68.0 236.0L70.9 229.6L65.1 229.6z" fill="#222"/>
+<polyline points="245.0,200.0 245.0,236.0" fill="none" stroke="#222" stroke-width="1.1"/>
+<path d="M245.0 236.0L247.9 229.6L242.1 229.6z" fill="#222"/>
+<polyline points="405.0,200.0 405.0,236.0" fill="none" stroke="#222" stroke-width="1.1"/>
+<path d="M405.0 236.0L407.9 229.6L402.1 229.6z" fill="#222"/>
+<circle cx="68" cy="188" r="37" fill="#fff" stroke="#222"/>
+<text x="68" y="193" font-size="13" fill="#111" text-anchor="middle">START</text>
+<rect x="205" y="175" width="80" height="26" rx="0" fill="#f3f3f3" stroke="#222" stroke-width="1"/>
+<text x="245" y="193" font-size="13" fill="#111" text-anchor="middle">UPDATE</text>
+<rect x="365" y="175" width="80" height="26" rx="0" fill="#f3f3f3" stroke="#222" stroke-width="1"/>
+<text x="405" y="193" font-size="13" fill="#111" text-anchor="middle">UPDATE</text>
+<rect x="525" y="175" width="80" height="26" rx="0" fill="#f3f3f3" stroke="#222" stroke-width="1"/>
+<text x="565" y="193" font-size="13" fill="#111" text-anchor="middle">UPDATE</text>
+<rect x="525" y="259" width="80" height="26" rx="0" fill="#f3f3f3" stroke="#222" stroke-width="1"/>
+<text x="565" y="277" font-size="13" fill="#111" text-anchor="middle">APPLY</text>
+<path d="M68 236L106 274L68 312L30 274z" fill="#ffcaca" stroke="#222"/>
+<text x="68" y="278" font-size="15" fill="#111" text-anchor="middle" font-style="italic">P<tspan font-size="10.2" dy="4">0,i</tspan></text>
+<path d="M245 236L283 274L245 312L207 274z" fill="#ffcaca" stroke="#222"/>
+<text x="245" y="278" font-size="15" fill="#111" text-anchor="middle" font-style="italic">P<tspan font-size="10.2" dy="4">1,i</tspan></text>
+<path d="M405 236L443 274L405 312L367 274z" fill="#ffcaca" stroke="#222"/>
+<text x="405" y="278" font-size="15" fill="#111" text-anchor="middle" font-style="italic">P<tspan font-size="10.2" dy="4">2,i</tspan></text>
+<path d="M661 236L697 272L661 308L625 272z" fill="#ffcaca" stroke="#222"/>
+<text x="661" y="276" font-size="15" fill="#111" text-anchor="middle" font-style="italic">V<tspan font-size="10.2" dy="4">i</tspan></text>
+</svg>
