@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 320" width="380" height="320" font-family="Battambang, 'Khmer OS Battambang', 'Noto Sans Khmer', sans-serif">
+<title>ក្រុមតភ្ជាប់ពេញលេញ UNL</title>
+<rect width="380" height="320" fill="#fff"/>
+<line x1="87" y1="26" x2="28" y2="48" stroke="#2f6aad"/>
+<line x1="147" y1="48" x2="28" y2="48" stroke="#2f6aad"/>
+<line x1="147" y1="48" x2="87" y2="26" stroke="#2f6aad"/>
+<line x1="147" y1="114" x2="28" y2="48" stroke="#2f6aad"/>
+<line x1="147" y1="114" x2="87" y2="26" stroke="#2f6aad"/>
+<line x1="147" y1="114" x2="147" y2="48" stroke="#2f6aad"/>
+<line x1="87" y1="136" x2="28" y2="48" stroke="#2f6aad"/>
+<line x1="87" y1="136" x2="87" y2="26" stroke="#2f6aad"/>
+<line x1="87" y1="136" x2="147" y2="48" stroke="#2f6aad"/>
+<line x1="87" y1="136" x2="147" y2="114" stroke="#2f6aad"/>
+<line x1="28" y1="114" x2="28" y2="48" stroke="#2f6aad"/>
+<line x1="28" y1="114" x2="87" y2="26" stroke="#2f6aad"/>
+<line x1="28" y1="114" x2="147" y2="48" stroke="#2f6aad"/>
+<line x1="28" y1="114" x2="147" y2="114" stroke="#2f6aad"/>
+<line x1="28" y1="114" x2="87" y2="136" stroke="#2f6aad"/>
+<line x1="292" y1="26" x2="233" y2="48" stroke="#b01c2e"/>
+<line x1="352" y1="114" x2="233" y2="48" stroke="#b01c2e"/>
+<line x1="352" y1="114" x2="292" y2="26" stroke="#b01c2e"/>
+<line x1="292" y1="136" x2="233" y2="48" stroke="#b01c2e"/>
+<line x1="292" y1="136" x2="292" y2="26" stroke="#b01c2e"/>
+<line x1="292" y1="136" x2="352" y2="114" stroke="#b01c2e"/>
+<line x1="233" y1="114" x2="233" y2="48" stroke="#b01c2e"/>
+<line x1="233" y1="114" x2="292" y2="26" stroke="#b01c2e"/>
+<line x1="233" y1="114" x2="352" y2="114" stroke="#b01c2e"/>
+<line x1="233" y1="114" x2="292" y2="136" stroke="#b01c2e"/>
+<line x1="147" y1="48" x2="233" y2="48" stroke="#2f6aad" stroke-width="2.2"/>
+<circle cx="28" cy="48" r="9.5" fill="#2f6aad"/>
+<circle cx="87" cy="26" r="9.5" fill="#2f6aad"/>
+<circle cx="147" cy="48" r="9.5" fill="#2f6aad"/>
+<circle cx="147" cy="114" r="9.5" fill="#2f6aad"/>
+<circle cx="87" cy="136" r="9.5" fill="#2f6aad"/>
+<circle cx="28" cy="114" r="9.5" fill="#2f6aad"/>
+<circle cx="233" cy="48" r="9.5" fill="#b01c2e"/>
+<circle cx="292" cy="26" r="9.5" fill="#b01c2e"/>
+<circle cx="352" cy="114" r="9.5" fill="#b01c2e"/>
+<circle cx="292" cy="136" r="9.5" fill="#b01c2e"/>
+<circle cx="233" cy="114" r="9.5" fill="#b01c2e"/>
+<line x1="87" y1="183" x2="28" y2="205" stroke="#2f6aad"/>
+<line x1="147" y1="205" x2="28" y2="205" stroke="#2f6aad"/>
+<line x1="147" y1="205" x2="87" y2="183" stroke="#2f6aad"/>
+<line x1="147" y1="271" x2="28" y2="205" stroke="#2f6aad"/>
+<line x1="147" y1="271" x2="87" y2="183" stroke="#2f6aad"/>
+<line x1="147" y1="271" x2="147" y2="205" stroke="#2f6aad"/>
+<line x1="87" y1="293" x2="28" y2="205" stroke="#2f6aad"/>
+<line x1="87" y1="293" x2="87" y2="183" stroke="#2f6aad"/>
+<line x1="87" y1="293" x2="147" y2="205" stroke="#2f6aad"/>
+<line x1="87" y1="293" x2="147" y2="271" stroke="#2f6aad"/>
+<line x1="28" y1="271" x2="28" y2="205" stroke="#2f6aad"/>
+<line x1="28" y1="271" x2="87" y2="183" stroke="#2f6aad"/>
+<line x1="28" y1="271" x2="147" y2="205" stroke="#2f6aad"/>
+<line x1="28" y1="271" x2="147" y2="271" stroke="#2f6aad"/>
+<line x1="28" y1="271" x2="87" y2="293" stroke="#2f6aad"/>
+<line x1="292" y1="183" x2="233" y2="205" stroke="#2f6aad"/>
+<line x1="352" y1="271" x2="233" y2="205" stroke="#2f6aad"/>
+<line x1="352" y1="271" x2="292" y2="183" stroke="#2f6aad"/>
+<line x1="292" y1="293" x2="233" y2="205" stroke="#2f6aad"/>
+<line x1="292" y1="293" x2="292" y2="183" stroke="#2f6aad"/>
+<line x1="292" y1="293" x2="352" y2="271" stroke="#2f6aad"/>
+<line x1="233" y1="271" x2="233" y2="205" stroke="#2f6aad"/>
+<line x1="233" y1="271" x2="292" y2="183" stroke="#2f6aad"/>
+<line x1="233" y1="271" x2="352" y2="271" stroke="#2f6aad"/>
+<line x1="233" y1="271" x2="292" y2="293" stroke="#2f6aad"/>
+<line x1="147" y1="205" x2="233" y2="205" stroke="#2f6aad" stroke-width="2.2"/>
+<line x1="147" y1="271" x2="233" y2="271" stroke="#2f6aad" stroke-width="2.2"/>
+<circle cx="28" cy="205" r="9.5" fill="#2f6aad"/>
+<circle cx="87" cy="183" r="9.5" fill="#2f6aad"/>
+<circle cx="147" cy="205" r="9.5" fill="#2f6aad"/>
+<circle cx="147" cy="271" r="9.5" fill="#2f6aad"/>
+<circle cx="87" cy="293" r="9.5" fill="#2f6aad"/>
+<circle cx="28" cy="271" r="9.5" fill="#2f6aad"/>
+<circle cx="233" cy="205" r="9.5" fill="#2f6aad"/>
+<circle cx="292" cy="183" r="9.5" fill="#2f6aad"/>
+<circle cx="352" cy="271" r="9.5" fill="#2f6aad"/>
+<circle cx="292" cy="293" r="9.5" fill="#2f6aad"/>
+<circle cx="233" cy="271" r="9.5" fill="#2f6aad"/>
+</svg>

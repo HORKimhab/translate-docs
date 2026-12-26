@@ -1,0 +1,91 @@
+title: Analysis of the XRP Ledger Consensus Protocol
+url: https://arxiv.org/pdf/1802.07242
+publisher: Brad Chase, Ethan MacBrough (Ripple Research)
+license: arXiv non-exclusive distribution license 1.0 (permission to share this translation
+  is pending)
+version: arXiv:1802.07242v1, 20 February 2018
+accessed: 2026-12-25
+translations:
+  km:
+    status: draft
+    translated: 2026-12-25
+    finished: 25
+    total: 25
+    parts:
+      p1:
+        source: 187b10126e299107
+        text: de0b21139b75b0b2
+      p2:
+        source: dd3c3e68d054a95c
+        text: cd129ad455802dcd
+      p3:
+        source: f776bb1fab197564
+        text: 61cef3ef700ce950
+      p4:
+        source: a5362b0cec8ca506
+        text: c026f9fb5692a4e7
+      p5:
+        source: 1a6763c4023f8592
+        text: b5250d449969ee79
+      p6:
+        source: 50696aaee9d0ec62
+        text: 3885ec690c571652
+      p7:
+        source: 965427762d94e86d
+        text: f5ed3ba23fcc4260
+      p8:
+        source: ce1de77f09f1e734
+        text: beb04c8a4ba2de1c
+      p9:
+        source: 271420cdca62e242
+        text: 8081f46d14fce2e3
+      p10:
+        source: 5d58d3a5b1cbf739
+        text: c8648648c70cdebd
+      p11:
+        source: a1828dbfe517eda2
+        text: c65a83aff7297c37
+      p12:
+        source: 6e442d11bf27436d
+        text: f3bb37cc034cc5ef
+      p13:
+        source: ae085bb59d8b3dee
+        text: abd86e27dcef18f6
+      p14:
+        source: 2d788a18a261a07f
+        text: a6b5720955d23b6c
+      p15:
+        source: ca6120435a6c472e
+        text: 77983fc0642f8b26
+      p16:
+        source: 88b7134119b3478c
+        text: 1408f7657b7bd525
+      p17:
+        source: e3ec3ee58959b0e9
+        text: f7270f9b8be2dedd
+      p18:
+        source: a96bb548b96b0aac
+        text: 94f412cb4f5a8a03
+      p19:
+        source: 41cd98de37dbbf95
+        text: 9fea003b4ab21c1f
+      p20:
+        source: 60f36faece5f57b7
+        text: 33ad3dcf96571b7f
+      p21:
+        source: 3c9ed00b1bfb1f5a
+        text: 74f16f3f94843bd3
+      p22:
+        source: e99d8237d409d277
+        text: 5596d95aecbcb3b4
+      p23:
+        source: 90c8c01671d68ce0
+        text: aeb51adbb29eb378
+      p24:
+        source: 99f2ddc6708f35b9
+        text: f2ff27c08d81f669
+      p25:
+        source: 1d729e71bd87aafd
+        text: 6a4ae2ba771fbf07
+    note: 0e302d3fe0b3e5f3
+    reference: 187653a3dfc82222
