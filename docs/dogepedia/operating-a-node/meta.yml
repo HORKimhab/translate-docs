@@ -13,43 +13,43 @@ translations:
     parts:
       text:
         source: f06a329ab555c2bf
-        text: 3a52aaefa9fb0ba7
+        text: 3be1366e3c9e4bff
       summary:
         source: 96a93f5e5241586e
         text: 6e83dcd8398237d1
       minimum-requirements:
         source: 4ec6617178901084
-        text: cfaf4853c9dd75cd
+        text: 82be2c99b33642c8
       data-directory:
         source: ad288e63a42c809e
         text: f7626fd6f65546a5
       disclaimer-security:
         source: f4825be0eac73e83
-        text: 9f33ad3c4b1ab8fe
+        text: 9d386c4f1dcc22d0
       deploying-a-node:
         source: 70ed1df34db9c6e7
-        text: 984500364ece3879
+        text: c7bfb9f907b76334
       deploying-a-node-2:
         source: 158bd10eef1f4a4b
-        text: 1c75038662d5f965
+        text: 58f6af8f511efa96
       deploying-a-node-3:
         source: a864b5872e0274bd
-        text: e9f69ab75dc43265
+        text: df335ccc313fa863
       upgrading-dogecoin-core:
         source: 1b892851347cb7db
         text: 6f7e9849c7e2dd51
       network-configuration:
         source: 46905bc048ca0fdc
-        text: 7b0904be14cf9ad3
+        text: 7dff90314237a9b8
       advanced-configuration:
         source: e9f9c211f0fbe3bc
         text: caaf9ed64f7661d0
       advanced-configuration-2:
         source: 6167020bd502cb31
-        text: be29e658ccddb3ca
+        text: 8a940f5be16e163d
       advanced-configuration-3:
         source: c8a081e26fd0ebe7
-        text: 5da2fc8a3ccea94c
+        text: 9b63a02978a9d46e
       dogecoin-cli:
         source: 9f340d5dc4cc4087
         text: 0a5ebff8475e7cef

@@ -385,3 +385,9 @@ One Khmer term per concept, used in every document. Rows marked `(new)` were add
 | credentials | ព័ត៌មានសម្គាល់ខ្លួន (new) |
 | renewable energy | ថាមពលកកើតឡើងវិញ (new) |
 | utility (of a currency) | អត្ថប្រយោជន៍ប្រើប្រាស់ (new) |
+| crypto | គ្រីបតូ (new) |
+| master key | សោមេ (new) |
+| mnemonic seed | គ្រាប់ពូជជំនួយការចងចាំ (new) |
+| manifesto | សេចក្តីប្រកាសគោលការណ៍ (new) |
+| firmware | កម្មវិធីបង្កប់ (new) |
+| key derivation | ការបង្កើតសោបន្តពីសោដើម (new) |

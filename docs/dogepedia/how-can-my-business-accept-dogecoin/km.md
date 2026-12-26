@@ -14,11 +14,11 @@
 
 បើអ្នកមានហាងពាណិជ្ជកម្មអេឡិចត្រូនិក (ecommerce) ក្រុមហ៊ុនដូចជា Coinbase Commerce និង BitPay ធ្វើឱ្យការទទួល Dogecoin ងាយស្រួលណាស់ ហើយមានការភ្ជាប់ជាមួយវេទិកាពេញនិយម ដូចជា Shopify, WooCommerce និង OpenCart។ គេក៏អាចបង្កើតដំណោះស្រាយផ្ទាល់ខ្លួន ដែលភ្ជាប់ដោយផ្ទាល់ទៅ[ថ្នាំង Dogecoin Core (Dogecoin Core node)](https://dogecoin.com/dogepedia/how-tos/operating-a-node/) តាមចំណុចប្រទាក់ (interface) JSON-RPC។ បច្ចុប្បន្ន មូលនិធិ Dogecoin (Dogecoin Foundation) កំពុងអភិវឌ្ឍ [Libdogecoin](https://foundation.dogecoin.com/trailmap/libdogecoin/) ដែលជាបណ្ណាល័យកូដ (library) ដែលនឹងជួយសម្រួល និងធ្វើឱ្យមានស្តង់ដារ ក្នុងការអនុវត្តការទូទាត់ជា Dogecoin ក្នុងចំណោមមុខងារផ្សេងទៀត។
 
-ក៏មានដំណោះស្រាយកូដបើកចំហ (open source) ពេញលេញ ដែលអ្នកអភិវឌ្ឍន៍ឯករាជ្យក្នុងសហគមន៍ Dogecoin កំពុងអភិវឌ្ឍដែរ ដូចជា [DogeGarden](https://dogegarden.io/)។
+ក៏មានដំណោះស្រាយកូដបើកចំហ (open source) ពេញលេញ ដែលអ្នកអភិវឌ្ឍន៍ (developer) ឯករាជ្យក្នុងសហគមន៍ Dogecoin កំពុងអភិវឌ្ឍដែរ ដូចជា [DogeGarden](https://dogegarden.io/)។
 
 ***
 
-*Dogecoin និងមូលនិធិ Dogecoin មិនមានទំនាក់ទំនងជាសាខា ឬដៃគូជាមួយក្រុមហ៊ុនដែលបានលើកឡើងក្នុងអត្ថបទនេះទេ។*
+*Dogecoin និងមូលនិធិ Dogecoin មិនមានទំនាក់ទំនងជាមួយក្រុមហ៊ុនដែលបានលើកឡើងក្នុងអត្ថបទនេះទេ។*
 
 <a id="source-reference"></a>
 
