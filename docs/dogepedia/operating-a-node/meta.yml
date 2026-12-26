@@ -1,0 +1,63 @@
+title: Operate a Dogecoin Node
+url: https://dogecoin.com/dogepedia/how-tos/operating-a-node/
+publisher: The Dogecoin Foundation
+license: MIT, Copyright (c) 2021 The Dogecoin Foundation
+version: dogecoinfoundation/dogecoin.com commit fe877a2d6600920a63771537dd1e880b33b43852
+accessed: 2026-12-26
+translations:
+  km:
+    status: draft
+    translated: 2026-12-26
+    finished: 16
+    total: 16
+    parts:
+      text:
+        source: f06a329ab555c2bf
+        text: 3a52aaefa9fb0ba7
+      summary:
+        source: 96a93f5e5241586e
+        text: 6e83dcd8398237d1
+      minimum-requirements:
+        source: 4ec6617178901084
+        text: cfaf4853c9dd75cd
+      data-directory:
+        source: ad288e63a42c809e
+        text: f7626fd6f65546a5
+      disclaimer-security:
+        source: f4825be0eac73e83
+        text: 9f33ad3c4b1ab8fe
+      deploying-a-node:
+        source: 70ed1df34db9c6e7
+        text: 984500364ece3879
+      deploying-a-node-2:
+        source: 158bd10eef1f4a4b
+        text: 1c75038662d5f965
+      deploying-a-node-3:
+        source: a864b5872e0274bd
+        text: e9f69ab75dc43265
+      upgrading-dogecoin-core:
+        source: 1b892851347cb7db
+        text: 6f7e9849c7e2dd51
+      network-configuration:
+        source: 46905bc048ca0fdc
+        text: 7b0904be14cf9ad3
+      advanced-configuration:
+        source: e9f9c211f0fbe3bc
+        text: caaf9ed64f7661d0
+      advanced-configuration-2:
+        source: 6167020bd502cb31
+        text: be29e658ccddb3ca
+      advanced-configuration-3:
+        source: c8a081e26fd0ebe7
+        text: 5da2fc8a3ccea94c
+      dogecoin-cli:
+        source: 9f340d5dc4cc4087
+        text: 0a5ebff8475e7cef
+      dogecoin-cli-2:
+        source: f1c795d8221e0d27
+        text: ddabc1e6a1d8687a
+      finding-help-as-a-dogecoin-node-operator:
+        source: 42fb46ab5ecb343d
+        text: 922d8949e0795d25
+    note: 3c1af62fe46e6b65
+    reference: 536654039885cdd8

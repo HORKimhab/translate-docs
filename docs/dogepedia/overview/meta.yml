@@ -1,0 +1,27 @@
+title: Dogepedia
+url: https://dogecoin.com/dogepedia/
+publisher: The Dogecoin Foundation
+license: MIT, Copyright (c) 2021 The Dogecoin Foundation
+version: dogecoinfoundation/dogecoin.com commit fe877a2d6600920a63771537dd1e880b33b43852
+accessed: 2026-12-26
+translations:
+  km:
+    status: draft
+    translated: 2026-12-26
+    finished: 4
+    total: 4
+    parts:
+      text:
+        source: 5f9e528ac9a0b671
+        text: 6b4f381a179507bd
+      documentation:
+        source: 4c7c3bd44df04308
+        text: 4c971fd5ff9b68d9
+      how-tos:
+        source: cf488014b6e0c833
+        text: 2660bb348e5c909d
+      faq-fud:
+        source: 57f7809024ef3331
+        text: b78e0badc43af147
+    note: 2df763e638bf93fe
+    reference: cc93abea680a39c8
