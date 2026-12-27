@@ -60,7 +60,7 @@
 <circle cx="662" cy="276" r="4" fill="#d00000"/>
 <text x="676" y="281" font-size="14" fill="#d00000" text-anchor="start">ប្រតិបត្តិការចូលពីអ្នកប្រើប្រាស់</text>
 <circle cx="662" cy="308" r="4" fill="#e08600"/>
-<text x="676" y="313" font-size="14" fill="#e08600" text-anchor="start">ចរាចរណ៍ដែលបានដកចេញ (stripped)</text>
+<text x="676" y="313" font-size="14" fill="#e08600" text-anchor="start">ចរាចរណ៍ដែលបានបែងចែកជាឆ្នូតៗ</text>
 <text x="676" y="334" font-size="14" fill="#e08600" text-anchor="start">ពី Loom ទៅ Spools</text>
 <circle cx="662" cy="361" r="4" fill="#2f8a1f"/>
 <text x="676" y="366" font-size="14" fill="#2f8a1f" text-anchor="start">ចរាចរណ៍ P2P របស់អ្នកពិនិត្យបញ្ជាក់</text>

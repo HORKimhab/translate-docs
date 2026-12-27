@@ -413,7 +413,7 @@ One Khmer term per concept, used in every document. Rows marked `(new)` were add
 | packet / payload | កញ្ចប់ទិន្នន័យ / ទិន្នន័យផ្ទុក (new) |
 | malicious | មានចេតនាអាក្រក់ (new) |
 | long range attack | ការវាយប្រហាររយៈឆ្ងាយ (new) |
-| bond / bonding / unbonding | ប្រាក់ធានា / ការដាក់ប្រាក់ធានា / ការដកប្រាក់ធានា (new) |
+| bond (staking deposit) / bonding / unbonding | ប្រាក់ធានា / ការដាក់ប្រាក់ធានា / ការដកប្រាក់ធានា (new) |
 | stake / unstake / stakeholder | ភាគ / ដកភាគ / អ្នកដាក់ភាគ (new) |
 | slashing | ការកាត់ពិន័យ (new) |
 | nothing at stake problem | បញ្ហាគ្មានអ្វីត្រូវបាត់បង់ (new) |

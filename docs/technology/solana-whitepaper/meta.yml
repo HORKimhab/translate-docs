@@ -14,19 +14,19 @@ translations:
     parts:
       p1:
         source: eb68d67aa676ba25
-        text: 88c4aea5ed58eed6
+        text: 8bd1e4556a1433f1
       p2:
         source: 456ada6979d1b4ac
-        text: be52636003f1cb75
+        text: a3dd3310985229e2
       p3:
         source: 1b24114340e1d37c
-        text: 7c74bc670e0f21a7
+        text: 811d6eb96d5c6561
       p4:
         source: 475e6b2ef2a07e98
         text: 6f3df076dab2c8c5
       p5:
         source: 17b3c87b6b64dd66
-        text: 913688b01c9bdaa4
+        text: 5be1f2cca60a02bd
       p6:
         source: a8696a2ef35b3bd8
         text: b8dac7ab6f657451
@@ -38,10 +38,10 @@ translations:
         text: 9aa055bca2ab96c5
       p9:
         source: d905dde45fc27c13
-        text: dd5326b01c76d55b
+        text: ad7d63bd9eb213d2
       p10:
         source: d90e0b02a915743d
-        text: 60830bb4a38f830b
+        text: 8abeabd2f14112c0
       p11:
         source: 50f716e74205b5a4
         text: 1e06c9ec159c3ccd
@@ -50,7 +50,7 @@ translations:
         text: 645092d6a0b0f901
       p13:
         source: 308b24e81912463c
-        text: 8728bc40f8f8e8d2
+        text: 3d9f961f6c36b0eb
       p14:
         source: 1992f8113ffb5643
         text: d6d425c951b25006
@@ -71,7 +71,7 @@ translations:
         text: f4c2684c222f3715
       p20:
         source: 69ce98b052b02720
-        text: db28c786d2b8f534
+        text: 129aa45a68f7753f
       p21:
         source: c8b426684e3d6f48
         text: fa7aaa3cb8e0180e
@@ -92,7 +92,7 @@ translations:
         text: 541d7408d8e32e3d
       p27:
         source: 49e92bb3d4c9e941
-        text: 7fe7d38859f6503c
+        text: 7b9ac434fd155698
       p28:
         source: e487d2e38ba94837
         text: fd8d6bcbb8ae5342
