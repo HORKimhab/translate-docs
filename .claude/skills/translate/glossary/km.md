@@ -475,3 +475,42 @@ One Khmer term per concept, used in every document. Rows marked `(new)` were add
 | extra field (block header) | វាលបន្ថែម (new) |
 | height (block) | កម្ពស់ (new) |
 | span (of a vote) | វិសាលភាព (new) |
+| shielded protocol / shielded pool | ពិធីការបាំង / អាងបាំង (new) |
+| spending key | សោចំណាយ (new) |
+| full viewing key / incoming viewing key | សោមើលពេញលេញ / សោមើលចូល (new) |
+| proof authorizing key | សោអនុញ្ញាតភស្តុតាង (new) |
+| payment address / unified payment address | អាសយដ្ឋានទូទាត់ / អាសយដ្ឋានទូទាត់រួម (new) |
+| zero-knowledge proof / recursive proof | ភស្តុតាងចំណេះដឹងសូន្យ / ភស្តុតាងដែលហៅខ្លួនឯង (new) |
+| circuit | សៀគ្វី (new) |
+| proving system | ប្រព័ន្ធភស្តុតាង (new) |
+| arithmetization | ការបំប្លែងជានព្វន្ត (new) |
+| trusted setup | ការរៀបចំដែលត្រូវទុកចិត្ត (new) |
+| Structured Reference String (SRS) | ខ្សែអក្សរយោងដែលមានរចនាសម្ព័ន្ធ (SRS) (new) |
+| multiparty computation (MPC) | ការគណនាពហុភាគី (MPC) (new) |
+| counterfeiting | ការក្លែងបន្លំប្រាក់ (new) |
+| curve cycle / embedded curve | វដ្តខ្សែកោង / ខ្សែកោងបង្កប់ (new) |
+| application curve / circuit curve | ខ្សែកោងកម្មវិធី / ខ្សែកោងសៀគ្វី (new) |
+| field (algebra) / field element | កាយ / ធាតុនៃកាយ (new) |
+| scalar field / base field | កាយស្កាលែ / កាយគោល (new) |
+| hash-to-curve | ការហាសទៅខ្សែកោង (new) |
+| normative specification | លក្ខណៈបច្ចេកទេសជាបទដ្ឋាន (new) |
+| design rationale | ហេតុផលនៃការរចនា (new) |
+| action / bundle (Orchard) | សកម្មភាព / បណ្តុំ (new) |
+| note / dummy note (shielded) | ប័ណ្ណ / ប័ណ្ណសន្មត (new) |
+| nullifier | តម្លៃមោឃកម្ម (new) |
+| commitment / commitment scheme / commitment tree | ការប្តេជ្ញា / គ្រោងការណ៍ប្តេជ្ញា / មែកធាងការប្តេជ្ញា (new) |
+| non-homomorphic | មិនមែនហូម៉ូម័រភីក (new) |
+| instantiate | បង្កើតជាក់ស្តែង (new) |
+| randomizer | តម្លៃបង្កើតភាពចៃដន្យ (new) |
+| diversifier | តម្លៃបំបែកអាសយដ្ឋាន (new) |
+| hierarchical deterministic (HD) | កំណត់ជាក់លាក់តាមឋានានុក្រម (HD) (new) |
+| hardened-only derivation | ការបង្កើតបន្តបែបរឹងមាំតែប៉ុណ្ណោះ (new) |
+| signature scheme | គ្រោងការណ៍ហត្ថលេខា (new) |
+| spend authority | សិទ្ធិអំណាចចំណាយ (new) |
+| protocol primitive | សមាសធាតុមូលដ្ឋានពិធីការ (new) |
+| network upgrade | ការធ្វើឱ្យបណ្តាញប្រសើរឡើង (new) |
+| anonymity set | សំណុំអនាមិក (new) |
+| arity-hiding | លាក់ចំនួនធាតុ (new) |
+| transparent turnstile | ច្រករបាំងបង្វិលតម្លាភាព (new) |
+| transaction field | វាលប្រតិបត្តិការ (new) |
+| test vector | វ៉ិចទ័រសាកល្បង (new) |
