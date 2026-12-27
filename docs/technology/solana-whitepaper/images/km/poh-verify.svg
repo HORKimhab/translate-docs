@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" width="800" height="330" font-family="Battambang, 'Khmer OS Battambang', 'Noto Sans Khmer', sans-serif">
+<title>ការផ្ទៀងផ្ទាត់ដោយប្រើស្នូលច្រើន</title>
+<rect width="800" height="330" fill="#fff"/>
+<rect x="10" y="27.0" width="240" height="56" rx="0" fill="#cfe2f3" stroke="#222"/>
+<text x="19" y="50.0" font-size="13" fill="#333" text-anchor="start">ហាស</text>
+<text x="241" y="50.0" font-size="13" fill="#333" text-anchor="end">62f5164c1...</text>
+<text x="19" y="70.0" font-size="13" fill="#333" text-anchor="start">លេខរាប់</text>
+<text x="241" y="70.0" font-size="13" fill="#333" text-anchor="end">510144806912</text>
+<rect x="275" y="17.0" width="250" height="76" rx="0" fill="#f4cccc" stroke="#222"/>
+<text x="284" y="40.0" font-size="13" fill="#333" text-anchor="start">ហាស</text>
+<text x="516" y="40.0" font-size="13" fill="#333" text-anchor="end">3d039eef6...</text>
+<text x="284" y="60.0" font-size="13" fill="#333" text-anchor="start">លេខរាប់</text>
+<text x="516" y="60.0" font-size="13" fill="#333" text-anchor="end">510145855488</text>
+<text x="284" y="80.0" font-size="13" fill="#333" text-anchor="start">ធាតុចូល</text>
+<text x="516" y="80.0" font-size="13" fill="#333" text-anchor="end">cfd40dzf8...</text>
+<rect x="550" y="27.0" width="240" height="56" rx="0" fill="#f4cccc" stroke="#222"/>
+<text x="559" y="50.0" font-size="13" fill="#333" text-anchor="start">ហាស</text>
+<text x="781" y="50.0" font-size="13" fill="#333" text-anchor="end">79a5aa1dc...</text>
+<text x="559" y="70.0" font-size="13" fill="#333" text-anchor="start">លេខរាប់</text>
+<text x="781" y="70.0" font-size="13" fill="#333" text-anchor="end">510146904064</text>
+<path d="M204.0 83.0L204.0 170.0L193.0 170.0L215.0 190.0L237.0 170.0L226.0 170.0L226.0 83.0z" fill="#cfe2f3" stroke="#222"/>
+<path d="M294.0 93.0L294.0 170.0L283.0 170.0L305.0 190.0L327.0 170.0L316.0 170.0L316.0 93.0z" fill="#cfe2f3" stroke="#222"/>
+<path d="M484.0 93.0L484.0 170.0L473.0 170.0L495.0 190.0L517.0 170.0L506.0 170.0L506.0 93.0z" fill="#f4cccc" stroke="#222"/>
+<path d="M574.0 83.0L574.0 170.0L563.0 170.0L585.0 190.0L607.0 170.0L596.0 170.0L596.0 83.0z" fill="#f4cccc" stroke="#222"/>
+<path d="M165.0 190.0L355.0 190.0L320.8 300.0L199.2 300.0z" fill="#cfe2f3" stroke="#222"/>
+<text x="260" y="239.2" font-size="15" fill="#111" text-anchor="middle">ស្នូលពិនិត្យ</text>
+<text x="260" y="261.2" font-size="15" fill="#111" text-anchor="middle">បញ្ជាក់ 1</text>
+<path d="M445.0 190.0L635.0 190.0L600.8 300.0L479.2 300.0z" fill="#f4cccc" stroke="#222"/>
+<text x="540" y="239.2" font-size="15" fill="#111" text-anchor="middle">ស្នូលពិនិត្យ</text>
+<text x="540" y="261.2" font-size="15" fill="#111" text-anchor="middle">បញ្ជាក់ 2</text>
+</svg>

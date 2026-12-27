@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 560" width="560" height="560" font-family="Battambang, 'Khmer OS Battambang', 'Noto Sans Khmer', sans-serif">
+<title>លំដាប់ភស្តុតាងនៃប្រវត្តិ</title>
+<rect width="560" height="560" fill="#fff"/>
+<path d="M55.0 20.0L205.0 20.0L178.0 130.0L82.0 130.0z" fill="#cfe2f3" stroke="#222"/>
+<text x="130" y="71.0" font-size="20" fill="#111" text-anchor="middle">SHA</text>
+<text x="130" y="93.0" font-size="20" fill="#111" text-anchor="middle">256</text>
+<path d="M192.0 86.0L270.0 86.0L270.0 97.0L290.0 75.0L270.0 53.0L270.0 64.0L192.0 64.0z" fill="#d0e0e3" stroke="#222"/>
+<rect x="290" y="47.0" width="240" height="56" rx="0" fill="#d0e0e3" stroke="#222"/>
+<text x="299" y="70.0" font-size="13" fill="#333" text-anchor="start">ហាស</text>
+<text x="521" y="70.0" font-size="13" fill="#333" text-anchor="end">62f51643c1...</text>
+<text x="299" y="90.0" font-size="13" fill="#333" text-anchor="start">លេខរាប់</text>
+<text x="521" y="90.0" font-size="13" fill="#333" text-anchor="end">510144806912</text>
+<path d="M119.0 130.0L119.0 200.0L108.0 200.0L130.0 220.0L152.0 200.0L141.0 200.0L141.0 130.0z" fill="#cfe2f3" stroke="#222"/>
+<path d="M55.0 220.0L205.0 220.0L178.0 330.0L82.0 330.0z" fill="#cfe2f3" stroke="#222"/>
+<text x="130" y="271.0" font-size="20" fill="#111" text-anchor="middle">SHA</text>
+<text x="130" y="293.0" font-size="20" fill="#111" text-anchor="middle">256</text>
+<path d="M192.0 286.0L270.0 286.0L270.0 297.0L290.0 275.0L270.0 253.0L270.0 264.0L192.0 264.0z" fill="#d0e0e3" stroke="#222"/>
+<rect x="290" y="247.0" width="240" height="56" rx="0" fill="#d0e0e3" stroke="#222"/>
+<text x="299" y="270.0" font-size="13" fill="#333" text-anchor="start">ហាស</text>
+<text x="521" y="270.0" font-size="13" fill="#333" text-anchor="end">3d039ef62e...</text>
+<text x="299" y="290.0" font-size="13" fill="#333" text-anchor="start">លេខរាប់</text>
+<text x="521" y="290.0" font-size="13" fill="#333" text-anchor="end">510145855488</text>
+<path d="M119.0 330.0L119.0 400.0L108.0 400.0L130.0 420.0L152.0 400.0L141.0 400.0L141.0 330.0z" fill="#cfe2f3" stroke="#222"/>
+<path d="M55.0 420.0L205.0 420.0L178.0 530.0L82.0 530.0z" fill="#cfe2f3" stroke="#222"/>
+<text x="130" y="471.0" font-size="20" fill="#111" text-anchor="middle">SHA</text>
+<text x="130" y="493.0" font-size="20" fill="#111" text-anchor="middle">256</text>
+<path d="M192.0 486.0L270.0 486.0L270.0 497.0L290.0 475.0L270.0 453.0L270.0 464.0L192.0 464.0z" fill="#d0e0e3" stroke="#222"/>
+<rect x="290" y="447.0" width="240" height="56" rx="0" fill="#d0e0e3" stroke="#222"/>
+<text x="299" y="470.0" font-size="13" fill="#333" text-anchor="start">ហាស</text>
+<text x="521" y="470.0" font-size="13" fill="#333" text-anchor="end">c43d862d88...</text>
+<text x="299" y="490.0" font-size="13" fill="#333" text-anchor="start">លេខរាប់</text>
+<text x="521" y="490.0" font-size="13" fill="#333" text-anchor="end">510146904064</text>
+</svg>

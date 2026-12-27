@@ -391,3 +391,46 @@ One Khmer term per concept, used in every document. Rows marked `(new)` were add
 | manifesto | សេចក្តីប្រកាសគោលការណ៍ (new) |
 | firmware | កម្មវិធីបង្កប់ (new) |
 | key derivation | ការបង្កើតសោបន្តពីសោដើម (new) |
+| Proof of History (PoH) | ភស្តុតាងនៃប្រវត្តិ (PoH) (new) |
+| Proof of Replication (PoRep) | ភស្តុតាងនៃការចម្លង (PoRep) (new) |
+| passage of time | ការកន្លងផុតនៃពេលវេលា (new) |
+| sequence | លំដាប់ (new) |
+| generator (PoH) | ម៉ាស៊ីនបង្កើត (new) |
+| leader | មេដឹកនាំ (new) |
+| verifier (distinct from validator) | អ្នកពិនិត្យបញ្ជាក់ (new) |
+| replicator / replication node / replication target | អ្នកចម្លង / ថ្នាំងចម្លង / គោលដៅចម្លង (new) |
+| confirmation | ការបញ្ជាក់ (new) |
+| count / counter | លេខរាប់ (new) |
+| core (processor) | ស្នូល (new) |
+| in parallel | ស្របគ្នា (new) |
+| horizontal scaling / sharding | ការពង្រីកផ្តេក / ការបំបែកជាបំណែក (new) |
+| overhead | បន្ទុកបន្ថែម (new) |
+| CAP theorem | ទ្រឹស្តីបទ CAP (new) |
+| consistency / availability | ភាពស៊ីសង្វាក់ / ភាពអាចប្រើបាន (new) |
+| finality | ភាពស្ថាពរ (new) |
+| collision resistant | ធន់នឹងការប៉ះទង្គិច (new) |
+| append only | អាចបន្ថែមខាងចុងបានតែប៉ុណ្ណោះ (new) |
+| packet / payload | កញ្ចប់ទិន្នន័យ / ទិន្នន័យផ្ទុក (new) |
+| malicious | មានចេតនាអាក្រក់ (new) |
+| long range attack | ការវាយប្រហាររយៈឆ្ងាយ (new) |
+| bond (staking deposit) / bonding / unbonding | ប្រាក់ធានា / ការដាក់ប្រាក់ធានា / ការដកប្រាក់ធានា (new) |
+| stake / unstake / stakeholder | ភាគ / ដកភាគ / អ្នកដាក់ភាគ (new) |
+| slashing | ការកាត់ពិន័យ (new) |
+| nothing at stake problem | បញ្ហាគ្មានអ្វីត្រូវបាត់បង់ (new) |
+| collateral | វត្ថុបញ្ចាំ (new) |
+| stale (coin, bond, vote) | ហួសសម័យ (new) |
+| election / vote | ការបោះឆ្នោតជ្រើសរើស / សំឡេងឆ្នោត (new) |
+| primary / secondary (generator) | ម៉ាស៊ីនបង្កើតចម្បង / ម៉ាស៊ីនបង្កើតបន្ទាប់បន្សំ (new) |
+| timeout | រយៈពេលកំណត់ (new) |
+| market cap | មូលធនកម្មទីផ្សារ (new) |
+| streaming | បែបបន្តបន្ទាប់ (new) |
+| CBC encryption | ការអ៊ិនគ្រីប CBC (new) |
+| pseudorandom number generator | កម្មវិធីបង្កើតលេខចៃដន្យក្លែងក្លាយ (new) |
+| key rotation | ការប្តូរសោ (new) |
+| hash table | តារាងហាស (new) |
+| off-chain | ក្រៅខ្សែសង្វាក់ (new) |
+| virtual node | ថ្នាំងនិម្មិត (new) |
+| intrinsic (function) | អនុគមន៍ភ្ជាប់ស្រាប់ (new) |
+| Foreign Function Interface | ចំណុចប្រទាក់អនុគមន៍បរទេស (new) |
+| thread / context switch | ខ្សែដំណើរការ / ការប្តូរបរិបទ (new) |
+| backend / frontend (compiler) | ផ្នែកខាងក្រោយ / ផ្នែកខាងមុខ (new) |

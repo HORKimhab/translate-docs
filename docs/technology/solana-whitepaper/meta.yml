@@ -1,0 +1,112 @@
+title: 'Solana: A new architecture for a high performance blockchain v0.8.14'
+url: https://github.com/solana-labs/whitepaper/blob/3c499476ff59033d85437db25ab9b4af7a47c20f/solana-whitepaper-en.pdf
+publisher: Anatoly Yakovenko (Solana Labs)
+license: None stated in the paper or its repository (no permission to share this translation
+  yet)
+version: v0.8.14; solana-labs/whitepaper commit 3c499476ff59033d85437db25ab9b4af7a47c20f
+accessed: 2026-12-27
+translations:
+  km:
+    status: draft
+    translated: 2026-12-27
+    finished: 32
+    total: 32
+    parts:
+      p1:
+        source: eb68d67aa676ba25
+        text: 8bd1e4556a1433f1
+      p2:
+        source: 456ada6979d1b4ac
+        text: a3dd3310985229e2
+      p3:
+        source: 1b24114340e1d37c
+        text: 811d6eb96d5c6561
+      p4:
+        source: 475e6b2ef2a07e98
+        text: 6f3df076dab2c8c5
+      p5:
+        source: 17b3c87b6b64dd66
+        text: 5be1f2cca60a02bd
+      p6:
+        source: a8696a2ef35b3bd8
+        text: b8dac7ab6f657451
+      p7:
+        source: 909cfaa80b0747a1
+        text: b328f0d89d4ca25b
+      p8:
+        source: 82fcbda6c903ebee
+        text: 9aa055bca2ab96c5
+      p9:
+        source: d905dde45fc27c13
+        text: ad7d63bd9eb213d2
+      p10:
+        source: d90e0b02a915743d
+        text: 8abeabd2f14112c0
+      p11:
+        source: 50f716e74205b5a4
+        text: 1e06c9ec159c3ccd
+      p12:
+        source: 763da4aafc22225b
+        text: 645092d6a0b0f901
+      p13:
+        source: 308b24e81912463c
+        text: 3d9f961f6c36b0eb
+      p14:
+        source: 1992f8113ffb5643
+        text: d6d425c951b25006
+      p15:
+        source: 099de005dc026095
+        text: e99c094d39ec3f3a
+      p16:
+        source: 4f2d427cd10bfa0e
+        text: 49a3be43822b5f60
+      p17:
+        source: be19dc159d656d43
+        text: 754315791928a81d
+      p18:
+        source: 39735a142d1a9780
+        text: 67b321a2472a000c
+      p19:
+        source: 4683851f46ad6949
+        text: f4c2684c222f3715
+      p20:
+        source: 69ce98b052b02720
+        text: 129aa45a68f7753f
+      p21:
+        source: c8b426684e3d6f48
+        text: fa7aaa3cb8e0180e
+      p22:
+        source: f20e9af4c30262de
+        text: b668646ec008321a
+      p23:
+        source: 58e00d421334fc36
+        text: f331ab1ae45d4a01
+      p24:
+        source: 9d1ce7f57e4d7910
+        text: 48446e7a7c8f6ac4
+      p25:
+        source: 0d7d1b830aa72dcb
+        text: 0e55ca9a29c956d2
+      p26:
+        source: 2cd28c3ac5c29ad5
+        text: 541d7408d8e32e3d
+      p27:
+        source: 49e92bb3d4c9e941
+        text: 7b9ac434fd155698
+      p28:
+        source: e487d2e38ba94837
+        text: fd8d6bcbb8ae5342
+      p29:
+        source: 4a6a6aaa9fb7af98
+        text: 1f9bfa84fa2c8cbe
+      p30:
+        source: a9d029aaee3a5fa4
+        text: 061c7916da8371f9
+      p31:
+        source: 3f357639f324919c
+        text: 146206317c748f87
+      p32:
+        source: f60ddd9645d9cf60
+        text: ecd5016e95e4ab17
+    note: 4ad1f3dc8cebcad7
+    reference: 08d810402fad3115
