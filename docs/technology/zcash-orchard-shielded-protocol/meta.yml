@@ -15,7 +15,7 @@ translations:
     parts:
       zip-224-orchard-shielded-protocol:
         source: 5b120ed6e9222623
-        text: 2db5b98a7efc26b0
+        text: 33f9a9b9117db515
       terminology:
         source: 7838232fafa119a9
         text: 5af8a542e2f3f985
@@ -24,19 +24,19 @@ translations:
         text: 04e03725cdaf8a40
       motivation:
         source: 9ad69f5245208f86
-        text: 94470c54b30457c9
+        text: 005e7bd85c8c02ed
       specification:
         source: 72c498864c263c03
-        text: 0e2c20f45e432a26
+        text: 94e4f96a8260683a
       specification-2:
         source: 350f6813fb4f1d97
-        text: a6b50f6b50537e91
+        text: 0bbe8972e98d10e9
       additional-rationale:
         source: fdf909b1904089b6
-        text: 0bdb67db6a4fefb9
+        text: d7588db797e5b11b
       security-and-privacy-considerations:
         source: 222f7655605c0266
-        text: 703b8d94a7426f62
+        text: 327efb1703a1d7c9
       test-vectors:
         source: ce869cb19e115dea
         text: 480313ad60188ef1
@@ -45,7 +45,7 @@ translations:
         text: 0ea02a7f99aaf084
       deployment:
         source: f23d037a803b758c
-        text: 4522e2d7f4fa62c1
+        text: 4f923abb2777aaa5
       references:
         source: 2ed896b431ae9f10
         text: 0f3424bb3a199ca6

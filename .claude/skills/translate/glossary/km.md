@@ -508,9 +508,14 @@ One Khmer term per concept, used in every document. Rows marked `(new)` were add
 | signature scheme | គ្រោងការណ៍ហត្ថលេខា (new) |
 | spend authority | សិទ្ធិអំណាចចំណាយ (new) |
 | protocol primitive | សមាសធាតុមូលដ្ឋានពិធីការ (new) |
-| network upgrade | ការធ្វើឱ្យបណ្តាញប្រសើរឡើង (new) |
+| upgrade / network upgrade | ការធ្វើឱ្យប្រសើរឡើង / ការធ្វើឱ្យបណ្តាញប្រសើរឡើង (new) |
 | anonymity set | សំណុំអនាមិក (new) |
 | arity-hiding | លាក់ចំនួនធាតុ (new) |
 | transparent turnstile | ច្រករបាំងបង្វិលតម្លាភាព (new) |
 | transaction field | វាលប្រតិបត្តិការ (new) |
 | test vector | វ៉ិចទ័រសាកល្បង (new) |
+| algorithm | ក្បួនដោះស្រាយ (new) |
+| unified viewing key | សោមើលរួម (new) |
+| infallible / fallible (function) | មិនចេះបរាជ័យ / អាចបរាជ័យ (new) |
+| Internet Draft | សេចក្តីព្រាងអ៊ីនធឺណិត (new) |
+| fixed independent base | គោលឯករាជ្យថេរ (new) |
