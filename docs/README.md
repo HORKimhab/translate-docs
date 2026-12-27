@@ -47,6 +47,7 @@
 | Original | Publisher | License | Translations |
 |---|---|---|---|
 | [Bitcoin: A Peer-to-Peer Electronic Cash System](https://bitcoin.org/bitcoin.pdf) | Satoshi Nakamoto | Not confirmed (the paper has no notice; bitcoin.org's website is MIT) | [km](technology/bitcoin-paper/km.md) draft |
+| [BNB Smart Chain White Paper](https://github.com/bnb-chain/whitepaper/blob/5296cec65cee992bb7de46bb18a77ac9f346cef3/WHITEPAPER.md) | BNB Chain | None stated in the paper or its repository (no permission to share this translation yet) | [km](technology/bnb-smart-chain-whitepaper/km.md) draft |
 | [Ethereum Whitepaper: A Next-Generation Smart Contract and Decentralized Application Platform](https://ethereum.org/whitepaper/) | Vitalik Buterin (ethereum.org) | MIT, Copyright (c) 2019-2026 ethereum.org contributors; also CC BY 4.0 under the ethereum.org terms of use | [km](technology/ethereum-whitepaper/km.md) draft |
 | [PQB: Efficient Post-Quantum Bitcoin Transactions Without Softforks](https://github.com/fireblocks-labs/pqb/blob/main/whitepaper/PQB.pdf) | Oren Yomtov (Fireblocks) | MIT, Copyright (c) 2026 Fireblocks Ltd. | [km](technology/pqb-paper/km.md) draft |
 | [The Ripple Protocol Consensus Algorithm](https://ripple.com/files/ripple_consensus_whitepaper.pdf) | David Schwartz, Noah Youngs, Arthur Britto (Ripple Labs Inc) | None stated in the paper (no permission to share this translation yet) | [km](technology/ripple-consensus-whitepaper/km.md) draft |

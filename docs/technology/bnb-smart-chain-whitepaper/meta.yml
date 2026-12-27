@@ -1,0 +1,55 @@
+title: BNB Smart Chain White Paper
+url: https://github.com/bnb-chain/whitepaper/blob/5296cec65cee992bb7de46bb18a77ac9f346cef3/WHITEPAPER.md
+publisher: BNB Chain
+license: None stated in the paper or its repository (no permission to share this translation
+  yet)
+version: 0.2, 7 August 2024; bnb-chain/whitepaper commit 5296cec65cee992bb7de46bb18a77ac9f346cef3
+accessed: 2026-12-27
+translations:
+  km:
+    status: draft
+    translated: 2026-12-27
+    finished: 13
+    total: 13
+    parts:
+      bnb-smart-chain:
+        source: 47d63637c4d6551f
+        text: 47d63637c4d6551f
+      table-of-contents:
+        source: 1a32ac7d21884de8
+        text: dfe5784d100a9489
+      motivation:
+        source: a2a83be976aa72e0
+        text: 5a24b49be06f0242
+      evolution-of-bnb-chain:
+        source: 5b5f13f8d833e05d
+        text: 22830541d79548a8
+      design-principles:
+        source: 5e3372f50fd61ec9
+        text: 28b97b8fa892e915
+      token-economy:
+        source: 73441aba45a880e9
+        text: 8bfa0423918ec634
+      consensus-and-validator-quorum:
+        source: 0529f5b1f3dee5d5
+        text: e23aa90fb3963363
+      consensus-and-validator-quorum-2:
+        source: 206c293e457f9e7f
+        text: 7fbbc52ee8361d1b
+      security-and-finality:
+        source: c9c98b5a7ae37b08
+        text: c6f41c811ca9b7f5
+      governance:
+        source: 51c908d22f2f3820
+        text: 02a53c1de0b03a52
+      slashing-and-penalties:
+        source: e31df707bb85342f
+        text: 24e19816f50a732d
+      slashing-and-penalties-2:
+        source: c518f285f996a7f0
+        text: 0bbf66c0aeabe5be
+      outlook:
+        source: 0082e4438837b7b3
+        text: 0cbb3c521cd126ee
+    note: 4887b4b67c3a0b7d
+    reference: 66ae0c1598ebb091
