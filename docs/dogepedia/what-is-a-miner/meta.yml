@@ -1,0 +1,24 @@
+title: What is a miner?
+url: https://dogecoin.com/dogepedia/articles/what-is-a-miner/
+publisher: The Dogecoin Foundation
+license: MIT, Copyright (c) 2021 The Dogecoin Foundation
+version: dogecoinfoundation/dogecoin.com commit fe877a2d6600920a63771537dd1e880b33b43852
+accessed: 2026-12-26
+translations:
+  km:
+    status: draft
+    translated: 2026-12-26
+    finished: 3
+    total: 3
+    parts:
+      text-2:
+        source: ca7d25c2d6b2588b
+        text: 4721626ec92c5378
+      text-3:
+        source: 13014e02db42698b
+        text: 6dfea909e82c1b35
+      text:
+        source: bf83ee84f8a176c5
+        text: 4b3618f3e0b5ecd9
+    note: 0eb05ef4ca9fb97b
+    reference: 4beefc79ed5d6caf

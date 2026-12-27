@@ -1,5 +1,47 @@
 # Translated documents
 
+## dogepedia
+
+| Original | Publisher | License | Translations |
+|---|---|---|---|
+| [How can I become a Dogecoin developer?](https://dogecoin.com/dogepedia/articles/becoming-a-dogecoin-developer/) | The Dogecoin Foundation | MIT, Copyright (c) 2021 The Dogecoin Foundation | [km](dogepedia/becoming-a-dogecoin-developer/km.md) draft |
+| [Charities Accepting Doge](https://dogecoin.com/dogepedia/articles/charities-accepting-doge/) | The Dogecoin Foundation | MIT, Copyright (c) 2021 The Dogecoin Foundation | [km](dogepedia/charities-accepting-doge/km.md) draft |
+| [Dogecoin and coin burning](https://dogecoin.com/dogepedia/faq/dogecoin-and-coin-burning/) | The Dogecoin Foundation | MIT, Copyright (c) 2021 The Dogecoin Foundation | [km](dogepedia/dogecoin-and-coin-burning/km.md) draft |
+| [Dogecoin and Privacy](https://dogecoin.com/dogepedia/articles/dogecoin-and-privacy/) | The Dogecoin Foundation | MIT, Copyright (c) 2021 The Dogecoin Foundation | [km](dogepedia/dogecoin-and-privacy/km.md) draft |
+| [Who are the current Dogecoin developers?](https://dogecoin.com/dogepedia/articles/dogecoin-developers/) | The Dogecoin Foundation | MIT, Copyright (c) 2021 The Dogecoin Foundation | [km](dogepedia/dogecoin-developers/km.md) draft |
+| [What is Dogecoin Folding @ Home?](https://dogecoin.com/dogepedia/articles/dogecoin-folding-at-home/) | The Dogecoin Foundation | MIT, Copyright (c) 2021 The Dogecoin Foundation | [km](dogepedia/dogecoin-folding-at-home/km.md) draft |
+| [What are the benefits of a hardware wallet, and how to use it with Doge?](https://dogecoin.com/dogepedia/articles/dogecoin-hardware-wallets/) | The Dogecoin Foundation | MIT, Copyright (c) 2021 The Dogecoin Foundation | [km](dogepedia/dogecoin-hardware-wallets/km.md) draft |
+| [Dogecoin has no developers!](https://dogecoin.com/dogepedia/faq/dogecoin-has-no-developers/) | The Dogecoin Foundation | MIT, Copyright (c) 2021 The Dogecoin Foundation | [km](dogepedia/dogecoin-has-no-developers/km.md) draft |
+| [Dogecoin has no utility!](https://dogecoin.com/dogepedia/faq/dogecoin-has-no-utility/) | The Dogecoin Foundation | MIT, Copyright (c) 2021 The Dogecoin Foundation | [km](dogepedia/dogecoin-has-no-utility/km.md) draft |
+| [Dogecoin Inflation](https://dogecoin.com/dogepedia/faq/dogecoin-inflation/) | The Dogecoin Foundation | MIT, Copyright (c) 2021 The Dogecoin Foundation | [km](dogepedia/dogecoin-inflation/km.md) draft |
+| [Dogecoin is a joke!](https://dogecoin.com/dogepedia/faq/dogecoin-is-a-joke/) | The Dogecoin Foundation | MIT, Copyright (c) 2021 The Dogecoin Foundation | [km](dogepedia/dogecoin-is-a-joke/km.md) draft |
+| [Is there a roadmap?](https://dogecoin.com/dogepedia/articles/dogecoin-roadmap/) | The Dogecoin Foundation | MIT, Copyright (c) 2021 The Dogecoin Foundation | [km](dogepedia/dogecoin-roadmap/km.md) draft |
+| [A whale holds nearly 30% of Dogecoin supply! Is this true?](https://dogecoin.com/dogepedia/faq/dogecoin-whale-wallets/) | The Dogecoin Foundation | MIT, Copyright (c) 2021 The Dogecoin Foundation | [km](dogepedia/dogecoin-whale-wallets/km.md) draft |
+| [How can I get Dogecoin?](https://dogecoin.com/dogepedia/articles/get-dogecoin/) | The Dogecoin Foundation | MIT, Copyright (c) 2021 The Dogecoin Foundation | [km](dogepedia/get-dogecoin/km.md) draft |
+| [The History of Dogecoin](https://dogecoin.com/dogepedia/articles/history-of-dogecoin/) | The Dogecoin Foundation | MIT, Copyright (c) 2021 The Dogecoin Foundation | [km](dogepedia/history-of-dogecoin/km.md) draft |
+| [How can I help?](https://dogecoin.com/dogepedia/articles/how-can-i-help-doge/) | The Dogecoin Foundation | MIT, Copyright (c) 2021 The Dogecoin Foundation | [km](dogepedia/how-can-i-help-doge/km.md) draft |
+| [How can my business accept Dogecoin?](https://dogecoin.com/dogepedia/articles/how-can-my-business-accept-dogecoin/) | The Dogecoin Foundation | MIT, Copyright (c) 2021 The Dogecoin Foundation | [km](dogepedia/how-can-my-business-accept-dogecoin/km.md) draft |
+| [How do I get a Dogecoin wallet?](https://dogecoin.com/dogepedia/articles/how-do-i-get-a-wallet/) | The Dogecoin Foundation | MIT, Copyright (c) 2021 The Dogecoin Foundation | [km](dogepedia/how-do-i-get-a-wallet/km.md) draft |
+| [How Does Dogecoin Work?](https://dogecoin.com/dogepedia/articles/how-does-dogecoin-work/) | The Dogecoin Foundation | MIT, Copyright (c) 2021 The Dogecoin Foundation | [km](dogepedia/how-does-dogecoin-work/km.md) draft |
+| [How do I backup a Dogecoin wallet?](https://dogecoin.com/dogepedia/articles/how-to-backup-a-wallet/) | The Dogecoin Foundation | MIT, Copyright (c) 2021 The Dogecoin Foundation | [km](dogepedia/how-to-backup-a-wallet/km.md) draft |
+| [How can I join the Dogecoin community?](https://dogecoin.com/dogepedia/articles/join-the-dogecoin-community/) | The Dogecoin Foundation | MIT, Copyright (c) 2021 The Dogecoin Foundation | [km](dogepedia/join-the-dogecoin-community/km.md) draft |
+| [Making Memes](https://dogecoin.com/dogepedia/how-tos/making-memes/) | The Dogecoin Foundation | MIT, Copyright (c) 2021 The Dogecoin Foundation | [km](dogepedia/making-memes/km.md) draft |
+| [What merchants currently accept Dogecoin?](https://dogecoin.com/dogepedia/articles/merchants-accepting-doge/) | The Dogecoin Foundation | MIT, Copyright (c) 2021 The Dogecoin Foundation | [km](dogepedia/merchants-accepting-doge/km.md) draft |
+| [Mining Dogecoin](https://dogecoin.com/dogepedia/how-tos/mining-dogecoin/) | The Dogecoin Foundation | MIT, Copyright (c) 2021 The Dogecoin Foundation | [km](dogepedia/mining-dogecoin/km.md) draft |
+| [Operate a Dogecoin Node](https://dogecoin.com/dogepedia/how-tos/operating-a-node/) | The Dogecoin Foundation | MIT, Copyright (c) 2021 The Dogecoin Foundation | [km](dogepedia/operating-a-node/km.md) draft |
+| [Dogepedia](https://dogecoin.com/dogepedia/) | The Dogecoin Foundation | MIT, Copyright (c) 2021 The Dogecoin Foundation | [km](dogepedia/overview/km.md) draft |
+| [Can you put a cap on Dogecoin?](https://dogecoin.com/dogepedia/faq/putting-a-cap-on-dogecoin/) | The Dogecoin Foundation | MIT, Copyright (c) 2021 The Dogecoin Foundation | [km](dogepedia/putting-a-cap-on-dogecoin/km.md) draft |
+| [How do I send and receive Dogecoin?](https://dogecoin.com/dogepedia/articles/send-and-receive-dogecoin/) | The Dogecoin Foundation | MIT, Copyright (c) 2021 The Dogecoin Foundation | [km](dogepedia/send-and-receive-dogecoin/km.md) draft |
+| [How can I use Dogecoin to buy stuff from my favorite stores?](https://dogecoin.com/dogepedia/articles/using-dogecoin-in-a-store/) | The Dogecoin Foundation | MIT, Copyright (c) 2021 The Dogecoin Foundation | [km](dogepedia/using-dogecoin-in-a-store/km.md) draft |
+| [What is a blockchain?](https://dogecoin.com/dogepedia/articles/what-is-a-blockchain/) | The Dogecoin Foundation | MIT, Copyright (c) 2021 The Dogecoin Foundation | [km](dogepedia/what-is-a-blockchain/km.md) draft |
+| [What is a miner?](https://dogecoin.com/dogepedia/articles/what-is-a-miner/) | The Dogecoin Foundation | MIT, Copyright (c) 2021 The Dogecoin Foundation | [km](dogepedia/what-is-a-miner/km.md) draft |
+| [What is a mining pool?](https://dogecoin.com/dogepedia/articles/what-is-a-mining-pool/) | The Dogecoin Foundation | MIT, Copyright (c) 2021 The Dogecoin Foundation | [km](dogepedia/what-is-a-mining-pool/km.md) draft |
+| [What is a node and why is it important? Do I need to run one?](https://dogecoin.com/dogepedia/articles/what-is-a-node/) | The Dogecoin Foundation | MIT, Copyright (c) 2021 The Dogecoin Foundation | [km](dogepedia/what-is-a-node/km.md) draft |
+| [What is a wallet, really?](https://dogecoin.com/dogepedia/articles/what-is-a-wallet/) | The Dogecoin Foundation | MIT, Copyright (c) 2021 The Dogecoin Foundation | [km](dogepedia/what-is-a-wallet/km.md) draft |
+| [What is Dogecoin?](https://dogecoin.com/dogepedia/articles/what-is-dogecoin/) | The Dogecoin Foundation | MIT, Copyright (c) 2021 The Dogecoin Foundation | [km](dogepedia/what-is-dogecoin/km.md) draft |
+| [What is the Dogecoin Foundation?](https://dogecoin.com/dogepedia/articles/what-is-the-dogecoin-foundation/) | The Dogecoin Foundation | MIT, Copyright (c) 2021 The Dogecoin Foundation | [km](dogepedia/what-is-the-dogecoin-foundation/km.md) draft |
+| [Who owns and controls the Dogecoin Network?](https://dogecoin.com/dogepedia/articles/who-owns-dogecoin/) | The Dogecoin Foundation | MIT, Copyright (c) 2021 The Dogecoin Foundation | [km](dogepedia/who-owns-dogecoin/km.md) draft |
+
 ## technology
 
 | Original | Publisher | License | Translations |

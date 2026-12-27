@@ -1,0 +1,24 @@
+title: Mining Dogecoin
+url: https://dogecoin.com/dogepedia/how-tos/mining-dogecoin/
+publisher: The Dogecoin Foundation
+license: MIT, Copyright (c) 2021 The Dogecoin Foundation
+version: dogecoinfoundation/dogecoin.com commit fe877a2d6600920a63771537dd1e880b33b43852
+accessed: 2026-12-26
+translations:
+  km:
+    status: draft
+    translated: 2026-12-26
+    finished: 3
+    total: 3
+    parts:
+      text:
+        source: 9b1369cfc27928cf
+        text: 35ac12b746ffbfb1
+      text-2:
+        source: ca61d214b971d09b
+        text: 2726c1d3866e4cdf
+      text-3:
+        source: 6d10a9749474069b
+        text: 2feaa55ac5f15505
+    note: 2b85eb1cc454f59c
+    reference: dd4dac9ab5db9cc3

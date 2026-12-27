@@ -1,0 +1,24 @@
+title: How do I get a Dogecoin wallet?
+url: https://dogecoin.com/dogepedia/articles/how-do-i-get-a-wallet/
+publisher: The Dogecoin Foundation
+license: MIT, Copyright (c) 2021 The Dogecoin Foundation
+version: dogecoinfoundation/dogecoin.com commit fe877a2d6600920a63771537dd1e880b33b43852
+accessed: 2026-12-26
+translations:
+  km:
+    status: draft
+    translated: 2026-12-26
+    finished: 3
+    total: 3
+    parts:
+      text:
+        source: c888b50f180f034d
+        text: 286979638a38c750
+      custodial-wallets-and-non-custodial-wallets:
+        source: 1934a2436887fd04
+        text: 2354a712f53bde57
+      hot-wallets-and-cold-wallets:
+        source: c8a0e9a041e07661
+        text: d9a827c3e0d77947
+    note: d0b4788923cafdc3
+    reference: 6d2aa5323ecf0f57

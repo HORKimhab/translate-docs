@@ -320,3 +320,74 @@ One Khmer term per concept, used in every document. Rows marked `(new)` were add
 | reliability | ភាពអាចទុកចិត្តបាន (new) |
 | validation vote | សំឡេងផ្ទៀងផ្ទាត់ (new) |
 | validator list / publisher | បញ្ជីអ្នកផ្ទៀងផ្ទាត់ / អ្នកផ្សព្វផ្សាយ (new) |
+| open-source | កូដបើកចំហ (new) |
+| permissionless | មិនត្រូវការការអនុញ្ញាត (new) |
+| fiat money | រូបិយប័ណ្ណរដ្ឋ (new) |
+| ecosystem | ប្រព័ន្ធអេកូ (new) |
+| meme | មីម (new) |
+| tipping | ការផ្តល់ប្រាក់ទឹកតែ (new) |
+| developer / core maintainer | អ្នកអភិវឌ្ឍន៍ / អ្នកថែទាំស្នូល (new) |
+| wallet app | កម្មវិធីកាបូប (new) |
+| custodial (service) | រក្សាទុកជំនួស (new) |
+| address / private address | អាសយដ្ឋាន / អាសយដ្ឋានឯកជន (new) |
+| immutable / irreversible | មិនអាចផ្លាស់ប្តូរបាន / មិនអាចត្រឡប់ថយក្រោយបាន (new) |
+| data structure / database | រចនាសម្ព័ន្ធទិន្នន័យ / មូលដ្ឋានទិន្នន័យ (new) |
+| hardware / software | ឧបករណ៍រឹង / កម្មវិធី (new) |
+| cryptographic puzzle | ចំណោទគ្រីបតូក្រាហ្វី (new) |
+| difficulty target | គោលដៅកម្រិតលំបាក (new) |
+| mining hashrate | អត្រាហាសនៃការជីករ៉ែ (new) |
+| ASIC miner | ម៉ាស៊ីនជីករ៉ែ ASIC (new) |
+| merged mining | ការជីករ៉ែរួម (new) |
+| Auxiliary Proof-of-Work (AuxPoW) | ភស្តុតាងនៃការងារជំនួយ (AuxPoW) (new) |
+| node operator | ប្រតិបត្តិករថ្នាំង (new) |
+| censorship | ការត្រួតពិនិត្យរារាំង (new) |
+| denial of service (DoS) | ការវាយប្រហារបដិសេធសេវា (DoS) (new) |
+| redundancy | លទ្ធភាពបម្រុង (new) |
+| dust limit | ដែនកំណត់ចំនួនល្អិត (new) |
+| valid / validity | មានសុពលភាព / សុពលភាព (new) |
+| distributed ledger | បញ្ជីកត់ត្រាបែបចែកចាយ (new) |
+| computational power | កម្លាំងគណនា (new) |
+| Scrypt algorithm | ក្បួនដោះស្រាយ Scrypt (new) |
+| consensus mechanism | យន្តការឯកភាពគ្នា (new) |
+| custodial / non-custodial wallet | កាបូបរក្សាទុកជំនួស / កាបូបរក្សាទុកដោយខ្លួនឯង (new) |
+| hot wallet / cold wallet | កាបូបក្តៅ / កាបូបត្រជាក់ (new) |
+| hardware wallet / paper wallet | កាបូបឧបករណ៍រឹង / កាបូបក្រដាស (new) |
+| seed phrase / mnemonic phrase / recovery phrase | ឃ្លាគ្រាប់ពូជ / ឃ្លាជំនួយការចងចាំ / ឃ្លាសង្គ្រោះ (new) |
+| passphrase | ឃ្លាសម្ងាត់ (new) |
+| backup | ការបម្រុងទុក (new) |
+| encrypt / decrypt | អ៊ិនគ្រីប / ឌិគ្រីប (new) |
+| exchange (crypto) | វេទិកាដោះដូរ (new) |
+| market taker / market maker | អ្នកយកទីផ្សារ / អ្នកបង្កើតទីផ្សារ (new) |
+| broker | ក្រុមហ៊ុនជើងសា (new) |
+| whale | ត្រីបាឡែន (new) |
+| supply (coin) | បរិមាណផ្គត់ផ្គង់ (new) |
+| cap (supply) | ពិដាន (new) |
+| coin burning | ការដុតកាក់ (new) |
+| adoption | ការទទួលយក (new) |
+| reference implementation | ការអនុវត្តយោង (new) |
+| repository / codebase | ឃ្លាំងកូដ / មូលដ្ឋានកូដ (new) |
+| library (code) | បណ្ណាល័យកូដ (new) |
+| release (software) | ការចេញផ្សាយ (new) |
+| interface | ចំណុចប្រទាក់ (new) |
+| operating system | ប្រព័ន្ធប្រតិបត្តិការ (new) |
+| roadmap / trailmap | ផែនទីបង្ហាញផ្លូវ / ផែនទីផ្លូវលំ (new) |
+| foundation | មូលនិធិ (new) |
+| charity / donation | អង្គការសប្បុរសធម៌ / ការបរិច្ចាគ (new) |
+| merchant | អ្នកលក់ (new) |
+| distributed computing | ការគណនាបែបចែកចាយ (new) |
+| documentation | ឯកសារណែនាំ (new) |
+| data directory | ថតទិន្នន័យ (new) |
+| port / port forwarding | ច្រក / ការបញ្ជូនបន្តច្រក (new) |
+| router | រ៉ោតទ័រ (new) |
+| incoming / outbound connection | ការតភ្ជាប់ចូល / ការតភ្ជាប់ចេញ (new) |
+| daemon | ដេម៉ុន (new) |
+| minimum relay fee | កម្រៃបញ្ជូនបន្តអប្បបរមា (new) |
+| credentials | ព័ត៌មានសម្គាល់ខ្លួន (new) |
+| renewable energy | ថាមពលកកើតឡើងវិញ (new) |
+| utility (of a currency) | អត្ថប្រយោជន៍ប្រើប្រាស់ (new) |
+| crypto | គ្រីបតូ (new) |
+| master key | សោមេ (new) |
+| mnemonic seed | គ្រាប់ពូជជំនួយការចងចាំ (new) |
+| manifesto | សេចក្តីប្រកាសគោលការណ៍ (new) |
+| firmware | កម្មវិធីបង្កប់ (new) |
+| key derivation | ការបង្កើតសោបន្តពីសោដើម (new) |

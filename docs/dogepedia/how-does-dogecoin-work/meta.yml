@@ -1,0 +1,21 @@
+title: How Does Dogecoin Work?
+url: https://dogecoin.com/dogepedia/articles/how-does-dogecoin-work/
+publisher: The Dogecoin Foundation
+license: MIT, Copyright (c) 2021 The Dogecoin Foundation
+version: dogecoinfoundation/dogecoin.com commit fe877a2d6600920a63771537dd1e880b33b43852
+accessed: 2026-12-26
+translations:
+  km:
+    status: draft
+    translated: 2026-12-26
+    finished: 2
+    total: 2
+    parts:
+      go-in-depth:
+        source: 3dee08a7b9cf8f90
+        text: 830c5369ba79b286
+      text:
+        source: 8ecc93f39a882d40
+        text: 5a1c98f2282e0fb5
+    note: 7a06b7143ab570c2
+    reference: bdddad6197bb9a44
