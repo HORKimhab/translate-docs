@@ -559,3 +559,4 @@ One Khmer term per concept, used in every document. Rows marked `(new)` were add
 | module | ម៉ូឌុល (new) |
 | Application Programming Interface (API) | ចំណុចប្រទាក់កម្មវិធី (API) (new) |
 | futures | កិច្ចសន្យាអនាគត (new) |
+| payment network | បណ្តាញទូទាត់ប្រាក់ (new) |
