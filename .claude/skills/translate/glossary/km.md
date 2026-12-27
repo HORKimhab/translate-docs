@@ -441,7 +441,7 @@ One Khmer term per concept, used in every document. Rows marked `(new)` were add
 | settlement / data availability | ការទូទាត់ចុងក្រោយ / ភាពអាចប្រើបាននៃទិន្នន័យ (new) |
 | native token | ថូខឹនដើម (new) |
 | gas fee | កម្រៃហ្គាស (new) |
-| mint (create tokens) | ផលិត (new) |
+| mint (create tokens) | បង្កើតថ្មី (new) |
 | staking / staking reward | ការដាក់ភាគ / រង្វាន់ដាក់ភាគ (new) |
 | delegation / delegator / undelegate | ការប្រគល់សិទ្ធិ / អ្នកប្រគល់សិទ្ធិ / ដកការប្រគល់សិទ្ធិ (new) |
 | self-delegated | ប្រគល់សិទ្ធិឱ្យខ្លួនឯង (new) |
@@ -463,3 +463,15 @@ One Khmer term per concept, used in every document. Rows marked `(new)` were add
 | temperature check (governance) | ការស្ទង់មតិបឋម (new) |
 | time lock | ការចាក់សោពេលវេលា (new) |
 | state expiry / world state | ការផុតកំណត់នៃស្ថានភាព / ស្ថានភាពសកល (new) |
+| programmability | លទ្ធភាពសរសេរកម្មវិធី (new) |
+| seed fund | មូលនិធិគ្រាប់ពូជ (new) |
+| genesis stage | ដំណាក់កាលដើមកំណើត (new) |
+| redelegation | ការប្រគល់សិទ្ធិឡើងវិញ (new) |
+| operator account | គណនីប្រតិបត្តិករ (new) |
+| validator credit contract | កិច្ចសន្យាឥណទានអ្នកផ្ទៀងផ្ទាត់ (new) |
+| staking credit | ឥណទានដាក់ភាគ (new) |
+| sealed (block) | បិទត្រា (new) |
+| vote message / voting key | សារបោះឆ្នោត / សោបោះឆ្នោត (new) |
+| extra field (block header) | វាលបន្ថែម (new) |
+| height (block) | កម្ពស់ (new) |
+| span (of a vote) | វិសាលភាព (new) |
