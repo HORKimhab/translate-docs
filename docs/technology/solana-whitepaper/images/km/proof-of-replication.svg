@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 540" width="780" height="540" font-family="Battambang, 'Khmer OS Battambang', 'Noto Sans Khmer', sans-serif">
+<title>ភស្តុតាងនៃការចម្លងដ៏លឿន</title>
+<rect width="780" height="540" fill="#fff"/>
+<circle cx="25" cy="45" r="4" fill="#8a00e6"/>
+<text x="39" y="50" font-size="16" fill="#8a00e6" text-anchor="start">បៃចៃដន្យដែលបានជ្រើសរើស</text>
+<text x="39" y="75" font-size="16" fill="#8a00e6" text-anchor="start">ពីប្លុក</text>
+<circle cx="25" cy="104" r="4" fill="#d00000"/>
+<text x="39" y="109" font-size="16" fill="#d00000" text-anchor="start">ហាសភស្តុតាងនៃប្រវត្តិ</text>
+<rect x="480" y="20" width="130" height="120" rx="0" fill="#f4cccc" stroke="#222"/>
+<text x="545" y="86" font-size="19" fill="#111" text-anchor="middle">ឫស</text>
+<rect x="370" y="230" width="120" height="110" rx="0" fill="#fce5cd" stroke="#222"/>
+<text x="430" y="291" font-size="18" fill="#111" text-anchor="middle">SHA</text>
+<path d="M430 230L539 140" stroke="#222" stroke-width="1.5" fill="none"/>
+<path d="M539 140L530.4 142.7L534.7 147.9z" fill="#222"/>
+<path d="M430 420L430 340" stroke="#8a00e6" stroke-width="1.5" fill="none"/>
+<path d="M430 340L426.7 348.4L433.3 348.4z" fill="#8a00e6"/>
+<path d="M330.0 420.0L530.0 420.0L494.0 516.0L366.0 516.0z" fill="#cfe2f3" stroke="#222"/>
+<text x="430" y="462.2" font-size="15" fill="#111" text-anchor="middle">ទិន្នន័យដែល</text>
+<text x="430" y="484.2" font-size="15" fill="#111" text-anchor="middle">បានអ៊ិនគ្រីប</text>
+<path d="M220 440L426 341" stroke="#d00000" stroke-width="1.5" fill="none"/>
+<path d="M426 341L417.0 341.6L419.9 347.6z" fill="#d00000"/>
+<rect x="600" y="230" width="120" height="110" rx="0" fill="#fce5cd" stroke="#222"/>
+<text x="660" y="291" font-size="18" fill="#111" text-anchor="middle">SHA</text>
+<path d="M660 230L551 140" stroke="#222" stroke-width="1.5" fill="none"/>
+<path d="M551 140L555.3 147.9L559.6 142.7z" fill="#222"/>
+<path d="M660 420L660 340" stroke="#8a00e6" stroke-width="1.5" fill="none"/>
+<path d="M660 340L656.7 348.4L663.3 348.4z" fill="#8a00e6"/>
+<path d="M560.0 420.0L760.0 420.0L724.0 516.0L596.0 516.0z" fill="#cfe2f3" stroke="#222"/>
+<text x="660" y="462.2" font-size="15" fill="#111" text-anchor="middle">ទិន្នន័យដែល</text>
+<text x="660" y="484.2" font-size="15" fill="#111" text-anchor="middle">បានអ៊ិនគ្រីប</text>
+<path d="M220 440L656 341" stroke="#d00000" stroke-width="1.5" fill="none"/>
+<path d="M656 341L647.1 339.6L648.6 346.1z" fill="#d00000"/>
+<rect x="90" y="380" width="130" height="120" rx="0" fill="#cfe2f3" stroke="#222"/>
+<text x="155" y="420.6" font-size="16" fill="#111" text-anchor="middle">ហាស</text>
+<text x="155" y="445.6" font-size="16" fill="#111" text-anchor="middle">ភស្តុតាង</text>
+<text x="155" y="470.6" font-size="16" fill="#111" text-anchor="middle">នៃប្រវត្តិ</text>
+</svg>

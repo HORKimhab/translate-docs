@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" font-family="Battambang, 'Khmer OS Battambang', 'Noto Sans Khmer', sans-serif">
+<title>ម៉ាស៊ីនបង្កើតពីរកំពុងធ្វើសមកាលកម្ម</title>
+<rect width="960" height="560" fill="#fff"/>
+<path d="M320.0 20.0L450.0 20.0L426.6 120.0L343.4 120.0z" fill="#d9ead3" stroke="#222"/>
+<text x="385" y="65.3" font-size="18" fill="#111" text-anchor="middle">SHA</text>
+<text x="385" y="87.3" font-size="18" fill="#111" text-anchor="middle">256</text>
+<path d="M510.0 20.0L640.0 20.0L616.6 120.0L533.4 120.0z" fill="#cfe2f3" stroke="#222"/>
+<text x="575" y="65.3" font-size="18" fill="#111" text-anchor="middle">SHA</text>
+<text x="575" y="87.3" font-size="18" fill="#111" text-anchor="middle">256</text>
+<path d="M332.0 59.0L260.0 59.0L260.0 48.0L240.0 70.0L260.0 92.0L260.0 81.0L332.0 81.0z" fill="#d9ead3" stroke="#222"/>
+<path d="M628.0 81.0L700.0 81.0L700.0 92.0L720.0 70.0L700.0 48.0L700.0 59.0L628.0 59.0z" fill="#cfe2f3" stroke="#222"/>
+<rect x="10" y="42.0" width="230" height="56" rx="0" fill="#d9ead3" stroke="#222"/>
+<text x="19" y="65.0" font-size="13" fill="#333" text-anchor="start">ហាស</text>
+<text x="231" y="65.0" font-size="13" fill="#333" text-anchor="end">99ada51dc...</text>
+<text x="19" y="85.0" font-size="13" fill="#333" text-anchor="start">លេខរាប់</text>
+<text x="231" y="85.0" font-size="13" fill="#333" text-anchor="end">310146904064</text>
+<rect x="720" y="42.0" width="230" height="56" rx="0" fill="#cfe2f3" stroke="#222"/>
+<text x="729" y="65.0" font-size="13" fill="#333" text-anchor="start">ហាស</text>
+<text x="941" y="65.0" font-size="13" fill="#333" text-anchor="end">62f5164c1...</text>
+<text x="729" y="85.0" font-size="13" fill="#333" text-anchor="start">លេខរាប់</text>
+<text x="941" y="85.0" font-size="13" fill="#333" text-anchor="end">510144806912</text>
+<path d="M374.0 120.0L374.0 205.0L363.0 205.0L385.0 225.0L407.0 205.0L396.0 205.0L396.0 120.0z" fill="#d9ead3" stroke="#222"/>
+<path d="M564.0 120.0L564.0 205.0L553.0 205.0L575.0 225.0L597.0 205.0L586.0 205.0L586.0 120.0z" fill="#cfe2f3" stroke="#222"/>
+<path d="M320.0 225.0L450.0 225.0L426.6 325.0L343.4 325.0z" fill="#d9ead3" stroke="#222"/>
+<text x="385" y="270.3" font-size="18" fill="#111" text-anchor="middle">SHA</text>
+<text x="385" y="292.3" font-size="18" fill="#111" text-anchor="middle">256</text>
+<path d="M510.0 225.0L640.0 225.0L616.6 325.0L533.4 325.0z" fill="#f4cccc" stroke="#222"/>
+<text x="575" y="270.3" font-size="18" fill="#111" text-anchor="middle">SHA</text>
+<text x="575" y="292.3" font-size="18" fill="#111" text-anchor="middle">256</text>
+<path d="M332.0 264.0L260.0 264.0L260.0 253.0L240.0 275.0L260.0 297.0L260.0 286.0L332.0 286.0z" fill="#d9ead3" stroke="#222"/>
+<path d="M628.0 286.0L700.0 286.0L700.0 297.0L720.0 275.0L700.0 253.0L700.0 264.0L628.0 264.0z" fill="#f4cccc" stroke="#222"/>
+<rect x="10" y="247.0" width="230" height="56" rx="0" fill="#d9ead3" stroke="#222"/>
+<text x="19" y="270.0" font-size="13" fill="#2f8a1f" text-anchor="start" font-weight="bold">ហាស</text>
+<text x="231" y="270.0" font-size="13" fill="#2f8a1f" text-anchor="end" font-weight="bold">2zfd23423...</text>
+<text x="19" y="290.0" font-size="13" fill="#333" text-anchor="start">លេខរាប់</text>
+<text x="231" y="290.0" font-size="13" fill="#333" text-anchor="end">310145855488</text>
+<rect x="720" y="237.0" width="230" height="76" rx="0" fill="#f4cccc" stroke="#222"/>
+<text x="729" y="260.0" font-size="13" fill="#333" text-anchor="start">ហាស</text>
+<text x="941" y="260.0" font-size="13" fill="#333" text-anchor="end">3d039eef...</text>
+<text x="729" y="280.0" font-size="13" fill="#333" text-anchor="start">លេខរាប់</text>
+<text x="941" y="280.0" font-size="13" fill="#333" text-anchor="end">510145855488</text>
+<text x="729" y="300.0" font-size="13" fill="#2f8a1f" text-anchor="start" font-weight="bold">ធាតុចូល</text>
+<text x="941" y="300.0" font-size="13" fill="#2f8a1f" text-anchor="end" font-weight="bold">2zfd23423...</text>
+<path d="M374.0 325.0L374.0 410.0L363.0 410.0L385.0 430.0L407.0 410.0L396.0 410.0L396.0 325.0z" fill="#d9ead3" stroke="#222"/>
+<path d="M564.0 325.0L564.0 410.0L553.0 410.0L575.0 430.0L597.0 410.0L586.0 410.0L586.0 325.0z" fill="#f4cccc" stroke="#222"/>
+<path d="M320.0 430.0L450.0 430.0L426.6 530.0L343.4 530.0z" fill="#fff2cc" stroke="#222"/>
+<text x="385" y="475.3" font-size="18" fill="#111" text-anchor="middle">SHA</text>
+<text x="385" y="497.3" font-size="18" fill="#111" text-anchor="middle">256</text>
+<path d="M510.0 430.0L640.0 430.0L616.6 530.0L533.4 530.0z" fill="#f4cccc" stroke="#222"/>
+<text x="575" y="475.3" font-size="18" fill="#111" text-anchor="middle">SHA</text>
+<text x="575" y="497.3" font-size="18" fill="#111" text-anchor="middle">256</text>
+<path d="M332.0 469.0L260.0 469.0L260.0 458.0L240.0 480.0L260.0 502.0L260.0 491.0L332.0 491.0z" fill="#fff2cc" stroke="#222"/>
+<path d="M628.0 491.0L700.0 491.0L700.0 502.0L720.0 480.0L700.0 458.0L700.0 469.0L628.0 469.0z" fill="#f4cccc" stroke="#222"/>
+<rect x="10" y="442.0" width="230" height="76" rx="0" fill="#fff2cc" stroke="#222"/>
+<text x="19" y="465.0" font-size="13" fill="#333" text-anchor="start">ហាស</text>
+<text x="231" y="465.0" font-size="13" fill="#333" text-anchor="end">b3a83512...</text>
+<text x="19" y="485.0" font-size="13" fill="#333" text-anchor="start">លេខរាប់</text>
+<text x="231" y="485.0" font-size="13" fill="#333" text-anchor="end">310146904064</text>
+<text x="19" y="505.0" font-size="13" fill="#a00000" text-anchor="start" font-weight="bold">ធាតុចូល</text>
+<text x="231" y="505.0" font-size="13" fill="#a00000" text-anchor="end" font-weight="bold">79a51dzc...</text>
+<rect x="720" y="452.0" width="230" height="56" rx="0" fill="#f4cccc" stroke="#222"/>
+<text x="729" y="475.0" font-size="13" fill="#a00000" text-anchor="start" font-weight="bold">ហាស</text>
+<text x="941" y="475.0" font-size="13" fill="#a00000" text-anchor="end" font-weight="bold">79a51dzc...</text>
+<text x="729" y="495.0" font-size="13" fill="#333" text-anchor="start">លេខរាប់</text>
+<text x="941" y="495.0" font-size="13" fill="#333" text-anchor="end">510146904064</text>
+<path d="M438.0 286.0L502.0 286.0L502.0 297.0L522.0 275.0L502.0 253.0L502.0 264.0L438.0 264.0z" fill="#d9ead3" stroke="#222"/>
+<path d="M522.0 469.0L458.0 469.0L458.0 458.0L438.0 480.0L458.0 502.0L458.0 491.0L522.0 491.0z" fill="#f4cccc" stroke="#222"/>
+</svg>

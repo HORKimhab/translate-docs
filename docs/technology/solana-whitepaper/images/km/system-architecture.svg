@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 540" width="920" height="540" font-family="Battambang, 'Khmer OS Battambang', 'Noto Sans Khmer', sans-serif">
+<title>ស្ថាបត្យកម្មប្រព័ន្ធ</title>
+<rect width="920" height="540" fill="#fff"/>
+<path d="M110 150L440 330" stroke="#d00000" stroke-width="1.5" fill="none"/>
+<path d="M440 330L434.3 323.1L431.1 328.9z" fill="#d00000"/>
+<path d="M110 300L440 337" stroke="#d00000" stroke-width="1.5" fill="none"/>
+<path d="M440 337L432.1 332.8L431.3 339.4z" fill="#d00000"/>
+<path d="M110 450L440 344" stroke="#d00000" stroke-width="1.5" fill="none"/>
+<path d="M440 344L431.0 343.4L433.1 349.7z" fill="#d00000"/>
+<path d="M545 252L290 100" stroke="#e08600" stroke-width="1.5" fill="none"/>
+<path d="M290 100L295.5 107.1L298.9 101.4z" fill="#e08600"/>
+<path d="M545 252L440 100" stroke="#e08600" stroke-width="1.5" fill="none"/>
+<path d="M440 100L442.0 108.8L447.5 105.0z" fill="#e08600"/>
+<path d="M545 255L590 100" stroke="#e08600" stroke-width="1.5" fill="none"/>
+<path d="M590 100L584.5 107.1L590.9 109.0z" fill="#e08600"/>
+<path d="M235 65L110 145" stroke="#1f5fd0" stroke-width="1.5" fill="none"/>
+<path d="M110 145L118.8 143.3L115.2 137.7z" fill="#1f5fd0"/>
+<path d="M235 65L110 295" stroke="#1f5fd0" stroke-width="1.5" fill="none"/>
+<path d="M110 295L116.9 289.3L111.1 286.1z" fill="#1f5fd0"/>
+<path d="M235 65L110 445" stroke="#1f5fd0" stroke-width="1.5" fill="none"/>
+<path d="M110 445L115.8 438.1L109.4 436.0z" fill="#1f5fd0"/>
+<path d="M432 100L110 298" stroke="#1f5fd0" stroke-width="1.5" fill="none"/>
+<path d="M110 298L118.9 296.5L115.4 290.8z" fill="#1f5fd0"/>
+<path d="M438 100L110 448" stroke="#1f5fd0" stroke-width="1.5" fill="none"/>
+<path d="M110 448L118.2 444.2L113.3 439.6z" fill="#1f5fd0"/>
+<path d="M535 68L110 452" stroke="#1f5fd0" stroke-width="1.5" fill="none"/>
+<path d="M110 452L118.4 448.9L114.0 443.9z" fill="#1f5fd0"/>
+<path d="M345 60L385 60" stroke="#2f8a1f" stroke-width="1.5" fill="none"/>
+<path d="M385 60L376.6 56.7L376.6 63.3z" fill="#2f8a1f"/>
+<path d="M345 60L353.4 63.3L353.4 56.7z" fill="#2f8a1f"/>
+<path d="M495 60L535 60" stroke="#2f8a1f" stroke-width="1.5" fill="none"/>
+<path d="M535 60L526.6 56.7L526.6 63.3z" fill="#2f8a1f"/>
+<path d="M495 60L503.4 63.3L503.4 56.7z" fill="#2f8a1f"/>
+<rect x="10" y="102" width="100" height="96" rx="0" fill="#cfe2f3" stroke="#222"/>
+<text x="60" y="155" font-size="14" fill="#111" text-anchor="middle">អ្នកប្រើប្រាស់</text>
+<rect x="10" y="252" width="100" height="96" rx="0" fill="#cfe2f3" stroke="#222"/>
+<text x="60" y="305" font-size="14" fill="#111" text-anchor="middle">អ្នកប្រើប្រាស់</text>
+<rect x="10" y="402" width="100" height="96" rx="0" fill="#cfe2f3" stroke="#222"/>
+<text x="60" y="455" font-size="14" fill="#111" text-anchor="middle">អ្នកប្រើប្រាស់</text>
+<path d="M235.0 27.0A55.0 12 0 0 1 345.0 27.0V89.0A55.0 12 0 0 1 235.0 89.0z" fill="#fff2cc" stroke="#222"/>
+<path d="M235.0 27.0A55.0 12 0 0 0 345.0 27.0" fill="none" stroke="#222"/>
+<text x="290" y="57.9" font-size="14" fill="#111" text-anchor="middle">អ្នកពិនិត្យ</text>
+<text x="290" y="79.9" font-size="14" fill="#111" text-anchor="middle">បញ្ជាក់</text>
+<path d="M385.0 27.0A55.0 12 0 0 1 495.0 27.0V89.0A55.0 12 0 0 1 385.0 89.0z" fill="#fff2cc" stroke="#222"/>
+<path d="M385.0 27.0A55.0 12 0 0 0 495.0 27.0" fill="none" stroke="#222"/>
+<text x="440" y="57.9" font-size="14" fill="#111" text-anchor="middle">អ្នកពិនិត្យ</text>
+<text x="440" y="79.9" font-size="14" fill="#111" text-anchor="middle">បញ្ជាក់</text>
+<path d="M535.0 27.0A55.0 12 0 0 1 645.0 27.0V89.0A55.0 12 0 0 1 535.0 89.0z" fill="#fff2cc" stroke="#222"/>
+<path d="M535.0 27.0A55.0 12 0 0 0 645.0 27.0" fill="none" stroke="#222"/>
+<text x="590" y="57.9" font-size="14" fill="#111" text-anchor="middle">អ្នកពិនិត្យ</text>
+<text x="590" y="79.9" font-size="14" fill="#111" text-anchor="middle">បញ្ជាក់</text>
+<path d="M540.0 241.0L636.0 337.0L540.0 433.0L444.0 337.0z" fill="#ead1dc" stroke="#222"/>
+<text x="540" y="342.2" font-size="15" fill="#111" text-anchor="middle">ម៉ាស៊ីនបង្កើត</text>
+<circle cx="662" cy="170" r="4" fill="#111"/>
+<text x="676" y="175" font-size="14" fill="#111" text-anchor="start">ម៉ាស៊ីនបង្កើត៖</text>
+<text x="676" y="196" font-size="14" fill="#111" text-anchor="start">ភស្តុតាងនៃប្រវត្តិ</text>
+<circle cx="662" cy="223" r="4" fill="#111"/>
+<text x="676" y="228" font-size="14" fill="#111" text-anchor="start">អ្នកពិនិត្យបញ្ជាក់៖</text>
+<text x="676" y="249" font-size="14" fill="#111" text-anchor="start">ភស្តុតាងនៃការចម្លង</text>
+<circle cx="662" cy="276" r="4" fill="#d00000"/>
+<text x="676" y="281" font-size="14" fill="#d00000" text-anchor="start">ប្រតិបត្តិការចូលពីអ្នកប្រើប្រាស់</text>
+<circle cx="662" cy="308" r="4" fill="#e08600"/>
+<text x="676" y="313" font-size="14" fill="#e08600" text-anchor="start">ចរាចរណ៍ដែលបានដកចេញ (stripped)</text>
+<text x="676" y="334" font-size="14" fill="#e08600" text-anchor="start">ពី Loom ទៅ Spools</text>
+<circle cx="662" cy="361" r="4" fill="#2f8a1f"/>
+<text x="676" y="366" font-size="14" fill="#2f8a1f" text-anchor="start">ចរាចរណ៍ P2P របស់អ្នកពិនិត្យបញ្ជាក់</text>
+<circle cx="662" cy="393" r="4" fill="#1f5fd0"/>
+<text x="676" y="398" font-size="14" fill="#1f5fd0" text-anchor="start">ការផ្សាយខ្សែសង្វាក់ប្លុក</text>
+<text x="676" y="419" font-size="14" fill="#1f5fd0" text-anchor="start">ដែលបានចម្លង</text>
+</svg>

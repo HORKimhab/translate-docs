@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" width="800" height="470" font-family="Battambang, 'Khmer OS Battambang', 'Noto Sans Khmer', sans-serif">
+<title>ការបញ្ចូលទិន្នន័យទៅក្នុងភស្តុតាងនៃប្រវត្តិ</title>
+<rect width="800" height="470" fill="#fff"/>
+<path d="M285.0 15.0L455.0 15.0L424.4 95.0L315.6 95.0z" fill="#cfe2f3" stroke="#222"/>
+<text x="370" y="60.2" font-size="15" fill="#111" text-anchor="middle">SHA256</text>
+<path d="M440.0 66.0L530.0 66.0L530.0 77.0L550.0 55.0L530.0 33.0L530.0 44.0L440.0 44.0z" fill="#cfe2f3" stroke="#222"/>
+<rect x="550" y="27.0" width="235" height="56" rx="0" fill="#cfe2f3" stroke="#222"/>
+<text x="559" y="50.0" font-size="13" fill="#333" text-anchor="start">ហាស</text>
+<text x="776" y="50.0" font-size="13" fill="#333" text-anchor="end">62f5163c1...</text>
+<text x="559" y="70.0" font-size="13" fill="#333" text-anchor="start">លេខរាប់</text>
+<text x="776" y="70.0" font-size="13" fill="#333" text-anchor="end">510144806912</text>
+<path d="M359.0 95.0L359.0 170.0L348.0 170.0L370.0 190.0L392.0 170.0L381.0 170.0L381.0 95.0z" fill="#cfe2f3" stroke="#222"/>
+<path d="M285.0 190.0L455.0 190.0L424.4 270.0L315.6 270.0z" fill="#f4cccc" stroke="#222"/>
+<text x="370" y="235.2" font-size="15" fill="#111" text-anchor="middle">SHA256</text>
+<path d="M440.0 241.0L530.0 241.0L530.0 252.0L550.0 230.0L530.0 208.0L530.0 219.0L440.0 219.0z" fill="#f4cccc" stroke="#222"/>
+<rect x="550" y="192.0" width="235" height="76" rx="0" fill="#f4cccc" stroke="#222"/>
+<text x="559" y="215.0" font-size="13" fill="#333" text-anchor="start">ហាស</text>
+<text x="776" y="215.0" font-size="13" fill="#333" text-anchor="end">3d039eef3...</text>
+<text x="559" y="235.0" font-size="13" fill="#333" text-anchor="start">លេខរាប់</text>
+<text x="776" y="235.0" font-size="13" fill="#333" text-anchor="end">510145855488</text>
+<text x="559" y="255.0" font-size="13" fill="#111" text-anchor="start" font-weight="bold">ធាតុចូល</text>
+<text x="776" y="255.0" font-size="13" fill="#111" text-anchor="end" font-weight="bold">cfd4f0df8...</text>
+<path d="M359.0 270.0L359.0 345.0L348.0 345.0L370.0 365.0L392.0 345.0L381.0 345.0L381.0 270.0z" fill="#f4cccc" stroke="#222"/>
+<path d="M285.0 365.0L455.0 365.0L424.4 445.0L315.6 445.0z" fill="#f4cccc" stroke="#222"/>
+<text x="370" y="410.2" font-size="15" fill="#111" text-anchor="middle">SHA256</text>
+<path d="M440.0 416.0L530.0 416.0L530.0 427.0L550.0 405.0L530.0 383.0L530.0 394.0L440.0 394.0z" fill="#f4cccc" stroke="#222"/>
+<rect x="550" y="377.0" width="235" height="56" rx="0" fill="#f4cccc" stroke="#222"/>
+<text x="559" y="400.0" font-size="13" fill="#333" text-anchor="start">ហាស</text>
+<text x="776" y="400.0" font-size="13" fill="#333" text-anchor="end">79a5df1dc...</text>
+<text x="559" y="420.0" font-size="13" fill="#333" text-anchor="start">លេខរាប់</text>
+<text x="776" y="420.0" font-size="13" fill="#333" text-anchor="end">510146904064</text>
+<rect x="15" y="212.0" width="210" height="36" rx="10" fill="#f4cccc" stroke="#222"/>
+<text x="24" y="235.0" font-size="13" fill="#111" text-anchor="start" font-weight="bold">ធាតុចូល</text>
+<text x="216" y="235.0" font-size="13" fill="#111" text-anchor="end" font-weight="bold">cfd40df8...</text>
+<path d="M225.0 241.0L279.0 241.0L279.0 252.0L299.0 230.0L279.0 208.0L279.0 219.0L225.0 219.0z" fill="#f4cccc" stroke="#222"/>
+</svg>
