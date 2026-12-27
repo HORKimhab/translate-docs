@@ -1,0 +1,56 @@
+title: 'ZIP 224: Orchard Shielded Protocol'
+url: https://zips.z.cash/zip-0224
+publisher: Daira-Emma Hopwood, Jack Grigg, Sean Bowe, Kris Nuttycombe, Ying Tong Lai
+  (Zcash Improvement Proposals)
+license: MIT, Copyright (c) 2016-2020 The Zcash Core developers
+version: status Final; zcash/zips commit 57c24cc83f12579d291c7c4ffcb58ace6a9affc9,
+  converted from reStructuredText to Markdown
+accessed: 2026-12-27
+translations:
+  km:
+    status: draft
+    translated: 2026-12-27
+    finished: 13
+    total: 13
+    parts:
+      zip-224-orchard-shielded-protocol:
+        source: 5b120ed6e9222623
+        text: 2db5b98a7efc26b0
+      terminology:
+        source: 7838232fafa119a9
+        text: 5af8a542e2f3f985
+      abstract:
+        source: 4aabd439309526b4
+        text: 04e03725cdaf8a40
+      motivation:
+        source: 9ad69f5245208f86
+        text: 94470c54b30457c9
+      specification:
+        source: 72c498864c263c03
+        text: 0e2c20f45e432a26
+      specification-2:
+        source: 350f6813fb4f1d97
+        text: a6b50f6b50537e91
+      additional-rationale:
+        source: fdf909b1904089b6
+        text: 0bdb67db6a4fefb9
+      security-and-privacy-considerations:
+        source: 222f7655605c0266
+        text: 703b8d94a7426f62
+      test-vectors:
+        source: ce869cb19e115dea
+        text: 480313ad60188ef1
+      reference-implementation:
+        source: 764f411ffc10f59b
+        text: 0ea02a7f99aaf084
+      deployment:
+        source: f23d037a803b758c
+        text: 4522e2d7f4fa62c1
+      references:
+        source: 2ed896b431ae9f10
+        text: 0f3424bb3a199ca6
+      references-2:
+        source: 2b875da5ec9bae65
+        text: 88f75e114e3db8c1
+    note: 6b7eaaa032facb6b
+    reference: 18444f881d04f3a3
