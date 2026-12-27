@@ -434,3 +434,32 @@ One Khmer term per concept, used in every document. Rows marked `(new)` were add
 | Foreign Function Interface | ចំណុចប្រទាក់អនុគមន៍បរទេស (new) |
 | thread / context switch | ខ្សែដំណើរការ / ការប្តូរបរិបទ (new) |
 | backend / frontend (compiler) | ផ្នែកខាងក្រោយ / ផ្នែកខាងមុខ (new) |
+| EVM-compatible | ត្រូវគ្នានឹង EVM (new) |
+| interoperability | លទ្ធភាពដំណើរការរួមគ្នា (new) |
+| Layer 2 | ស្រទាប់ទី២ (new) |
+| cross-chain / bridge | ឆ្លងខ្សែសង្វាក់ / ស្ពាន (new) |
+| settlement / data availability | ការទូទាត់ចុងក្រោយ / ភាពអាចប្រើបាននៃទិន្នន័យ (new) |
+| native token | ថូខឹនដើម (new) |
+| gas fee | កម្រៃហ្គាស (new) |
+| mint (create tokens) | ផលិត (new) |
+| staking / staking reward | ការដាក់ភាគ / រង្វាន់ដាក់ភាគ (new) |
+| delegation / delegator / undelegate | ការប្រគល់សិទ្ធិ / អ្នកប្រគល់សិទ្ធិ / ដកការប្រគល់សិទ្ធិ (new) |
+| self-delegated | ប្រគល់សិទ្ធិឱ្យខ្លួនឯង (new) |
+| Proof of Authority (PoA) | ភស្តុតាងនៃសិទ្ធិអំណាច (PoA) (new) |
+| Proof of Staked Authority | ភស្តុតាងនៃសិទ្ធិអំណាចដោយដាក់ភាគ (new) |
+| Delegated Proof of Stake (DPoS) | ភស្តុតាងនៃការដាក់ភាគដោយប្រគល់សិទ្ធិ (DPoS) (new) |
+| validator set (active / standby) | សំណុំអ្នកផ្ទៀងផ្ទាត់ (សកម្ម / បម្រុង) (new) |
+| cabinet / candidate (validator) | ក្រុមស្នូល / បេក្ខជន (new) |
+| consensus engine | ម៉ាស៊ីនឯកភាពគ្នា (new) |
+| system contract | កិច្ចសន្យាប្រព័ន្ធ (new) |
+| commission | កម្រៃជើងសា (new) |
+| fast finality / probabilistic finality | ភាពស្ថាពររហ័ស / ភាពស្ថាពរតាមប្រូបាប (new) |
+| attestation / justify (a block) | ការបញ្ជាក់សំឡេងឆ្នោត / បញ្ជាក់ភាពត្រឹមត្រូវ (new) |
+| parent block | ប្លុកមេ (new) |
+| double sign | ការចុះហត្ថលេខាស្ទួន (new) |
+| clone attack | ការវាយប្រហារដោយចម្លងខ្លួន (new) |
+| unavailability | ភាពមិនអាចប្រើបាន (new) |
+| governance | អភិបាលកិច្ច (new) |
+| temperature check (governance) | ការស្ទង់មតិបឋម (new) |
+| time lock | ការចាក់សោពេលវេលា (new) |
+| state expiry / world state | ការផុតកំណត់នៃស្ថានភាព / ស្ថានភាពសកល (new) |
