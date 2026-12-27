@@ -8,7 +8,7 @@ version: status Final; zcash/zips commit 57c24cc83f12579d291c7c4ffcb58ace6a9affc
 accessed: 2026-12-27
 translations:
   km:
-    status: draft
+    status: reviewed
     translated: 2026-12-27
     finished: 13
     total: 13
