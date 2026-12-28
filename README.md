@@ -38,7 +38,7 @@ A `draft` translation has not been checked yet. A `reviewed` one has been checke
 
 ## Send a private translation to Telegram
 
-Keep a document that must not be published in `private/<topic>/<document>/`, which git ignores. This command sends its translated PDF, and no other file, to one private Telegram chat:
+Keep a document that must not be published in `private/<topic>/<document>/`, which git ignores. This command sends its translated PDF, and no other file, to one private Telegram chat, group, or channel:
 
 ```sh
 uv run .claude/skills/translate/scripts/docs.py telegram private/<topic>/<document> km
@@ -46,7 +46,7 @@ uv run .claude/skills/translate/scripts/docs.py telegram private/<topic>/<docume
 
 Set it up once:
 
-1. Create a bot with [@BotFather](https://t.me/BotFather) and add it to a private group, or send it a message.
+1. Create a bot with [@BotFather](https://t.me/BotFather) and add it to a private group, make it an admin of a private channel, or send it a message.
 2. Find the chat's numeric ID in the bot's [`getUpdates`](https://core.telegram.org/bots/api#getupdates) reply.
 3. Put both in `.env`, which git also ignores:
 
@@ -55,7 +55,7 @@ Set it up once:
    TELEGRAM_CHAT_ID=<number>
    ```
 
-The command shows the file and the chat, and sends only after you type `yes`. It refuses channels, groups that outsiders can find, and a PDF older than its translation. Everyone in the chat gets a copy, so check first that the document's license or permission allows that.
+The command shows the file and the chat, and sends only after you type `yes`. It refuses channels and groups that outsiders can find, and a PDF older than its translation. Everyone in the chat gets a copy, so check first that the document's license or permission allows that.
 
 ## Which documents are allowed
 

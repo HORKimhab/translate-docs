@@ -36,7 +36,7 @@ TELEGRAM_API = "https://api.telegram.org"
 TELEGRAM_LIMIT = 50_000_000
 TELEGRAM_TIMEOUT = 120
 TITLE_LIMIT = 800
-OPEN_GROUP_SIGNS = ("username", "active_usernames", "linked_chat_id", "location")
+OPEN_CHAT_SIGNS = ("username", "active_usernames", "linked_chat_id", "location")
 WORD_BREAK = "\u200b"
 KHMER_RUN = re.compile(r"[\u1780-\u17ff]+")
 KHMER_LETTER = re.compile(r"[\u1780-\u17b3]")
@@ -754,10 +754,9 @@ def read_telegram_settings():
 def check_private_chat(token, chat_id):
     chat = call_telegram(token, "getChat", {"chat_id": chat_id})
     title = chat.get("title") or chat.get("first_name") or chat_id
-    if chat["type"] != "private" and (
-        chat["type"] == "channel" or any(chat.get(sign) for sign in OPEN_GROUP_SIGNS)
-    ):
-        raise Problem(f"{title} is not a private chat or group; people outside it may see the file")
+    signs = [sign for sign in OPEN_CHAT_SIGNS if chat.get(sign)]
+    if chat["type"] != "private" and signs:
+        raise Problem(f"{title} is open to outsiders: the {chat['type']} has {', '.join(signs)}")
     return f"{title} ({chat['type']})"
 
 

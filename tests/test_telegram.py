@@ -168,7 +168,8 @@ def test_pdf_older_than_the_translation_stops(private_doc, telegram, upload):
 @pytest.mark.parametrize(
     "chat",
     [
-        {"type": "channel"},
+        {"type": "channel", "active_usernames": ["news"]},
+        {"type": "channel", "linked_chat_id": -7},
         {"type": "channel", "username": "news"},
         {"type": "supergroup", "username": "news"},
         {"type": "supergroup", "active_usernames": ["news"]},
@@ -176,12 +177,21 @@ def test_pdf_older_than_the_translation_stops(private_doc, telegram, upload):
         {"type": "supergroup", "location": {"address": "Phnom Penh"}},
     ],
 )
-def test_channel_or_open_group_is_refused(private_doc, telegram, upload, chat):
+def test_chat_open_to_outsiders_is_refused(private_doc, telegram, upload, chat):
     telegram.chat = {"id": -42, "title": "News", **chat}
     result = upload(private_doc)
     assert result.returncode == 1
-    assert "News is not a private chat or group" in result.stderr
+    assert "News is open to outsiders" in result.stderr
+    assert next(sign for sign in chat if sign != "type") in result.stderr
     assert telegram.sent == []
+
+
+def test_private_channel_is_accepted(private_doc, telegram, upload):
+    telegram.chat = {"id": -42, "type": "channel", "title": "Drafts"}
+    result = upload(private_doc)
+    assert result.returncode == 0, result.stderr
+    assert "Drafts (channel)" in result.stdout
+    assert len(telegram.sent) == 1
 
 
 def test_person_with_a_username_is_accepted(private_doc, telegram, upload):
