@@ -2,11 +2,17 @@ import argparse
 import datetime
 import hashlib
 import html
+import http.client
+import json
+import os
 import re
 import shutil
 import subprocess
 import sys
 import tempfile
+import urllib.error
+import urllib.request
+import uuid
 from pathlib import Path
 from string import Template
 from typing import NamedTuple
@@ -26,6 +32,9 @@ PART_LIMIT = 8000
 PART_MINIMUM = 2000
 CUT_ODDS = 6
 PICTURE_ZOOM = 3
+TELEGRAM_API = "https://api.telegram.org"
+TELEGRAM_LIMIT = 50_000_000
+TELEGRAM_TIMEOUT = 120
 WORD_BREAK = "\u200b"
 KHMER_RUN = re.compile(r"[\u1780-\u17ff]+")
 KHMER_LETTER = re.compile(r"[\u1780-\u17b3]")
@@ -661,6 +670,108 @@ def pdf(args):
     print(f"OK {target}; other fonts: {', '.join(others) or 'none'}; page 1: {preview}.png")
 
 
+def read_setting(name):
+    if name in os.environ:
+        return os.environ[name].strip()
+    path = Path(".env")
+    text = path.read_text(encoding="utf-8") if path.is_file() else ""
+    found = re.search(rf"^(?:export )?{name}=(.*)$", text, re.MULTILINE)
+    return found[1].strip().strip("\"'") if found else ""
+
+
+def call_telegram(token, method, fields, document=None):
+    boundary = uuid.uuid4().hex
+    body = b""
+    for name, value in fields.items():
+        head = f'--{boundary}\r\nContent-Disposition: form-data; name="{name}"\r\n\r\n'
+        body += f"{head}{value}\r\n".encode()
+    if document:
+        name, content = document
+        body += (
+            f'--{boundary}\r\nContent-Disposition: form-data; name="document";'
+            f' filename="{name}"\r\nContent-Type: application/pdf\r\n\r\n'
+        ).encode()
+        body += content + b"\r\n"
+    body += f"--{boundary}--\r\n".encode()
+    request = urllib.request.Request(
+        f"{os.environ.get('TELEGRAM_API_URL', TELEGRAM_API)}/bot{token}/{method}",
+        data=body,
+        headers={"Content-Type": f"multipart/form-data; boundary={boundary}"},
+    )
+    try:
+        with urllib.request.urlopen(request, timeout=TELEGRAM_TIMEOUT) as response:
+            return json.load(response)["result"]
+    except urllib.error.HTTPError as error:
+        try:
+            reason = json.load(error)["description"]
+        except (ValueError, KeyError, TypeError):
+            reason = f"HTTP {error.code}"
+    except (OSError, http.client.HTTPException, ValueError, KeyError, TypeError) as error:
+        reason = f"{error}; check the chat before trying again"
+    raise Problem(f"Telegram {method}: {reason}".replace(token, "<token>"))
+
+
+def read_private_pdf(folder, lang):
+    if not folder.is_relative_to(Path("private").resolve()):
+        raise Problem(f"{folder} is not inside private/")
+    path, translation = folder / f"{lang}.pdf", folder / f"{lang}.md"
+    if path.is_symlink():
+        raise Problem(f"{path} is a link to another file")
+    rebuild = f"build it with docs.py pdf {folder} {lang}"
+    if not path.is_file() or not translation.is_file():
+        raise Problem(f"{path} or its translation is missing; {rebuild}")
+    if path.stat().st_mtime < translation.stat().st_mtime:
+        raise Problem(f"{path} is older than {translation.name}; {rebuild}")
+    content = path.read_bytes()
+    if len(content) > TELEGRAM_LIMIT:
+        raise Problem(f"{path} is over Telegram's 50 MB limit for bots")
+    return content
+
+
+def read_telegram_settings():
+    token, chat_id = read_setting("TELEGRAM_BOT_TOKEN"), read_setting("TELEGRAM_CHAT_ID")
+    if not re.fullmatch(r"\d+:[\w-]+", token, re.ASCII):
+        raise Problem("TELEGRAM_BOT_TOKEN is missing or malformed in .env")
+    if not re.fullmatch(r"-?\d+", chat_id, re.ASCII):
+        raise Problem("TELEGRAM_CHAT_ID is missing in .env or is not a number")
+    return token, chat_id
+
+
+def describe_private_chat(token, chat_id):
+    chat = call_telegram(token, "getChat", {"chat_id": chat_id})
+    title = chat.get("title") or chat.get("first_name") or chat_id
+    if chat["type"] != "private" and (chat.get("username") or chat.get("active_usernames")):
+        raise Problem(f"{title} is a public {chat['type']}; use a private chat or group")
+    return f"{title} ({chat['type']})"
+
+
+def confirm(question):
+    try:
+        return input(question).strip().lower() == "yes"
+    except EOFError:
+        return False
+
+
+def telegram(args):
+    check_language(args.lang)
+    folder = args.folder.resolve()
+    content = read_private_pdf(folder, args.lang)
+    meta = load_meta(folder)
+    token, chat_id = read_telegram_settings()
+    name = f"{folder.name}-{args.lang}.pdf"
+    caption = (
+        f"{meta['title']}\nUnofficial translation ({args.lang})."
+        f" Status: {describe_progress(folder, args.lang, meta)}"
+    )
+    chat = describe_private_chat(token, chat_id)
+    print(f"File: {name}, {len(content) / 1024:.0f} KB\nChat: {chat}\nCaption: {caption}")
+    if not confirm("Everyone in this chat gets a copy. Type yes to send: "):
+        raise Problem(f"{name} was not sent")
+    fields = {"chat_id": chat_id, "caption": caption}
+    call_telegram(token, "sendDocument", fields, (name, content))
+    print(f"\nOK {name} sent to {chat}")
+
+
 def main():
     parser = argparse.ArgumentParser(prog="docs.py")
     commands = parser.add_subparsers(required=True)
@@ -685,6 +796,9 @@ def main():
 
     command = commands.add_parser("pdf", parents=[document])
     command.set_defaults(run=pdf)
+
+    command = commands.add_parser("telegram", parents=[document])
+    command.set_defaults(run=telegram)
 
     args = parser.parse_args()
     try:

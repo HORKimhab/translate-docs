@@ -36,6 +36,27 @@ PDF versions are beside each translation in `docs/`, and on the [Releases](https
 
 A `draft` translation has not been checked yet. A `reviewed` one has been checked by a fluent Khmer reader.
 
+## Send a private translation to Telegram
+
+Keep a document that must not be published in `private/<topic>/<document>/`, which git ignores. This command sends its translated PDF, and no other file, to one private Telegram chat:
+
+```sh
+uv run .claude/skills/translate/scripts/docs.py telegram private/<topic>/<document> km
+```
+
+Set it up once:
+
+1. Create a bot with [@BotFather](https://t.me/BotFather) and add it to a private group, or send it a message.
+2. Find the chat's numeric ID in the bot's [`getUpdates`](https://core.telegram.org/bots/api#getupdates) reply.
+3. Put both in `.env`, which git also ignores:
+
+   ```sh
+   TELEGRAM_BOT_TOKEN=<token>
+   TELEGRAM_CHAT_ID=<number>
+   ```
+
+The command shows the file and the chat, and sends only after you type `yes`. It refuses public channels and groups, and a PDF older than its translation. Everyone in the chat gets a copy, so check first that the document's license or permission allows that.
+
 ## Which documents are allowed
 
 Only documents that may be translated and shared: public domain, an open license that allows translations, or written permission from the owner. Being free to read online is not enough.
