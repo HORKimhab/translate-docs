@@ -36,6 +36,8 @@ TELEGRAM_API = "https://api.telegram.org"
 TELEGRAM_LIMIT = 50_000_000
 TELEGRAM_TIMEOUT = 120
 TITLE_LIMIT = 800
+FILE_TITLE_LIMIT = 120
+FILE_SUFFIXES = {"km": "kh"}
 OPEN_CHAT_SIGNS = ("username", "active_usernames", "linked_chat_id", "location")
 WORD_BREAK = "\u200b"
 KHMER_RUN = re.compile(r"[\u1780-\u17ff]+")
@@ -767,13 +769,18 @@ def confirm(question):
         return False
 
 
+def name_upload(title, lang):
+    safe = " ".join(re.sub(r'[\x00-\x1f\x7f/\\:*?"<>|]', " ", title).split())
+    return f"{safe[:FILE_TITLE_LIMIT].strip()}-{FILE_SUFFIXES.get(lang, lang)}.pdf"
+
+
 def telegram(args):
     check_language(args.lang)
     folder = args.folder.resolve()
     content = read_private_pdf(folder, args.lang)
     meta = load_meta(folder)
     token, chat_id = read_telegram_settings()
-    name = f"{folder.name}-{args.lang}.pdf"
+    name = name_upload(str(meta["title"]), args.lang)
     caption = (
         f"{str(meta['title'])[:TITLE_LIMIT]}\nUnofficial translation ({args.lang})."
         f" Status: {describe_progress(folder, args.lang, meta)}"
