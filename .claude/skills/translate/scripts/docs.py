@@ -35,6 +35,8 @@ PICTURE_ZOOM = 3
 TELEGRAM_API = "https://api.telegram.org"
 TELEGRAM_LIMIT = 50_000_000
 TELEGRAM_TIMEOUT = 120
+TITLE_LIMIT = 800
+OPEN_GROUP_SIGNS = ("username", "active_usernames", "linked_chat_id", "location")
 WORD_BREAK = "\u200b"
 KHMER_RUN = re.compile(r"[\u1780-\u17ff]+")
 KHMER_LETTER = re.compile(r"[\u1780-\u17b3]")
@@ -679,6 +681,15 @@ def read_setting(name):
     return found[1].strip().strip("\"'") if found else ""
 
 
+def telegram_url():
+    override = os.environ.get("TELEGRAM_API_URL")
+    if override is None:
+        return TELEGRAM_API
+    if not re.fullmatch(r"http://127\.0\.0\.1:\d+", override):
+        raise Problem("TELEGRAM_API_URL is for tests and must be http://127.0.0.1:<port>")
+    return override
+
+
 def call_telegram(token, method, fields, document=None):
     boundary = uuid.uuid4().hex
     body = b""
@@ -694,7 +705,7 @@ def call_telegram(token, method, fields, document=None):
         body += content + b"\r\n"
     body += f"--{boundary}--\r\n".encode()
     request = urllib.request.Request(
-        f"{os.environ.get('TELEGRAM_API_URL', TELEGRAM_API)}/bot{token}/{method}",
+        f"{telegram_url()}/bot{token}/{method}",
         data=body,
         headers={"Content-Type": f"multipart/form-data; boundary={boundary}"},
     )
@@ -725,6 +736,9 @@ def read_private_pdf(folder, lang):
     content = path.read_bytes()
     if len(content) > TELEGRAM_LIMIT:
         raise Problem(f"{path} is over Telegram's 50 MB limit for bots")
+    source = folder / "source.pdf"
+    if source.is_file() and source.read_bytes() == content:
+        raise Problem(f"{path} is a copy of source.pdf")
     return content
 
 
@@ -737,11 +751,13 @@ def read_telegram_settings():
     return token, chat_id
 
 
-def describe_private_chat(token, chat_id):
+def check_private_chat(token, chat_id):
     chat = call_telegram(token, "getChat", {"chat_id": chat_id})
     title = chat.get("title") or chat.get("first_name") or chat_id
-    if chat["type"] != "private" and (chat.get("username") or chat.get("active_usernames")):
-        raise Problem(f"{title} is a public {chat['type']}; use a private chat or group")
+    if chat["type"] != "private" and (
+        chat["type"] == "channel" or any(chat.get(sign) for sign in OPEN_GROUP_SIGNS)
+    ):
+        raise Problem(f"{title} is not a private chat or group; people outside it may see the file")
     return f"{title} ({chat['type']})"
 
 
@@ -760,10 +776,10 @@ def telegram(args):
     token, chat_id = read_telegram_settings()
     name = f"{folder.name}-{args.lang}.pdf"
     caption = (
-        f"{meta['title']}\nUnofficial translation ({args.lang})."
+        f"{str(meta['title'])[:TITLE_LIMIT]}\nUnofficial translation ({args.lang})."
         f" Status: {describe_progress(folder, args.lang, meta)}"
     )
-    chat = describe_private_chat(token, chat_id)
+    chat = check_private_chat(token, chat_id)
     print(f"File: {name}, {len(content) / 1024:.0f} KB\nChat: {chat}\nCaption: {caption}")
     if not confirm("Everyone in this chat gets a copy. Type yes to send: "):
         raise Problem(f"{name} was not sent")

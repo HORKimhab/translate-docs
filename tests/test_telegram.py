@@ -1,13 +1,11 @@
 import json
 import os
-import subprocess
-import sys
 import threading
 from email import message_from_bytes
 from http.server import BaseHTTPRequestHandler, HTTPServer
 
 import pytest
-from conftest import META, SCRIPT, SOURCE, finish
+from conftest import META, SOURCE, finish, run
 
 TOKEN = "123456:fake-token_ABC"
 PDF = b"%PDF-1.7 translated"
@@ -78,11 +76,11 @@ def private_doc(tmp_path):
 def upload(tmp_path, telegram):
     def call(folder, lang="km", answer="yes\n", **settings):
         env = {key: value for key, value in os.environ.items() if "TELEGRAM" not in key}
-        return subprocess.run(
-            [sys.executable, str(SCRIPT), "telegram", str(folder), lang],
-            input=answer,
-            capture_output=True,
-            text=True,
+        return run(
+            "telegram",
+            folder,
+            lang,
+            stdin=answer,
             cwd=tmp_path,
             env={**env, "TELEGRAM_API_URL": telegram.url, **settings},
         )
@@ -167,12 +165,22 @@ def test_pdf_older_than_the_translation_stops(private_doc, telegram, upload):
     assert telegram.calls == []
 
 
-@pytest.mark.parametrize("kind", ["channel", "supergroup"])
-def test_public_chat_is_refused(private_doc, telegram, upload, kind):
-    telegram.chat = {"id": -42, "type": kind, "title": "News", "username": "news"}
+@pytest.mark.parametrize(
+    "chat",
+    [
+        {"type": "channel"},
+        {"type": "channel", "username": "news"},
+        {"type": "supergroup", "username": "news"},
+        {"type": "supergroup", "active_usernames": ["news"]},
+        {"type": "supergroup", "linked_chat_id": -7},
+        {"type": "supergroup", "location": {"address": "Phnom Penh"}},
+    ],
+)
+def test_channel_or_open_group_is_refused(private_doc, telegram, upload, chat):
+    telegram.chat = {"id": -42, "title": "News", **chat}
     result = upload(private_doc)
     assert result.returncode == 1
-    assert "public" in result.stderr
+    assert "News is not a private chat or group" in result.stderr
     assert telegram.sent == []
 
 
@@ -196,10 +204,39 @@ def test_token_is_never_shown(private_doc, telegram, upload):
     telegram.failure = f"chat not found for {TOKEN}"
     results.append(upload(private_doc))
     assert "chat not found" in results[-1].stderr
-    results.append(upload(private_doc, TELEGRAM_API_URL="http://127.0.0.1:1"))
+    for url in ("http://127.0.0.1:1", "", "foo", "http://127.0.0.1:x", "https://example.org"):
+        results.append(upload(private_doc, TELEGRAM_API_URL=url))
     results.append(upload(private_doc, TELEGRAM_BOT_TOKEN=f"{TOKEN} \x01"))
     for result in results:
         assert TOKEN not in result.stdout + result.stderr
     for result in results[1:]:
         assert result.returncode == 1
         assert result.stderr.startswith("FAIL")
+
+
+def test_copy_of_the_original_is_refused(private_doc, telegram, upload):
+    (private_doc / "source.pdf").write_bytes(PDF)
+    result = upload(private_doc)
+    assert result.returncode == 1
+    assert "is a copy of source.pdf" in result.stderr
+    assert telegram.calls == []
+
+
+@pytest.mark.parametrize("name", ["km.pdf", "km.md", "images/km/plan.svg"])
+def test_file_instead_of_a_folder_is_refused(private_doc, telegram, upload, name):
+    (private_doc / "images/km").mkdir(parents=True)
+    (private_doc / "images/km/plan.svg").write_text("<svg/>")
+    result = upload(private_doc / name)
+    assert result.returncode == 1
+    assert result.stderr.startswith("FAIL")
+    assert telegram.calls == []
+
+
+def test_long_title_fits_the_caption_limit(private_doc, telegram, upload):
+    meta = private_doc / "meta.yml"
+    meta.write_text(meta.read_text().replace("Health Guide", "A" * 1100))
+    result = upload(private_doc)
+    assert result.returncode == 0, result.stderr
+    caption = telegram.sent[0]["caption"][1].decode()
+    assert len(caption) <= 1024
+    assert "Status: draft" in caption

@@ -27,12 +27,13 @@ accessed: 2026-12-25
 """
 
 
-def run(*args, stdin=None):
+def run(*args, stdin=None, **options):
     return subprocess.run(
         [sys.executable, str(SCRIPT), *map(str, args)],
         input=stdin,
         capture_output=True,
         text=True,
+        **options,
     )
 
 
