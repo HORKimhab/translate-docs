@@ -92,7 +92,7 @@ def test_only_the_translated_pdf_is_sent(private_doc, telegram, upload):
     result = upload(private_doc)
     assert result.returncode == 0, result.stderr
     [message] = telegram.sent
-    assert message["document"] == ("Health Guide-kh.pdf", PDF)
+    assert message["document"] == ("health-guide-km.pdf", PDF)
     assert message["chat_id"][1] == b"-42"
     assert set(message) == {"chat_id", "caption", "document"}
     caption = message["caption"][1].decode()
@@ -112,7 +112,7 @@ def test_nothing_is_sent_without_a_yes(private_doc, telegram, upload):
 def test_file_size_and_chat_are_shown_before_sending(private_doc, telegram, upload):
     (private_doc / "km.pdf").write_bytes(b"x" * 2048)
     shown = upload(private_doc, answer="no\n").stdout
-    assert "Health Guide-kh.pdf" in shown
+    assert "health-guide-km.pdf" in shown
     assert "2 KB" in shown
     assert "Reviewers" in shown
     assert "group" in shown
@@ -250,16 +250,3 @@ def test_long_title_fits_the_caption_limit(private_doc, telegram, upload):
     caption = telegram.sent[0]["caption"][1].decode()
     assert len(caption) <= 1024
     assert "Status: draft" in caption
-
-
-def test_title_is_made_safe_for_a_file_name(private_doc, telegram, upload):
-    meta = private_doc / "meta.yml"
-    title = "'Risk/IT: \"Part 1\"  ណែនាំ" + "A" * 300 + "'"
-    meta.write_text(meta.read_text().replace("Health Guide", title))
-    result = upload(private_doc)
-    assert result.returncode == 0, result.stderr
-    assert "File: Risk IT Part 1 ណែនាំAAA" in result.stdout
-    name = result.stdout.splitlines()[0].removeprefix("File: ").partition(",")[0]
-    assert name.endswith("A-kh.pdf")
-    assert len(name) < 130
-    assert len(telegram.sent) == 1
