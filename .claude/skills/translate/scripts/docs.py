@@ -16,7 +16,7 @@ import uuid
 from pathlib import Path
 from string import Template
 from typing import NamedTuple
-from urllib.parse import unquote
+from urllib.parse import unquote, urlsplit
 
 import pypdf
 import resvg_py
@@ -35,7 +35,7 @@ PICTURE_ZOOM = 3
 TELEGRAM_API = "https://api.telegram.org"
 TELEGRAM_LIMIT = 50_000_000
 TELEGRAM_TIMEOUT = 120
-TITLE_LIMIT = 800
+CAPTION_LIMIT = 1024
 OPEN_CHAT_SIGNS = ("username", "active_usernames", "linked_chat_id", "location")
 WORD_BREAK = "\u200b"
 KHMER_RUN = re.compile(r"[\u1780-\u17ff]+")
@@ -767,6 +767,11 @@ def confirm(question):
         return False
 
 
+def original_name(meta):
+    name = Path(unquote(urlsplit(str(meta["url"])).path)).name
+    return (name if Path(name).suffix else str(meta["title"]))[:CAPTION_LIMIT]
+
+
 def telegram(args):
     check_language(args.lang)
     folder = args.folder.resolve()
@@ -774,12 +779,10 @@ def telegram(args):
     meta = load_meta(folder)
     token, chat_id = read_telegram_settings()
     name = f"{folder.name}-{args.lang}.pdf"
-    caption = (
-        f"{str(meta['title'])[:TITLE_LIMIT]}\nUnofficial translation ({args.lang})."
-        f" Status: {describe_progress(folder, args.lang, meta)}"
-    )
+    caption = original_name(meta)
+    status = describe_progress(folder, args.lang, meta)
     chat = check_private_chat(token, chat_id)
-    print(f"File: {name}, {len(content) / 1024:.0f} KB\nChat: {chat}\nCaption: {caption}")
+    print(f"File: {name}, {len(content) / 1024:.0f} KB\nStatus: {status}\nChat: {chat}\nCaption: {caption}")
     if not confirm("Everyone in this chat gets a copy. Type yes to send: "):
         raise Problem(f"{name} was not sent")
     fields = {"chat_id": chat_id, "caption": caption}

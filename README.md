@@ -55,7 +55,7 @@ Set it up once:
    TELEGRAM_CHAT_ID=<number>
    ```
 
-The command shows the file and the chat, and sends only after you type `yes`. It refuses channels and groups that outsiders can find, and a PDF older than its translation. Everyone in the chat gets a copy, so check first that the document's license or permission allows that.
+The command shows the file and the chat, and sends only after you type `yes`. The message text is only the original's file name, or its title when the source link has no file name. It refuses channels and groups that outsiders can find, and a PDF older than its translation. Everyone in the chat gets a copy, so check first that the document's license or permission allows that.
 
 ## Which documents are allowed
 

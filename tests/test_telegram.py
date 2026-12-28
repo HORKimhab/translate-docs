@@ -95,10 +95,23 @@ def test_only_the_translated_pdf_is_sent(private_doc, telegram, upload):
     assert message["document"] == ("health-guide-km.pdf", PDF)
     assert message["chat_id"][1] == b"-42"
     assert set(message) == {"chat_id", "caption", "document"}
-    caption = message["caption"][1].decode()
-    assert "Health Guide" in caption
-    assert "draft, 1 of 3 parts" in caption
-    assert "Unofficial translation" in caption
+    assert "Status: draft, 1 of 3 parts" in result.stdout
+
+
+@pytest.mark.parametrize(
+    ("url", "caption"),
+    [
+        ("https://example.org/en/Health-Guide-July%202019.pdf?v=2", "Health-Guide-July 2019.pdf"),
+        ("https://example.org/health", "Health Guide"),
+        ("https://example.org", "Health Guide"),
+    ],
+)
+def test_caption_is_only_the_original_file_name(private_doc, telegram, upload, url, caption):
+    meta = private_doc / "meta.yml"
+    meta.write_text(meta.read_text().replace("https://example.org/health", url))
+    result = upload(private_doc)
+    assert result.returncode == 0, result.stderr
+    assert telegram.sent[0]["caption"][1].decode() == caption
 
 
 def test_nothing_is_sent_without_a_yes(private_doc, telegram, upload):
@@ -248,5 +261,4 @@ def test_long_title_fits_the_caption_limit(private_doc, telegram, upload):
     result = upload(private_doc)
     assert result.returncode == 0, result.stderr
     caption = telegram.sent[0]["caption"][1].decode()
-    assert len(caption) <= 1024
-    assert "Status: draft" in caption
+    assert 0 < len(caption) <= 1024
