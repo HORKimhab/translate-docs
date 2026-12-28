@@ -519,3 +519,44 @@ One Khmer term per concept, used in every document. Rows marked `(new)` were add
 | infallible / fallible (function) | មិនចេះបរាជ័យ / អាចបរាជ័យ (new) |
 | Internet Draft | សេចក្តីព្រាងអ៊ីនធឺណិត (new) |
 | fixed independent base | គោលឯករាជ្យថេរ (new) |
+| stablecoin / price-stable | កាក់តម្លៃថេរ / ដែលមានតម្លៃថេរ (new) |
+| price stability / price volatility | ស្ថិរភាពតម្លៃ / ភាពប្រែប្រួលតម្លៃ (new) |
+| pegged | ភ្ជាប់តម្លៃនឹង (new) |
+| fiat token / tokenized | ថូខឹនរូបិយប័ណ្ណរដ្ឋ / ដែលបំប្លែងជាថូខឹន (new) |
+| fiat-collateralized / crypto-collateralized | ធានាដោយរូបិយប័ណ្ណរដ្ឋ / ធានាដោយគ្រីបតូ (new) |
+| redeem / redemption (tokens) | ប្តូរយកប្រាក់វិញ / ការប្តូរយកប្រាក់វិញ (new) |
+| reserve (backing assets) / buffer | ទុនបម្រុង / ទុនទ្រនាប់ (new) |
+| on-ramp / off-ramp | ច្រកចូល / ច្រកចេញ (new) |
+| crypto asset | ទ្រព្យសកម្មគ្រីបតូ (new) |
+| state channel / payment channel | បណ្តាញស្ថានភាព / បណ្តាញទូទាត់ (new) |
+| chained state channels | បណ្តាញស្ថានភាពតភ្ជាប់ជាខ្សែ (new) |
+| hashed time locked contract (HTLC) | កិច្ចសន្យាចាក់សោដោយហាស និងពេលវេលា (HTLC) (new) |
+| challenge period | រយៈពេលជំទាស់ (new) |
+| atomically | ជាអាតូមិក (new) |
+| network scheme | គ្រោងការណ៍បណ្តាញ (new) |
+| issuing member | សមាជិកបោះផ្សាយ (new) |
+| service provider | អ្នកផ្តល់សេវា (new) |
+| compliance / regulator / regulatory requirement | ការអនុលោមតាមច្បាប់ / និយ័តករ / លក្ខខណ្ឌបទប្បញ្ញត្តិ (new) |
+| audit / solvency | សវនកម្ម / សាធនភាព (new) |
+| Know Your Customer (KYC) | ការស្គាល់អតិថិជន (KYC) (new) |
+| Anti-Money Laundering (AML) | ការប្រឆាំងការសម្អាតប្រាក់ (AML) (new) |
+| personally identifiable information (PII) | ព័ត៌មានកំណត់អត្តសញ្ញាណបុគ្គល (PII) (new) |
+| authentication / authorization | ការផ្ទៀងផ្ទាត់អត្តសញ្ញាណ / ការផ្តល់សិទ្ធិ (new) |
+| fraud detection | ការរកឱ្យឃើញការក្លែងបន្លំ (new) |
+| trust level | កម្រិតទំនុកចិត្ត (new) |
+| medium of exchange / store of value | មធ្យោបាយដោះដូរ / មធ្យោបាយរក្សាតម្លៃ (new) |
+| exchange rate | អត្រាប្តូរប្រាក់ (new) |
+| hedging | ការការពារហានិភ័យ (new) |
+| over-the-counter (OTC) | ក្រៅវេទិកាដោះដូរ (OTC) (new) |
+| point of sale | ចំណុចលក់ (new) |
+| merchant acquirer | ស្ថាប័នទទួលការទូទាត់ជំនួសអ្នកលក់ (new) |
+| digital wallet | កាបូបឌីជីថល (new) |
+| walled garden | សួនមានជញ្ជាំង (new) |
+| intellectual property (IP) | កម្មសិទ្ធិបញ្ញា (IP) (new) |
+| board of directors / independent director | ក្រុមប្រឹក្សាភិបាល / នាយកឯករាជ្យ (new) |
+| venture investor | វិនិយោគិនបណ្តាក់ទុន (new) |
+| money transmission | ការបញ្ជូនប្រាក់ (new) |
+| module | ម៉ូឌុល (new) |
+| Application Programming Interface (API) | ចំណុចប្រទាក់កម្មវិធី (API) (new) |
+| futures | កិច្ចសន្យាអនាគត (new) |
+| payment network | បណ្តាញទូទាត់ប្រាក់ (new) |
