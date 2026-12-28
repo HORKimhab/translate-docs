@@ -12,6 +12,8 @@ Faithful Khmer translations of public documents, shared openly. This repo is **p
   - `<lang>.md`: the translation, and the only place to edit its text. The PDF is built from it.
 - `docs/README.md`: the document list, generated from every `meta.yml`. Never edit it by hand.
 
+`private/<topic>/<doc-slug>/` holds documents that must not be published. Git ignores it: never commit it or name its documents in public. `docs.py telegram` sends only its `<lang>.pdf` to a private chat; run it only when asked.
+
 Built PDFs (`<lang>.pdf`) are committed beside their translation and also shared through GitHub Releases. Rebuild them with `docs.py pdf` after every edit to `<lang>.md`.
 
 ## Allowed documents
